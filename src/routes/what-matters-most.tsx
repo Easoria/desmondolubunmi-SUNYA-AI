@@ -312,7 +312,7 @@ function WhatMattersTab({
           <div className="space-y-1.5">
             <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
               <strong className="font-semibold text-white">
-                Environment — the most rigorous single finding in the whole evidence base.
+                Environment — the most rigorous single study in the whole evidence base.
               </strong>
             </p>
             <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
@@ -405,6 +405,16 @@ function EvidenceTab({
           <div className="space-y-1.5">
             <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
               <strong className="font-semibold text-white">
+                Water is the clearest case of the whole pattern.
+              </strong>{" "}
+              Being two per cent dehydrated measurably blunts your attention.
+              <Fn n={10} /> Drinking more water when you are already hydrated does nothing, and most
+              advice to do so is unsupported. Same substance, opposite directions.
+            </p>
+          </div>
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">
                 Losing sleep takes away your capacity to feel good.
               </strong>{" "}
               Fifty years of experiments — 154 studies — found that every way of shortening or
@@ -412,15 +422,6 @@ function EvidenceTab({
               most consistent effect of all. It is not simply that you feel worse. You become less
               able to feel well.
               <Fn n={9} />
-            </p>
-          </div>
-          <div className="space-y-1.5">
-            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
-              <strong className="font-semibold text-white">
-                Being slightly dehydrated measurably blunts your attention.
-              </strong>{" "}
-              Two per cent of your body weight in water is enough to do it.
-              <Fn n={10} />
             </p>
           </div>
           <div className="space-y-1.5">
@@ -527,9 +528,13 @@ function EvidenceTab({
             <strong className="font-semibold text-white">
               Find what is missing and restore it.
             </strong>{" "}
-            Not: take a life that already works and optimise it into bliss. The second is what most
-            of this industry sells, and across two full passes, thirteen levers and eleven measures,
-            we did not find the evidence for it.
+            Not: take a life that already works and optimise it into bliss.
+          </p>
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+            Across two full passes, thirteen levers and eleven measures, we found very little
+            evidence that anything here improves a person who is already functioning well. What this
+            framework actually claims — find your weakest point, work there, keep at it over time —
+            has never been tested at all. The evidence page says so, and so do we.
           </p>
         </div>
       </section>
