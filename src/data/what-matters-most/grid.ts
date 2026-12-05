@@ -1,16 +1,19 @@
 import type { LeverSlug } from "@/data/levers";
 import type { OutcomeId } from "@/data/what-matters-most/types";
 
-/** Eight inner-state outcomes used in the empty-cell grid. */
+/**
+ * Eight inner-state outcomes used in the empty-cell grid.
+ * Spec 52 v4 — plain-language labels; order matches the page: quiet mind → nervous system.
+ */
 export const OUTCOMES: Array<{ id: OutcomeId; label: string }> = [
-  { id: "stress", label: "Stress" },
-  { id: "positive-affect", label: "Positive affect" },
-  { id: "mental-chatter", label: "Mental chatter" },
+  { id: "mental-chatter", label: "Quiet mind" },
   { id: "composure", label: "Composure" },
   { id: "clarity", label: "Clarity" },
-  { id: "nervous-system", label: "Nervous system" },
   { id: "contentment", label: "Contentment" },
   { id: "kindness", label: "Kindness" },
+  { id: "stress", label: "Stress" },
+  { id: "positive-affect", label: "Good feeling" },
+  { id: "nervous-system", label: "Nervous system" },
 ];
 
 /**

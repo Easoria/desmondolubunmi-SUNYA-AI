@@ -53,6 +53,70 @@ export function BoldMarkedText({ text }: { text: string }) {
   );
 }
 
+/** Bold + footnote markers in one pass — for Spec 52 v4 claim lines. */
+export function MarkedCitedText({
+  text,
+  idPrefix = "fn",
+}: {
+  text: string;
+  idPrefix?: string;
+}) {
+  const parts = text.split(/(\*\*[^*]+\*\*|\[\^\d+\])/g);
+  return (
+    <>
+      {parts.map((part, index) => {
+        if (part.startsWith("**") && part.endsWith("**")) {
+          return (
+            <strong key={index} className="font-semibold text-white">
+              {part.slice(2, -2)}
+            </strong>
+          );
+        }
+        const match = part.match(/^\[\^(\d+)\]$/);
+        if (match) {
+          const n = match[1];
+          return (
+            <sup key={index}>
+              <a
+                href={`#${idPrefix}-${n}`}
+                className="text-[#7ec8e3] no-underline hover:text-white"
+                aria-label={`Reference ${n}`}
+              >
+                {n}
+              </a>
+            </sup>
+          );
+        }
+        return <span key={index}>{part}</span>;
+      })}
+    </>
+  );
+}
+
+/** Spec 52 v4 claim + optional italic apparatus line. */
+export function FindingBlock({
+  claim,
+  apparatus,
+  idPrefix = "fn",
+}: {
+  claim: string;
+  apparatus?: string;
+  idPrefix?: string;
+}) {
+  return (
+    <div className="space-y-1.5">
+      <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+        <MarkedCitedText text={claim} idPrefix={idPrefix} />
+      </p>
+      {apparatus ? (
+        <p className="text-[0.85rem] italic leading-6 text-[#9fb9cc]">
+          <MarkedCitedText text={apparatus} idPrefix={idPrefix} />
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
 export function ReferenceList({
   references,
   idPrefix = "fn",

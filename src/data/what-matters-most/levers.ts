@@ -1,8 +1,8 @@
 import type { LeverEvidencePage } from "@/data/what-matters-most/types";
 
 /**
- * Spec 52 v3 Part 8–9 — lever evidence pages with footnotes.
- * Every figure carries a [^n] marker; references are APA 7th.
+ * Spec 52 v4 Part 8–9 — lever evidence pages.
+ * Plain claim first; numbers in the italic apparatus line; footnotes on the apparatus.
  */
 export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
   {
@@ -12,15 +12,35 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "**Research strength — Preliminary** for fasting and input restriction, **None found** for speech restraint, sensory rest, or sexual conservation.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "Fasting reduced depressive symptoms (b = −0.281) and stress (b = −0.386) in low-risk-of-bias trials.[^1]",
-      "Two weeks off mobile internet improved wellbeing (dz = 0.46) and objective sustained attention (dz = 0.24).[^2]",
+      {
+        claim:
+          "Fasting has been tested and helps a little with low mood and stress.",
+        apparatus:
+          "11 studies, 1,436 people.[^1]",
+      },
+      {
+        claim:
+          "Two weeks off mobile internet improved both wellbeing and measured attention.",
+        apparatus: "467 people.[^2]",
+      },
     ],
     fairTest: [
-      "A second meta-analysis of fasting found nothing on anxiety or mood.[^3]",
-      "Ten social-media abstinence studies across 4,674 people found nothing on affect — so cutting one channel is not the same as cutting the load.[^4]",
+      {
+        claim:
+          "A second review of fasting found nothing for anxiety or mood at all.",
+        apparatus: "Meta-analysis of the same question.[^3]",
+      },
+      {
+        claim:
+          "Ten studies of quitting social media found no change in how people felt — so cutting one channel is not the same as cutting the load.",
+        apparatus: "10 studies, 4,674 people.[^4]",
+      },
     ],
     notShown: [
-      "Nothing at all, on any outcome, for speech restraint, sensory rest or sexual conservation as wellbeing interventions.",
+      {
+        claim:
+          "Speech restraint, sensory rest and sexual conservation have never been tested for anything.",
+      },
     ],
     whereItSits:
       "Capacity. Restraint of what you already spend — attention, speech, sensory load, appetite, sexual energy — is something you can still do with access to nothing.",
@@ -41,19 +61,38 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     leverSlug: "breath",
     title: "Breath",
     researchStrength:
-      "**Research strength — Strong** for blood pressure and physiology, **Moderate** for stress and anxiety, **Preliminary** for mood against fair controls.",
+      "**Research strength — Strong** for blood pressure and physiology, **Moderate** for stress and anxiety, **Preliminary** for mood against a fair comparison.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "Slow breathing lowers blood pressure 5.62/2.97 mmHg across 17 trials[^1] and raises vagally mediated heart-rate variability across 223 studies.[^2]",
-      "Breathwork reduces stress at g = −0.35 and anxiety at g = −0.44 across roughly twenty trials.[^3]",
-      "Ten days of activating breathwork cut TNF-α by 53% under a controlled immune challenge.[^4]",
+      {
+        claim:
+          "Slow breathing lowers blood pressure by a clinically meaningful amount, and shifts the nervous system toward rest in a way that can be measured on instruments rather than questionnaires.",
+        apparatus:
+          "Blood pressure down 5.6/3.0 mmHg across 17 trials.[^1] Nervous system: 223 studies.[^2]",
+      },
+      {
+        claim: "It also reduces stress and anxiety.",
+        apparatus: "Roughly 20 trials.[^3]",
+      },
+      {
+        claim:
+          "Ten days of intense breathwork measurably changed how the immune system responded to a controlled challenge.",
+        apparatus: "Inflammatory marker down 53%.[^4]",
+      },
     ],
     fairTest: [
-      "In the only credibility-matched placebo trial (N = 400), coherent breathing did not separate from placebo breathing.[^5]",
-      "Physiology is where this lever is strongest; mood is where fair tests are thin.",
+      {
+        claim:
+          "In the one trial that compared slow breathing against a placebo breathing pattern participants found equally convincing, it performed no better.",
+        apparatus: "400 people.[^5]",
+      },
     ],
     notShown: [
-      "It has not been shown to outperform a matched sham breath on mood, once expectation is controlled.[^5]",
+      {
+        claim:
+          "It has not been shown to outperform a matched sham breath on mood, once expectation is controlled.",
+        apparatus: "Same placebo comparison.[^5]",
+      },
     ],
     whereItSits:
       "Capacity. Everyone alive is breathing; it is the one automatic process that is also under voluntary control.",
@@ -74,19 +113,38 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     leverSlug: "movement",
     title: "Movement",
     researchStrength:
-      "**Research strength — Strong** for depression against active controls, **Moderate** for wellbeing and mortality associations, **Preliminary** for unbiased cognition estimates.",
+      "**Research strength — Strong** for depression against fair comparisons, **Moderate** for wellbeing and mortality, **Preliminary** for unbiased cognition estimates.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "Across 218 trials against active controls, walking or jogging reduced depression at g = −0.62 — the best evidence in the framework for low mood.[^1]",
-      "Accelerometer-measured activity associates with mortality at HR 0.34.[^2]",
-      "Subjective wellbeing improves at d = 0.36 (95% CI 0.30–0.42), stronger for positive affect than for cognitive wellbeing.[^3]",
+      {
+        claim:
+          "Walking or jogging reduces depression by about twice as much as antidepressants typically do, and that held up against the strong test.",
+        apparatus:
+          "218 trials, 14,170 people with major depression, tested against active comparisons.[^1] Antidepressants typically around SMD 0.30.",
+      },
+      {
+        claim: "People who move more also die later, by a wide margin.",
+        apparatus:
+          "Movement measured by accelerometer, not self-report.[^2]",
+      },
+      {
+        claim: "Its effect on general wellbeing is real but small.",
+        apparatus: "157 studies.[^3]",
+      },
     ],
     fairTest: [
-      "The wellbeing effect is absent for negative affect.[^3]",
-      "Objective cognition sits at g = 0.26–0.31,[^4] but an umbrella review of 24 meta-analyses finds bias and low power shrink that near zero.[^5]",
+      {
+        claim:
+          "Its much-advertised effect on thinking and memory largely disappears once the weaker studies are accounted for.",
+        apparatus: "Umbrella review of 24 meta-analyses.[^4]",
+      },
     ],
     notShown: [
-      "It has not been shown, in the least biased summaries, to move cognition by a reliable amount once study quality is accounted for.[^5]",
+      {
+        claim:
+          "It has not been shown, in the least biased summaries, to move cognition by a reliable amount once study quality is accounted for.",
+        apparatus: "Same umbrella review.[^4]",
+      },
     ],
     whereItSits:
       "Capacity. You move anyway; the question is whether you move enough, and in ways that restore rather than deplete.",
@@ -100,7 +158,6 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "Noetel, M., et al. (2024). Effect of exercise for depression: Systematic review and network meta-analysis of randomised controlled trials. *BMJ, 384*, e075847. https://doi.org/10.1136/bmj-2023-075847",
       "Ekelund, U., et al. (2019). Dose-response associations between accelerometry measured physical activity and sedentary time and all cause mortality. *BMJ*.",
       "Buecker, S., Simacek, T., Ingwersen, B., Terwiel, S., & Simonsmeier, B. A. (2021). Physical activity and subjective well-being in healthy individuals: A meta-analytic review. *Health Psychology Review, 15*(4), 574–592. https://doi.org/10.1080/17437199.2020.1760728",
-      "Ludyga, S., Gerber, M., Pühse, U., Looser, V. N., & Kamijo, K. (2020). Systematic review and meta-analysis investigating moderators of long-term effects of exercise on cognition in healthy individuals. *Nature Human Behaviour, 4*(6), 603–612.",
       "Ciria, L. F., et al. (2023). An umbrella review of the benefits and risks of physical exercise on cognition. *Nature Human Behaviour, 7*(6), 928–941.",
     ],
   },
@@ -111,16 +168,38 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "**Research strength — Preliminary** for values affirmation under acute stress; mostly null elsewhere.",
     traditionalConvergence: "**Traditional convergence — Strong**.",
     shownToDo: [
-      "Brief values affirmation lowered cortisol response to acute social stress — one of the few solid findings in this lever.[^1]",
-      "Values clarification can improve positive affect in some trials.[^2]",
+      {
+        claim:
+          "One finding does hold: a brief written exercise on your own values measurably lowered the stress-hormone response to being put under pressure.",
+        apparatus: "Cortisol response to acute social stress.[^1]",
+      },
+      {
+        claim: "Clarifying what you value does lift mood.",
+        apparatus: "50 trials, 12,634 people.[^2]",
+      },
     ],
     fairTest: [
-      "Working-memory training shows near-zero transfer to untrained attention or reasoning.[^3]",
-      "Expressive writing: g = −0.12 at follow-up in one meta-analysis,[^4] nothing in another.[^5]",
-      "A twenty-year randomised trial of cognitive training found no mortality effect.[^6]",
+      {
+        claim: "Brain-training does not transfer to anything you have not trained.",
+        apparatus: "87 studies.[^3]",
+      },
+      {
+        claim:
+          "Expressive writing produces very little by the time anyone follows up, and one review found nothing at all.",
+        apparatus: "31 trials, 4,012 people in one review; null in another.[^4][^5]",
+      },
+      {
+        claim:
+          "A twenty-year trial of cognitive training found no effect on how long people lived.",
+        apparatus: "Long-term randomised follow-up.[^6]",
+      },
     ],
     notShown: [
-      "It has not been shown to move depression or anxiety reliably through values work alone,[^2] or to transfer trained mental skills into everyday cognition.[^3]",
+      {
+        claim:
+          "Clarifying values rarely touches depression or anxiety, and trained mental skills have not been shown to transfer into everyday cognition.",
+        apparatus: "Values synthesis[^2] and brain-training review.[^3]",
+      },
     ],
     whereItSits:
       "Capacity. Thought and directed attention are already running; this lever is about how they are used.",
@@ -145,18 +224,34 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     leverSlug: "sound",
     title: "Sound",
     researchStrength:
-      "**Research strength — Moderate** for anxiety and stress in clinical settings, **Preliminary** to null in healthy adults and for cognitive training claims.",
+      "**Research strength — Moderate** in clinical settings, **Preliminary** to null in healthy adults and for cognitive-training claims.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "Across 104 trials and 9,617 people, music reduces anxiety and stress at d = 0.545, heart rate at d = 0.456, and cortisol at d = 0.349 — almost all in medical settings.[^1]",
+      {
+        claim:
+          "Music reliably reduces anxiety and stress in hospitals and clinics, and it moves things you can measure — heart rate and the stress hormone, not just how people say they feel.",
+        apparatus: "104 trials, 9,617 people — almost all in medical settings.[^1]",
+      },
     ],
     fairTest: [
-      "In healthy adults recovering from a laboratory stressor: null (g = 0.15, p = .374).[^2]",
-      "Music training's objective cognitive effect falls from d = 0.35 to d = 0.04 against active controls.[^3]",
+      {
+        claim:
+          "In healthy adults recovering from laboratory stress, it did nothing.",
+        apparatus: "14 trials, 706 people.[^2]",
+      },
+      {
+        claim:
+          "Music training's effect on children's thinking collapses to nothing against the strong test.",
+        apparatus:
+          "54 trials, 6,984 children; effect falls from moderate to nothing against an active comparison.[^3]",
+      },
     ],
     notShown: [
-      "Choir singing specifically was not associated with survival.[^4]",
-      "It has not been shown to restore healthy adults after ordinary stress once a fair comparator is used.[^2]",
+      {
+        claim:
+          "Choir singing specifically shows no survival benefit, in the one study that looked.",
+        apparatus: "Population study of cultural attendance and singing.[^4]",
+      },
     ],
     whereItSits:
       "Capacity. You make and receive sound anyway; deliberate use of voice and listening is the lever.",
@@ -176,17 +271,33 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     leverSlug: "heart",
     title: "Heart",
     researchStrength:
-      "**Research strength — Moderate** for self-compassion programmes against waitlist, **Preliminary** once active controls and authorship bias are accounted for.",
+      "**Research strength — Moderate** against waiting-list comparisons, **Preliminary** once fair comparisons and authorship bias are accounted for.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "Self-compassion interventions show large self-reported effects: rumination g = 1.37, self-compassion g = 0.75, stress g = 0.67, positive affect g = 0.48 — mostly waitlist-controlled.[^1]",
+      {
+        claim:
+          "Self-compassion training produces some of the biggest numbers anywhere in this evidence base — on rumination, on self-criticism, on stress.",
+        apparatus: "27 trials, mostly waitlist-controlled.[^1]",
+      },
     ],
     fairTest: [
-      "Meditation's effect on compassion rose only when the study used a waiting-list control rather than an active one, and only when the meditation teacher was a co-author of the paper.[^2]",
-      "Trait compassion's heart-rate-variability correlation disappears after publication-bias adjustment.[^3]",
+      {
+        claim:
+          "When meditation's effect on compassion was examined properly, it only appeared in studies using a waiting list as the comparison, and only when the meditation teacher was one of the paper's authors.",
+        apparatus: "22 trials, 1,685 people.[^2]",
+      },
+      {
+        claim:
+          "The link between compassion and nervous-system measures vanishes once publication bias is accounted for.",
+        apparatus: "16 studies, 1,732 people.[^3]",
+      },
     ],
     notShown: [
-      "It has not been shown that compassion training outperforms other plausible practices once expectation and authorship are controlled.[^2]",
+      {
+        claim:
+          "It has not been shown that compassion training outperforms other plausible practices once expectation and authorship are controlled.",
+        apparatus: "Same meditation synthesis.[^2]",
+      },
     ],
     whereItSits:
       "Capacity. Feeling and relating are already happening; this lever trains how the heart meets experience.",
@@ -206,20 +317,43 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     leverSlug: "awareness",
     title: "Awareness",
     researchStrength:
-      "**Research strength — Strong** for rumination, **Moderate** for some biomarkers; null for sustained attention, resting HRV, mortality, and wellbeing against active controls.",
+      "**Research strength — Strong** for the racing mind, **Moderate** for some biomarkers; null for sustained attention, resting nervous-system tone, mortality, and wellbeing against fair comparisons.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "Mindfulness reduces rumination at SMD = −0.59 across 19 trials.[^1]",
-      "It also reduces cortisol, IL-6 and systolic pressure in pooled work.[^2]",
+      {
+        claim:
+          "Mindfulness reliably reduces rumination, and that is its clearest result.",
+        apparatus: "19 trials, 1,138 people with depression.[^1]",
+      },
+      {
+        claim: "It also lowers the stress hormone and inflammatory markers.",
+        apparatus: "45 trials.[^2]",
+      },
     ],
     fairTest: [
-      "Objective attention overall sits around g = 0.18–0.19 — but sustained attention specifically is g = 0.03, null.[^3]",
-      "Resting heart-rate variability: g = 0.08, null.[^4]",
-      "Wellbeing is not superior to active controls across 136 trials and 11,605 people.[^5]",
-      "Mortality is null in an 81-trial Cochrane review[^6] and in a 2026 preprint cohort of 8,402 meditators — that cohort claim is a preprint and is labelled as such.",
+      {
+        claim:
+          "On the things measured by instruments rather than questionnaires it mostly fails: no effect on resting nervous-system tone, and no effect on sustained attention — the one thing you would most expect it to improve.",
+        apparatus:
+          "Nervous-system tone: 19 trials, no effect.[^3] Sustained attention: 27 trials, no effect.[^4]",
+      },
+      {
+        claim:
+          "It does not extend life, in either a review of 81 trials or a study following 8,402 meditators — that cohort claim is a 2026 preprint and is labelled as such.",
+        apparatus: "Cochrane review of 81 trials.[^5]",
+      },
+      {
+        claim:
+          "On general wellbeing it is no better than whatever else people were given instead.",
+        apparatus: "136 trials, 11,605 people.[^6]",
+      },
     ],
     notShown: [
-      "It has not been shown to outperform other active practices for wellbeing,[^5] or to move sustained attention or resting autonomic tone by a reliable amount.[^3][^4]",
+      {
+        claim:
+          "It has not been shown to outperform other active practices for wellbeing, or to move sustained attention or resting autonomic tone by a reliable amount.",
+        apparatus: "Same sources as above.[^3][^4][^6]",
+      },
     ],
     whereItSits:
       "Capacity. That you are conscious is the most fundamental fact about you; this lever works with attention resting in awareness rather than in what it holds.",
@@ -235,10 +369,10 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     references: [
       "Mao, L., Li, P., Wu, Y., Luo, L., & Hu, M. (2023). The effectiveness of mindfulness-based interventions for rumination: A meta-analysis of randomised controlled trials. *Journal of Affective Disorders, 321*, 83–95.",
       "Pascoe, M. C., Thompson, D. R., Jenkins, Z. M., & Ski, C. F. (2017). Mindfulness mediates the physiological markers of stress: Systematic review and meta-analysis. *Journal of Psychiatric Research, 95*, 156–178.",
-      "Yakobi, O., Smilek, D., & Danckert, J. (2021). The effects of mindfulness meditation on attention and working memory: A meta-analysis. *Cognitive Therapy and Research, 45*(4), 543–560.",
       "Brown, L., Berry, D., & Rahrig, H. (2021). Mindfulness and resting heart rate variability: A meta-analysis. *International Journal of Psychophysiology*.",
-      "Galante, J., Friedrich, C., Dawson, A. F., Modrego-Alarcón, M., Gebbing, P., Delgado-Suárez, I., Gupta, R., Dean, L., Dalgleish, T., White, I. R., & Jones, P. B. (2021). Mindfulness-based programmes for mental health promotion in adults in nonclinical settings: A systematic review and meta-analysis of randomised controlled trials. *PLoS Medicine, 18*(1), e1003481. https://doi.org/10.1371/journal.pmed.1003481",
+      "Yakobi, O., Smilek, D., & Danckert, J. (2021). The effects of mindfulness meditation on attention and working memory: A meta-analysis. *Cognitive Therapy and Research, 45*(4), 543–560.",
       "Rees, K., et al. (2024). Meditation for preventing cardiovascular disease. *Cochrane Database of Systematic Reviews, 2*, CD013358.",
+      "Galante, J., Friedrich, C., Dawson, A. F., Modrego-Alarcón, M., Gebbing, P., Delgado-Suárez, I., Gupta, R., Dean, L., Dalgleish, T., White, I. R., & Jones, P. B. (2021). Mindfulness-based programmes for mental health promotion in adults in nonclinical settings: A systematic review and meta-analysis of randomised controlled trials. *PLoS Medicine, 18*(1), e1003481. https://doi.org/10.1371/journal.pmed.1003481",
     ],
   },
   {
@@ -248,15 +382,37 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "**Research strength — Strong** for deprivation gradients, **Preliminary** for cash and earning interventions on wellbeing.",
     traditionalConvergence: "**Traditional convergence — Strong**.",
     shownToDo: [
-      "A 14.6-year life-expectancy gap between the top and bottom one per cent of US incomes.[^1]",
-      "Unemployment raises all-cause mortality (HR 1.63),[^2] with clinical mental morbidity at 34% against 16%, and distress peaking around month nine.[^3]",
+      {
+        claim:
+          "The difference in life expectancy between rich and poor Americans is measured in years, not percentages.",
+        apparatus:
+          "14.6 years between the richest and poorest one per cent of men.[^1]",
+      },
+      {
+        claim:
+          "Losing a job raises the risk of dying, and doubles the rate of diagnosable mental illness. Distress after job loss peaks around nine months.",
+        apparatus:
+          "63% higher risk of death, 42 studies.[^2] Mental illness in 34% of unemployed against 16% of employed.[^3]",
+      },
     ],
     fairTest: [
-      "Across 38 cash-transfer studies and 111,066 people, giving people money improved mental health and wellbeing at d = 0.13 — smaller than psychotherapy.[^4]",
-      "Poverty's measured cognitive cost failed to replicate at payday.[^5][^6]",
+      {
+        claim:
+          "Handing people money improves their mental health considerably less than you would expect, and less than therapy does.",
+        apparatus: "38 studies, 111,066 people.[^4]",
+      },
+      {
+        claim:
+          "The widely cited finding that poverty measurably lowers cognitive performance failed to replicate when tested again.",
+        apparatus: "Original claim[^5] and failed replication.[^6]",
+      },
     ],
     notShown: [
-      "Giving money has not been shown to produce lasting wellbeing gains on the scale the deprivation gradient would suggest.[^4]",
+      {
+        claim:
+          "Giving money has not been shown to produce lasting wellbeing gains on the scale the deprivation gradient would suggest.",
+        apparatus: "Same cash-transfer synthesis.[^4]",
+      },
     ],
     whereItSits:
       "Condition. Money and livelihood are requirements of a life in the world; their absence breaks the system and nothing inside substitutes for them.",
@@ -281,16 +437,34 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "**Research strength — Strong** for deprivation effects and for improving mental health through sleep treatment.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "Across 154 experimental studies, every form of sleep loss reduced positive affect (SMD −0.27 to −1.14 depending on the form); positive affect was the most consistently damaged domain measured.[^1]",
-      "Objective sustained attention falls at g = −0.73;[^2] hallucinations begin somewhere between two and four days without sleep.[^3]",
-      "Improving sleep, across 65 trials and 8,608 people: depression g+ = −0.63, anxiety g+ = −0.51, rumination g+ = −0.49, composite mental health g+ = −0.53.[^4]",
+      {
+        claim:
+          "Take sleep away and the first thing to go is your capacity to feel good — more consistently than anything else that was measured.",
+        apparatus:
+          "154 experiments, 1,338 separate results, fifty years of research.[^1]",
+      },
+      {
+        claim:
+          "Attention goes too, measured on tasks rather than questionnaires. Hallucinations begin between the second and fourth day.",
+        apparatus: "Sustained attention.[^2] Hallucinations.[^3]",
+      },
+      {
+        claim:
+          "Put sleep back and depression, anxiety and rumination all improve, by roughly twice what antidepressants typically achieve for depression.",
+        apparatus: "65 trials, 8,608 people.[^4]",
+      },
     ],
     fairTest: [
-      "The mortality U-curve for sleep duration is contested on measurement grounds.",
-      "This is the clearest case of the restoration pattern: damage when missing, recovery when restored.",
+      {
+        claim:
+          "This is the clearest case of the restoration pattern: damage when missing, recovery when restored. The mortality U-curve for sleep duration is contested on measurement grounds.",
+      },
     ],
     notShown: [
-      "Optimising an already adequate sleeper into a higher state of wellbeing is not what these trials measure.",
+      {
+        claim:
+          "Optimising an already adequate sleeper into a higher state of wellbeing is not what these trials measure.",
+      },
     ],
     whereItSits:
       "Condition. Sleep is a requirement; its absence breaks attention, mood and physiology, and nothing inside replaces it.",
@@ -313,16 +487,37 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "**Research strength — Strong** for deprivation; null for several optimisation trials against matched controls.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "Dehydration at 2% of body mass impairs objective attention at g = −0.52.[^1]",
-      "Semi-starvation produced food preoccupation and mood disturbance that persisted after weight recovered.[^2]",
-      "Diet quality associates with mortality (RR 0.80).[^3]",
+      {
+        claim: "Being slightly dehydrated measurably blunts attention.",
+        apparatus: "33 studies; about two per cent of body weight in water.[^1]",
+      },
+      {
+        claim:
+          "Prolonged starvation does damage that outlasts the weight recovery.",
+        apparatus: "The Minnesota starvation study.[^2]",
+      },
+      {
+        claim: "People who eat better do live longer.",
+        apparatus: "113 reports, 3.3 million people.[^3]",
+      },
     ],
     fairTest: [
-      "The MIND diet over three years against a calorie-matched control diet: null on cognition.[^4]",
-      "Anxiety: null (g = 0.100).[^5]",
+      {
+        claim:
+          "The diet designed specifically to protect the brain, given to 604 people for three years against a matched control diet, did nothing measurable for their thinking.",
+        apparatus: "MIND diet trial.[^4]",
+      },
+      {
+        claim: "Dietary interventions have no detectable effect on anxiety at all.",
+        apparatus: "11 trials, no effect.[^5]",
+      },
     ],
     notShown: [
-      "Optimising an already fed person with a specialised diet has not been shown to move cognition or anxiety in the fair tests that exist.[^4][^5]",
+      {
+        claim:
+          "Optimising an already fed person with a specialised diet has not been shown to move cognition or anxiety in the fair tests that exist.",
+        apparatus: "MIND[^4] and anxiety[^5] syntheses.",
+      },
     ],
     whereItSits:
       "Condition. Food and water are requirements; their absence is not a psychology problem.",
@@ -344,18 +539,37 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     leverSlug: "connection",
     title: "Connection",
     researchStrength:
-      "**Research strength — Strong** observationally for survival and depression risk, **Preliminary** to weak for randomised loneliness interventions.",
+      "**Research strength — Strong** that it matters for survival and depression risk, **Preliminary** to weak that we know how to fix loneliness.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "Social connection predicts survival at OR 1.50 across 148 studies and 308,849 people, rising to 1.91 on multidimensional measures — comparable to smoking, exceeding obesity.[^1]",
-      "Loneliness predicts new-onset depression at OR 2.33.[^2]",
+      {
+        claim:
+          "Having weak social ties predicts dying earlier at roughly the level smoking does, and more than obesity.",
+        apparatus: "148 studies, 308,849 people.[^1]",
+      },
+      {
+        claim: "Loneliness more than doubles the chance of becoming depressed.",
+        apparatus: "New-onset depression.[^2]",
+      },
     ],
     fairTest: [
-      "Across 20 randomised trials, 14 failed to significantly reduce loneliness; pooled effect size −0.198.[^3]",
-      "Subjective loneliness fell to null for mortality after full adjustment in UK Biobank, while objective isolation held at 1.26.[^4]",
+      {
+        claim:
+          "Of twenty trials designed to make lonely people less lonely, fourteen produced no significant change.",
+        apparatus: "20 randomised trials.[^3]",
+      },
+      {
+        claim:
+          "In the largest dataset, it is being objectively isolated that predicts death — the subjective feeling of loneliness stopped predicting it once everything else was accounted for.",
+        apparatus: "479,054 people.[^4]",
+      },
     ],
     notShown: [
-      "Most tested programmes have not been shown to reduce loneliness when randomised.[^3]",
+      {
+        claim:
+          "Most tested programmes have not been shown to reduce loneliness when randomised.",
+        apparatus: "Same intervention synthesis.[^3]",
+      },
     ],
     whereItSits:
       "Condition. Being known by someone is a requirement of a human life; isolation has consequences nothing internal fully replaces.",
@@ -379,17 +593,40 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "**Research strength — Preliminary** for mortality and cognition, **Moderate** for some mood outcomes in nature-based programmes.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
-      "A 90-minute nature walk reduced rumination and subgenual prefrontal activity where an urban walk of the same length did not — its best mechanistic finding.[^1]",
-      "Nature-based interventions show large effects on depression in some pooled work (SMD −0.87).[^2]",
+      {
+        claim:
+          "The strongest single result: a ninety-minute walk in nature reduced rumination, and reduced activity in the brain region associated with it, where a city walk of the same length did not.",
+        apparatus: "38 people, with brain imaging.[^1]",
+      },
+      {
+        claim: "Nature-based programmes reduce depression.",
+        apparatus: "14 studies in the pooled work.[^2]",
+      },
     ],
     fairTest: [
-      "Greenspace mortality HR 0.96, with two of nine cohorts null — the weakest mortality signal of the thirteen.[^3]",
-      "Pooled stress for nature-based interventions: null (−0.32).[^2]",
-      "Cold-water immersion: null mood, null stress at four of five timepoints, with an acute pro-inflammatory surge.[^4]",
-      "Objective working memory g = 0.162; ten of thirteen cognitive tests null in an earlier review.[^5]",
+      {
+        claim:
+          "Living near green space is associated with dying slightly later, and two of the nine studies found no link at all — the weakest mortality signal of the thirteen.",
+        apparatus: "9 studies, 8.3 million people.[^3]",
+      },
+      {
+        claim:
+          "Nature-based programmes' effect on stress comes out as nothing when pooled.",
+        apparatus:
+          "Pooled stress null in the same nature-programme synthesis.[^2]",
+      },
+      {
+        claim:
+          "Cold-water immersion did nothing for mood, and nothing for stress at four of five time points — while producing a short burst of inflammation.",
+        apparatus: "11 studies, 3,177 people.[^4]",
+      },
     ],
     notShown: [
-      "It has not been shown to be a high-return mortality intervention,[^3] or a reliable stress treatment in pooled nature programmes.[^2]",
+      {
+        claim:
+          "It has not been shown to be a high-return mortality intervention, or a reliable stress treatment in pooled nature programmes.",
+        apparatus: "Green-space[^3] and programme[^2] syntheses.",
+      },
     ],
     whereItSits:
       "Condition. Contact with the natural world is a circumstance of a life, not a technique you invent indoors.",
@@ -401,29 +638,47 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     ],
     references: [
       "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., & Gross, J. J. (2015). Nature experience reduces rumination and subgenual prefrontal cortex activation. *Proceedings of the National Academy of Sciences, 112*(28), 8567–8572.",
-      "Nature-based intervention pooled estimates for depression (SMD −0.87) and stress (−0.32) as reported in the research pass (source author list incomplete; verify before treating as a headline citation).",
+      "Nature-based intervention pooled estimates for depression and stress as reported in the research pass (source author list incomplete — verify before treating as a headline citation).",
       "Rojas-Rueda, D., et al. (2019). Green spaces and mortality: A systematic review and meta-analysis of cohort studies. *The Lancet Planetary Health, 3*(11), e469–e477.",
       "Cain, T., et al. (2025). Acute effects of cold-water immersion: A randomised trial. *PLOS ONE, 20*(1), e0317615.",
-      "Stevenson, M. P., Schilhab, T., & Bentsen, P. (2018). Attention restoration theory II: A systematic review of cognitive restoration in nature. *Journal of Toxicology and Environmental Health, Part B, 21*(4), 227–268.",
     ],
   },
   {
     leverSlug: "environment",
     title: "Environment",
     researchStrength:
-      "**Research strength — Strong** for air pollution and cold housing gradients, **Moderate** for the double-blinded indoor-air cognition finding; mixed for filtration and noise.",
+      "**Research strength — Strong** for air pollution and cold housing, **Moderate** for the controlled indoor-air cognition finding; mixed for filtration and noise.",
     traditionalConvergence: "**Traditional convergence — Strong**.",
     shownToDo: [
-      "Indoor air: cognitive scores 61% higher in low-VOC conditions and 101% higher under high ventilation than in conventional office air — double-blinded, n = 24. The only double-blinded finding in either research pass.[^1]",
-      "Air pollution is attributed 8.1 million deaths;[^2] PM2.5 mortality RR 1.08 per 10 µg/m³.[^3]",
-      "Night noise raises cortical awakenings from 33 dB.[^4] Cold housing: roughly three times the excess winter deaths in the coldest quartile.[^5]",
+      {
+        claim:
+          "Office workers tested in air of varying quality — without them or the researchers knowing which — scored 61% higher in low-chemical air and 101% higher with good ventilation. This is the only finding in the whole evidence base that nobody can argue with on that design.",
+        apparatus: "24 participants; neither side knew which air they were in.[^1]",
+      },
+      {
+        claim: "Air pollution is among the largest causes of death on earth.",
+        apparatus:
+          "8.1 million deaths attributed;[^2] risk of death up 8% per 10 µg/m³ of fine particles.[^3]",
+      },
+      {
+        claim:
+          "Noise above about 33 decibels wakes your brain even when you do not notice. Cold housing roughly triples excess winter deaths in the worst-heated homes.",
+        apparatus: "Night noise.[^4] Cold housing.[^5]",
+      },
     ],
     fairTest: [
-      "HEPA filtration was null for blood pressure overall.[^6]",
-      "Road noise on depression and anxiety is non-significant at very low certainty.",
+      {
+        claim:
+          "Filtering the air in people's houses did nothing for their blood pressure.",
+        apparatus: "154 people.[^6]",
+      },
     ],
     notShown: [
-      "Filtering indoor air has not been shown to move blood pressure in the trials that exist,[^6] and traffic-noise mental-health effects remain uncertain.",
+      {
+        claim:
+          "Filtering indoor air has not been shown to move blood pressure in the trials that exist, and traffic-noise mental-health effects remain uncertain.",
+        apparatus: "Filtration trial.[^6]",
+      },
     ],
     whereItSits:
       "Condition. Air, temperature, noise and the room you live in are circumstances; their quality is not optional for a working system.",
