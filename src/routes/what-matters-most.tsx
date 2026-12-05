@@ -169,46 +169,27 @@ function WhatMattersTab({
       <section className="space-y-6">
         <SectionTitle>Conditions and capacities</SectionTitle>
         <Prose>
+          <p>Six of these are conditions you need. Seven are capacities you have.</p>
           <p>
-            <strong className="font-semibold text-white">
-              The six external pillars are conditions you need. The seven internal levers are
-              capacities you have.
-            </strong>
+            Locked in a room with nothing, you could still breathe, move, make sound, and work with
+            your attention, your thoughts and your feelings. You could not make money, find people,
+            grow food, get sunlight or change the air.
           </p>
           <p>
-            The test is simple. Locked in a room with access to nothing, what could you still do?
-            You could breathe, move, make sound, work with your mind, your emotions and your
-            attention, and restrain what you spend. You could not make money, find people, grow
-            food, get sunlight or change the air.
+            The difference shows up in what happens when something goes missing. Lose sleep and you
+            hallucinate within days. Lose food and the damage outlasts the recovery — in the one
+            careful study of starvation, the preoccupation with food and the mood disturbance stayed
+            long after the weight came back. Lose other people and it turns up in mortality figures.
+            There is nothing equivalent on the other side. Nobody has ever been harmed by a lack of
+            chanting.
           </p>
           <p>
-            The deprivation research draws the same line independently. Every external pillar has a
-            literature on what happens when it is taken away — sleep deprivation, starvation,
-            solitary confinement, income loss, cold housing, polluted air — with consequences that
-            are severe, fast and not substitutable. For the internal levers the question does not
-            form. There is no such thing as chanting deprivation.
+            So the six come first. Not because they work better. Because when one of them is
+            missing, nothing else holds.
           </p>
           <p>
-            So the conditions come first, because their absence breaks the system and nothing inside
-            takes root in a system that is breaking. That is not a ranking by effect size. It is an
-            ordering by necessity, which is the stronger claim.
-          </p>
-          <p>
-            That is the general answer.{" "}
-            <strong className="font-semibold text-white">
-              The answer for you is set by whichever one is actually missing.
-            </strong>{" "}
-            Someone with money, a partner they love and four hours of sleep a night does not need
-            the Sustenance lever — sleep is their whole problem and everything else is a
-            distraction. Someone sleeping well in a house they cannot afford has the opposite
-            problem.
-          </p>
-          <p>
-            This is also why population research understates the conditions. Income explains under
-            two per cent of the variance in life satisfaction across Britain, Germany, Australia and
-            the United States — because nearly everyone studied already has food and a roof. A
-            requirement that is almost always met has almost no variance, so it explains almost no
-            variance. Oxygen would explain none at all.
+            That is the general case. Yours depends on which one is actually missing — and usually
+            it is one, not six.
           </p>
         </Prose>
 
@@ -235,7 +216,7 @@ function WhatMattersTab({
           </div>
         </div>
         <p className="text-sm italic leading-relaxed text-[#9fb9cc]">
-          Locked in a room with access to nothing, what could you still do?
+          Six you need. Seven you can do.
         </p>
 
         <p className="rounded-2xl border border-[#7ec8e3]/25 bg-[#7ec8e3]/[0.06] px-5 py-4 text-[15px] leading-7 text-[#d2e4f0]">
@@ -254,26 +235,23 @@ function WhatMattersTab({
         <SectionTitle>Where the evidence is strongest</SectionTitle>
         <Prose>
           <p>
-            Not a ranking — the page has just argued against ranking necessities against each
-            other. Four notes, because they are informative:
-          </p>
-          <p>
             <strong className="font-semibold text-white">Sleep</strong> has the best evidence of
-            the thirteen, on both the deprivation side and the intervention side.
+            the thirteen, in both directions: what happens when you lose it, and what happens when
+            you fix it.
           </p>
           <p>
             <strong className="font-semibold text-white">Connection</strong> has the strongest
-            observational evidence in the framework and the weakest interventions — 14 of 20
-            randomised trials to reduce loneliness failed.
+            observational evidence here and the weakest interventions — 14 of 20 randomised trials
+            to reduce loneliness failed.
           </p>
           <p>
             <strong className="font-semibold text-white">Environment</strong> has the only
             double-blinded finding in either research pass.
           </p>
           <p>
-            <strong className="font-semibold text-white">Sustenance</strong> has the largest
-            deprivation gradient of anything here, and among the weakest results when tested as an
-            intervention.
+            <strong className="font-semibold text-white">Sustenance</strong> shows the widest gap of
+            anything here — 14.6 years of life expectancy between the top and bottom of the income
+            scale — and some of the weakest results when money is given as the intervention.
           </p>
         </Prose>
       </section>
@@ -373,6 +351,23 @@ function EvidenceTab({
             Not: take a life that already works and optimise it into bliss. The second is what most
             of this industry sells, and across two full passes, thirteen domains and eleven
             outcomes, we did not find the evidence for it.
+          </p>
+        </Prose>
+      </section>
+
+      <section className="space-y-5">
+        <SectionTitle>Why the numbers understate the conditions</SectionTitle>
+        <Prose>
+          <p>
+            Income explains under two per cent of the variance in life satisfaction across Britain,
+            Germany, Australia and the United States. That sounds like money barely matters, and it
+            is the opposite.
+          </p>
+          <p>
+            Nearly everyone in those studies already has food and a roof. A requirement that is
+            almost always met barely varies, so it can barely explain variation — the figure
+            measures how much money separates people who all have enough, not how much money
+            matters. Oxygen would come out at zero.
           </p>
         </Prose>
       </section>
