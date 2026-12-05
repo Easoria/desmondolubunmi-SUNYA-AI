@@ -153,6 +153,15 @@ function LeverHubPage() {
                 : undefined
             }
           />
+          <p className="mx-auto mt-4 max-w-4xl text-left text-xs tracking-wide text-[#9fb9cc]">
+            <Link
+              to="/evidence/levers/$leverSlug"
+              params={{ leverSlug: lever.slug }}
+              className="transition hover:text-[#7ec8e3]"
+            >
+              Evidence · What the research shows for {lever.name} →
+            </Link>
+          </p>
 
           {hasGroups ? (
             <div className="mt-12 space-y-10">

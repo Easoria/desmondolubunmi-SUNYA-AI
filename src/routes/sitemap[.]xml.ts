@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { getCompleteEvidenceMechanisms } from "@/data/evidence";
 import { getAllLeverPractices, getLeversInOrder } from "@/data/levers";
+import { LEVER_EVIDENCE_PAGES } from "@/data/what-matters-most";
 import { getAllTagProblemSlugs } from "@/lib/family-labels";
 import { supabaseAdmin } from "@/integrations/supabase/client.server";
 import { CANONICAL_ORIGIN, normalizePath } from "@/lib/seo";
@@ -24,7 +25,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/about", lastmod: generatedAt, changefreq: "monthly", priority: "0.8" },
           { path: "/philosophy", lastmod: generatedAt, changefreq: "monthly", priority: "0.9" },
           { path: "/practices", lastmod: generatedAt, changefreq: "weekly", priority: "0.9" },
-          { path: "/practices/where-to-begin", lastmod: generatedAt, changefreq: "monthly", priority: "0.85" },
+          { path: "/what-matters-most", lastmod: generatedAt, changefreq: "monthly", priority: "0.85" },
           { path: "/privacy", lastmod: generatedAt, changefreq: "yearly", priority: "0.5" },
           { path: "/terms", lastmod: generatedAt, changefreq: "yearly", priority: "0.5" },
           { path: "/gatherings", lastmod: generatedAt, changefreq: "weekly", priority: "0.8" },
@@ -80,12 +81,20 @@ export const Route = createFileRoute("/sitemap.xml")({
           priority: "0.8",
         }));
 
+        const leverEvidenceEntries: SitemapEntry[] = LEVER_EVIDENCE_PAGES.map((page) => ({
+          path: `/evidence/levers/${page.leverSlug}`,
+          lastmod: generatedAt,
+          changefreq: "monthly" as const,
+          priority: "0.8",
+        }));
+
         const all = [
           ...staticEntries,
           ...familyProblemEntries,
           ...practiceEntries,
           ...gatheringEntries,
           ...evidenceEntries,
+          ...leverEvidenceEntries,
         ];
 
         const urls = all

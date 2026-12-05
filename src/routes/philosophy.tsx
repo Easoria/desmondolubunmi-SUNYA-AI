@@ -443,7 +443,7 @@ const LEVERS = [
     slug: "nature" as const,
     blurb: {
       italic: "Restores biological coherence.",
-      rest: "Reach for this as a consistent daily practice for almost everyone — particularly those living in urban environments. The lowest-effort, highest-return baseline practice.",
+      rest: "Reach for this as a consistent daily practice for almost everyone — particularly those living in urban environments.",
     } satisfies LeverMapBlurb,
     group: "external" as const,
   },
@@ -1251,10 +1251,10 @@ function PhilosophyPage() {
               Find what helps <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              to="/practices/where-to-begin"
+              to="/what-matters-most"
               className="text-xs text-[#7ec8e3]/70 transition hover:text-[#7ec8e3]"
             >
-              Read the full order of operations →
+              What matters most →
             </Link>
           </div>
         </div>

@@ -203,6 +203,18 @@ function Reframe() {
             So the first question is not what to practise. It is which part of you is actually
             weakest — and that is usually not the part making the most noise.
           </p>
+          <p>
+            The research backs the narrow version of this and not the broad one: restoring something
+            missing is well evidenced, and improving someone who is already fine is barely evidenced
+            at all.{" "}
+            <Link
+              to="/what-matters-most"
+              className="text-[#7ec8e3] underline decoration-[#7ec8e3]/35 underline-offset-2 transition hover:text-white hover:decoration-white/50"
+            >
+              What matters most
+            </Link>
+            .
+          </p>
         </div>
 
         <div className="mt-10 flex justify-center">

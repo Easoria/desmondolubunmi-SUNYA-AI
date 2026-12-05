@@ -94,14 +94,14 @@ function ProblemsIndexPage() {
 
         <div className="mt-16 border-t border-white/10 pt-12">
           <p className="text-base leading-relaxed text-[#b8d4e8]/85 sm:text-[17px] sm:leading-8">
-            Not sure which of these fits?{" "}
+            This page is about you. For what the research says matters in general, see{" "}
             <Link
-              to="/practices/where-to-begin"
+              to="/what-matters-most"
               className="text-[#7ec8e3] underline decoration-[#7ec8e3]/35 underline-offset-2 transition hover:text-white hover:decoration-white/50"
             >
-              Where to begin
-            </Link>{" "}
-            maps the order of operations — or come to a{" "}
+              what matters most
+            </Link>
+            — or come to a{" "}
             <Link
               to="/gatherings"
               className="text-[#7ec8e3] underline decoration-[#7ec8e3]/35 underline-offset-2 transition hover:text-white hover:decoration-white/50"

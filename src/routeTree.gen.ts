@@ -33,6 +33,7 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TimelessSolutionRouteImport } from './routes/timeless-solution'
 import { Route as VisionRouteImport } from './routes/vision'
+import { Route as WhatMattersMostRouteImport } from './routes/what-matters-most'
 import { Route as WorkWithMeRouteImport } from './routes/work-with-me'
 import { Route as WritingRouteImport } from './routes/writing'
 import { Route as AdminBlogRouteImport } from './routes/admin.blog'
@@ -55,6 +56,7 @@ import { Route as ProblemsSlugRouteImport } from './routes/problems.$slug'
 import { Route as TimelessSolutionSlugRouteImport } from './routes/timeless-solution.$slug'
 import { Route as WritingSlugRouteImport } from './routes/writing.$slug'
 import { Route as ApiAdminBootstrapGatheringsRouteImport } from './routes/api/admin/bootstrap-gatherings'
+import { Route as EvidenceLeversLeverSlugRouteImport } from './routes/evidence.levers.$leverSlug'
 import { Route as LeversLeverSlugPracticeSlugRouteImport } from './routes/levers.$leverSlug.$practiceSlug'
 import { Route as LeversLeverSlugCompleteRouteImport } from './routes/levers.$leverSlug.complete'
 import { Route as PracticesLeverSlugPracticeSlugRouteImport } from './routes/practices.$leverSlug.$practiceSlug'
@@ -180,6 +182,11 @@ const VisionRoute = VisionRouteImport.update({
   path: '/vision',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WhatMattersMostRoute = WhatMattersMostRouteImport.update({
+  id: '/what-matters-most',
+  path: '/what-matters-most',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WorkWithMeRoute = WorkWithMeRouteImport.update({
   id: '/work-with-me',
   path: '/work-with-me',
@@ -291,6 +298,11 @@ const ApiAdminBootstrapGatheringsRoute =
     path: '/api/admin/bootstrap-gatherings',
     getParentRoute: () => rootRouteImport,
   } as any)
+const EvidenceLeversLeverSlugRoute = EvidenceLeversLeverSlugRouteImport.update({
+  id: '/levers/$leverSlug',
+  path: '/levers/$leverSlug',
+  getParentRoute: () => EvidenceRoute,
+} as any)
 const LeversLeverSlugPracticeSlugRoute =
   LeversLeverSlugPracticeSlugRouteImport.update({
     id: '/$practiceSlug',
@@ -340,6 +352,7 @@ export interface FileRoutesByFullPath {
   '/terms': typeof TermsRoute
   '/timeless-solution': typeof TimelessSolutionRouteWithChildren
   '/vision': typeof VisionRoute
+  '/what-matters-most': typeof WhatMattersMostRoute
   '/work-with-me': typeof WorkWithMeRoute
   '/writing': typeof WritingRouteWithChildren
   '/admin/blog': typeof AdminBlogRoute
@@ -362,6 +375,7 @@ export interface FileRoutesByFullPath {
   '/writing/$slug': typeof WritingSlugRoute
   '/problems/': typeof ProblemsIndexRoute
   '/api/admin/bootstrap-gatherings': typeof ApiAdminBootstrapGatheringsRoute
+  '/evidence/levers/$leverSlug': typeof EvidenceLeversLeverSlugRoute
   '/levers/$leverSlug/$practiceSlug': typeof LeversLeverSlugPracticeSlugRoute
   '/levers/$leverSlug/complete': typeof LeversLeverSlugCompleteRoute
   '/practices/$leverSlug/$practiceSlug': typeof PracticesLeverSlugPracticeSlugRoute
@@ -392,6 +406,7 @@ export interface FileRoutesByTo {
   '/terms': typeof TermsRoute
   '/timeless-solution': typeof TimelessSolutionRouteWithChildren
   '/vision': typeof VisionRoute
+  '/what-matters-most': typeof WhatMattersMostRoute
   '/work-with-me': typeof WorkWithMeRoute
   '/writing': typeof WritingRouteWithChildren
   '/admin/blog': typeof AdminBlogRoute
@@ -414,6 +429,7 @@ export interface FileRoutesByTo {
   '/writing/$slug': typeof WritingSlugRoute
   '/problems': typeof ProblemsIndexRoute
   '/api/admin/bootstrap-gatherings': typeof ApiAdminBootstrapGatheringsRoute
+  '/evidence/levers/$leverSlug': typeof EvidenceLeversLeverSlugRoute
   '/levers/$leverSlug/$practiceSlug': typeof LeversLeverSlugPracticeSlugRoute
   '/levers/$leverSlug/complete': typeof LeversLeverSlugCompleteRoute
   '/practices/$leverSlug/$practiceSlug': typeof PracticesLeverSlugPracticeSlugRoute
@@ -445,6 +461,7 @@ export interface FileRoutesById {
   '/terms': typeof TermsRoute
   '/timeless-solution': typeof TimelessSolutionRouteWithChildren
   '/vision': typeof VisionRoute
+  '/what-matters-most': typeof WhatMattersMostRoute
   '/work-with-me': typeof WorkWithMeRoute
   '/writing': typeof WritingRouteWithChildren
   '/admin/blog': typeof AdminBlogRoute
@@ -467,6 +484,7 @@ export interface FileRoutesById {
   '/writing/$slug': typeof WritingSlugRoute
   '/problems/': typeof ProblemsIndexRoute
   '/api/admin/bootstrap-gatherings': typeof ApiAdminBootstrapGatheringsRoute
+  '/evidence/levers/$leverSlug': typeof EvidenceLeversLeverSlugRoute
   '/levers/$leverSlug/$practiceSlug': typeof LeversLeverSlugPracticeSlugRoute
   '/levers/$leverSlug/complete': typeof LeversLeverSlugCompleteRoute
   '/practices/$leverSlug/$practiceSlug': typeof PracticesLeverSlugPracticeSlugRoute
@@ -499,6 +517,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/timeless-solution'
     | '/vision'
+    | '/what-matters-most'
     | '/work-with-me'
     | '/writing'
     | '/admin/blog'
@@ -521,6 +540,7 @@ export interface FileRouteTypes {
     | '/writing/$slug'
     | '/problems/'
     | '/api/admin/bootstrap-gatherings'
+    | '/evidence/levers/$leverSlug'
     | '/levers/$leverSlug/$practiceSlug'
     | '/levers/$leverSlug/complete'
     | '/practices/$leverSlug/$practiceSlug'
@@ -551,6 +571,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/timeless-solution'
     | '/vision'
+    | '/what-matters-most'
     | '/work-with-me'
     | '/writing'
     | '/admin/blog'
@@ -573,6 +594,7 @@ export interface FileRouteTypes {
     | '/writing/$slug'
     | '/problems'
     | '/api/admin/bootstrap-gatherings'
+    | '/evidence/levers/$leverSlug'
     | '/levers/$leverSlug/$practiceSlug'
     | '/levers/$leverSlug/complete'
     | '/practices/$leverSlug/$practiceSlug'
@@ -603,6 +625,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/timeless-solution'
     | '/vision'
+    | '/what-matters-most'
     | '/work-with-me'
     | '/writing'
     | '/admin/blog'
@@ -625,6 +648,7 @@ export interface FileRouteTypes {
     | '/writing/$slug'
     | '/problems/'
     | '/api/admin/bootstrap-gatherings'
+    | '/evidence/levers/$leverSlug'
     | '/levers/$leverSlug/$practiceSlug'
     | '/levers/$leverSlug/complete'
     | '/practices/$leverSlug/$practiceSlug'
@@ -656,6 +680,7 @@ export interface RootRouteChildren {
   TermsRoute: typeof TermsRoute
   TimelessSolutionRoute: typeof TimelessSolutionRouteWithChildren
   VisionRoute: typeof VisionRoute
+  WhatMattersMostRoute: typeof WhatMattersMostRoute
   WorkWithMeRoute: typeof WorkWithMeRoute
   WritingRoute: typeof WritingRouteWithChildren
   AdminBlogRoute: typeof AdminBlogRoute
@@ -841,6 +866,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VisionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/what-matters-most': {
+      id: '/what-matters-most'
+      path: '/what-matters-most'
+      fullPath: '/what-matters-most'
+      preLoaderRoute: typeof WhatMattersMostRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/work-with-me': {
       id: '/work-with-me'
       path: '/work-with-me'
@@ -995,6 +1027,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiAdminBootstrapGatheringsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/evidence/levers/$leverSlug': {
+      id: '/evidence/levers/$leverSlug'
+      path: '/levers/$leverSlug'
+      fullPath: '/evidence/levers/$leverSlug'
+      preLoaderRoute: typeof EvidenceLeversLeverSlugRouteImport
+      parentRoute: typeof EvidenceRoute
+    }
     '/levers/$leverSlug/$practiceSlug': {
       id: '/levers/$leverSlug/$practiceSlug'
       path: '/$practiceSlug'
@@ -1049,10 +1088,12 @@ const EssaysRouteWithChildren =
 
 interface EvidenceRouteChildren {
   EvidenceSlugRoute: typeof EvidenceSlugRoute
+  EvidenceLeversLeverSlugRoute: typeof EvidenceLeversLeverSlugRoute
 }
 
 const EvidenceRouteChildren: EvidenceRouteChildren = {
   EvidenceSlugRoute: EvidenceSlugRoute,
+  EvidenceLeversLeverSlugRoute: EvidenceLeversLeverSlugRoute,
 }
 
 const EvidenceRouteWithChildren = EvidenceRoute._addFileChildren(
@@ -1170,6 +1211,7 @@ const rootRouteChildren: RootRouteChildren = {
   TermsRoute: TermsRoute,
   TimelessSolutionRoute: TimelessSolutionRouteWithChildren,
   VisionRoute: VisionRoute,
+  WhatMattersMostRoute: WhatMattersMostRoute,
   WorkWithMeRoute: WorkWithMeRoute,
   WritingRoute: WritingRouteWithChildren,
   AdminBlogRoute: AdminBlogRoute,
