@@ -595,37 +595,43 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     shownToDo: [
       {
         claim:
-          "The strongest single result: a ninety-minute walk in nature reduced rumination, and reduced activity in the brain region associated with it, where a city walk of the same length did not.",
-        apparatus: "38 people, with brain imaging.[^1]",
+          "Roughly two hours a week outdoors in nature is the threshold associated with better health and wellbeing — whether in one long trip or several short local visits.",
+        apparatus:
+          "Nationally representative English survey, 19,806 people. Observational, not a randomised trial.[^1]",
+      },
+      {
+        claim:
+          "The strongest single experimental result: a ninety-minute walk in nature reduced rumination, and reduced activity in the brain region associated with it, where a city walk of the same length did not.",
+        apparatus: "38 people, with brain imaging.[^2]",
       },
       {
         claim: "Nature-based programmes reduce depression.",
-        apparatus: "14 studies in the pooled work.[^2]",
+        apparatus: "14 studies in the pooled work.[^3]",
       },
     ],
     fairTest: [
       {
         claim:
           "Living near green space is associated with dying slightly later, and two of the nine studies found no link at all — the weakest mortality signal of the thirteen.",
-        apparatus: "9 studies, 8.3 million people.[^3]",
+        apparatus: "9 studies, 8.3 million people.[^4]",
       },
       {
         claim:
           "Nature-based programmes' effect on stress comes out as nothing when pooled.",
         apparatus:
-          "Pooled stress null in the same nature-programme synthesis.[^2]",
+          "Pooled stress null in the same nature-programme synthesis.[^3]",
       },
       {
         claim:
           "Cold-water immersion did nothing for mood, and nothing for stress at four of five time points — while producing a short burst of inflammation.",
-        apparatus: "11 studies, 3,177 people.[^4]",
+        apparatus: "11 studies, 3,177 people.[^5]",
       },
     ],
     notShown: [
       {
         claim:
-          "It has not been shown to be a high-return mortality intervention, or a reliable stress treatment in pooled nature programmes.",
-        apparatus: "Green-space[^3] and programme[^2] syntheses.",
+          "It has not been shown to be a high-return mortality intervention, or a reliable stress treatment in pooled nature programmes. The two-hour weekly figure is an association from survey data, not proof that assigning people that dose would produce the same result.",
+        apparatus: "Two-hour threshold[^1] and green-space mortality.[^4]",
       },
     ],
     whereItSits:
@@ -637,6 +643,7 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "circadian-light-exposure-and-entrainment",
     ],
     references: [
+      "White, M. P., Alcock, I., Grellier, J., Wheeler, B. W., Hartig, T., Warber, S. L., Bone, A., Depledge, M. H., & Fleming, L. E. (2019). Spending at least 120 minutes a week in nature is associated with good health and wellbeing. *Scientific Reports, 9*(1), 7730. https://doi.org/10.1038/s41598-019-44097-3",
       "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., & Gross, J. J. (2015). Nature experience reduces rumination and subgenual prefrontal cortex activation. *Proceedings of the National Academy of Sciences, 112*(28), 8567–8572.",
       "Nature-based intervention pooled estimates for depression and stress as reported in the research pass (source author list incomplete — verify before treating as a headline citation).",
       "Rojas-Rueda, D., et al. (2019). Green spaces and mortality: A systematic review and meta-analysis of cohort studies. *The Lancet Planetary Health, 3*(11), e469–e477.",
