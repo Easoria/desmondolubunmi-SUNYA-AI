@@ -14,6 +14,7 @@ export {
   getLeverEvidencePage,
 } from "@/data/what-matters-most/levers";
 export { FAILURE_PATTERNS } from "@/data/what-matters-most/patterns";
+export { WHAT_MATTERS_REFERENCES } from "@/data/what-matters-most/references";
 
 export const WHAT_MATTERS_MOST = {
   title: "What Matters Most",

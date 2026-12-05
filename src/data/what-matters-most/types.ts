@@ -20,13 +20,18 @@ export type OutcomeId =
 export type LeverEvidencePage = {
   leverSlug: LeverSlug;
   title: string;
-  researchGrade: string;
-  traditionalGrade: string;
+  /** Full grade line with **markers**, matching mechanism pages. */
+  researchStrength: string;
+  /** Full traditional-convergence line with **markers**. */
+  traditionalConvergence: string;
+  /** Prose paragraphs; embed [^n] markers for footnotes. */
   shownToDo: string[];
   fairTest: string[];
   notShown: string[];
   whereItSits: string;
   mechanismSlugs: string[];
+  /** APA 7th entries, 1-indexed to match [^n] markers in the body. */
+  references: string[];
 };
 
 export type FailurePattern = {

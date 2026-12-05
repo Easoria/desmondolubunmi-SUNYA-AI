@@ -2,6 +2,11 @@ import { Link, createFileRoute, notFound } from "@tanstack/react-router";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
+import {
+  BoldMarkedText,
+  CitedText,
+  ReferenceList,
+} from "@/components/evidence/CitedText";
 import { getEvidenceMechanism } from "@/data/evidence";
 import { getLeverBySlug } from "@/data/levers";
 import { getLeverEvidencePage } from "@/data/what-matters-most";
@@ -74,6 +79,7 @@ function LeverEvidencePage() {
   const mechanisms = page.mechanismSlugs
     .map((slug) => getEvidenceMechanism(slug))
     .filter((m): m is NonNullable<typeof m> => Boolean(m && m.status === "complete"));
+  const idPrefix = `lever-${lever.slug}-fn`;
 
   return (
     <div className="min-h-screen bg-[#0a1628] text-white">
@@ -93,19 +99,17 @@ function LeverEvidencePage() {
           </Link>
         </p>
 
-        <header>
+        <header className="prose-article evidence-prose">
           <div className="label-eyebrow">Lever evidence</div>
           <h1 className="display mt-3 text-3xl text-white sm:text-5xl">
             {page.title} — what the evidence shows
           </h1>
-          <div className="mt-6 space-y-2 text-sm text-[#b8d4e8]">
+          <div className="mt-6 space-y-3 text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
             <p>
-              <span className="text-[#9fb9cc]">Research strength — </span>
-              {page.researchGrade}
+              <BoldMarkedText text={page.researchStrength} />
             </p>
             <p>
-              <span className="text-[#9fb9cc]">Traditional convergence — </span>
-              {page.traditionalGrade}
+              <BoldMarkedText text={page.traditionalConvergence} />
             </p>
           </div>
         </header>
@@ -114,7 +118,9 @@ function LeverEvidencePage() {
           <h2 className="display text-2xl text-white">What it has been shown to do</h2>
           <div className="space-y-4 text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
             {page.shownToDo.map((paragraph) => (
-              <p key={paragraph.slice(0, 48)}>{paragraph}</p>
+              <p key={paragraph.slice(0, 48)}>
+                <CitedText text={paragraph} idPrefix={idPrefix} />
+              </p>
             ))}
           </div>
         </section>
@@ -123,7 +129,9 @@ function LeverEvidencePage() {
           <h2 className="display text-2xl text-white">Whether it survives a fair test</h2>
           <div className="space-y-4 text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
             {page.fairTest.map((paragraph) => (
-              <p key={paragraph.slice(0, 48)}>{paragraph}</p>
+              <p key={paragraph.slice(0, 48)}>
+                <CitedText text={paragraph} idPrefix={idPrefix} />
+              </p>
             ))}
           </div>
         </section>
@@ -132,7 +140,9 @@ function LeverEvidencePage() {
           <h2 className="display text-2xl text-white">What it has not been shown to do</h2>
           <div className="space-y-4 text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
             {page.notShown.map((paragraph) => (
-              <p key={paragraph.slice(0, 48)}>{paragraph}</p>
+              <p key={paragraph.slice(0, 48)}>
+                <CitedText text={paragraph} idPrefix={idPrefix} />
+              </p>
             ))}
           </div>
         </section>
@@ -162,6 +172,8 @@ function LeverEvidencePage() {
             </ul>
           </section>
         ) : null}
+
+        <ReferenceList references={page.references} idPrefix={idPrefix} />
       </main>
       <Footer />
     </div>

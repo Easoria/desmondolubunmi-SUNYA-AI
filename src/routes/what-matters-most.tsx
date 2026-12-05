@@ -4,15 +4,32 @@ import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { getLeversInOrder, type LeverSlug } from "@/data/levers";
+import { ReferenceList } from "@/components/evidence/CitedText";
 import {
   FAILURE_PATTERNS,
   FINDING_GRID,
   OUTCOMES,
   WHAT_MATTERS_MOST,
+  WHAT_MATTERS_REFERENCES,
   countFilledCells,
 } from "@/data/what-matters-most";
 import type { WhatMattersTabId } from "@/data/what-matters-most";
 import { buildArticleSchema, buildBreadcrumbSchema, buildSeoHead } from "@/lib/seo";
+
+/** Superscript footnote marker linking to the page reference list. */
+function Fn({ n }: { n: number }) {
+  return (
+    <sup>
+      <a
+        href={`#fn-${n}`}
+        className="text-[#7ec8e3] no-underline hover:text-white"
+        aria-label={`Reference ${n}`}
+      >
+        {n}
+      </a>
+    </sup>
+  );
+}
 
 const TABS: Array<{ id: WhatMattersTabId; label: string }> = [
   { id: "what-matters", label: "What matters" },
@@ -141,6 +158,8 @@ function WhatMattersMostPage() {
           {tab === "lever-map" ? <LeverMapTab levers={levers} /> : null}
           {tab === "safety" ? <SafetyTab /> : null}
         </div>
+
+        <ReferenceList references={WHAT_MATTERS_REFERENCES} idPrefix="fn" />
       </main>
       <Footer />
     </div>
@@ -169,23 +188,31 @@ function WhatMattersTab({
       <section className="space-y-6">
         <SectionTitle>Conditions and capacities</SectionTitle>
         <Prose>
-          <p>Six of these are conditions you need. Seven are capacities you have.</p>
+          <p>
+            <strong className="font-semibold text-white">
+              Six of these are conditions you need. Seven are capacities you have.
+            </strong>
+          </p>
           <p>
             Locked in a room with nothing, you could still breathe, move, make sound, and work with
             your attention, your thoughts and your feelings. You could not make money, find people,
             grow food, get sunlight or change the air.
           </p>
           <p>
-            The difference shows up in what happens when something goes missing. Lose sleep and you
-            hallucinate within days. Lose food and the damage outlasts the recovery — in the one
-            careful study of starvation, the preoccupation with food and the mood disturbance stayed
-            long after the weight came back. Lose other people and it turns up in mortality figures.
-            There is nothing equivalent on the other side. Nobody has ever been harmed by a lack of
-            chanting.
+            The difference shows up in what happens when something goes missing. Lose sleep and
+            hallucinations begin somewhere between two and four days without it.
+            <Fn n={1} /> Lose food and the damage outlasts the recovery — in the most careful study
+            of human starvation, preoccupation with food and mood disturbance persisted in many
+            subjects after body weight had returned to normal.
+            <Fn n={2} /> Lose other people and it turns up in mortality figures: across 148 studies
+            and 308,849 people, those with stronger social relationships had 50% greater odds of
+            survival.
+            <Fn n={3} /> There is nothing equivalent on the other side. Nobody has ever been harmed
+            by a lack of chanting.
           </p>
           <p>
-            So the six come first. Not because they work better. Because when one of them is
-            missing, nothing else holds.
+            <strong className="font-semibold text-white">So the six come first.</strong> Not because
+            they work better. Because when one of them is missing, nothing else holds.
           </p>
           <p>
             That is the general case. Yours depends on which one is actually missing — and usually
@@ -235,23 +262,29 @@ function WhatMattersTab({
         <SectionTitle>Where the evidence is strongest</SectionTitle>
         <Prose>
           <p>
-            <strong className="font-semibold text-white">Sleep</strong> has the best evidence of
-            the thirteen, in both directions: what happens when you lose it, and what happens when
-            you fix it.
+            <strong className="font-semibold text-white">Sleep</strong> has the best evidence of the
+            thirteen, in both directions: what happens when you lose it,
+            <Fn n={1} /> and what happens when you fix it.
+            <Fn n={4} />
           </p>
           <p>
             <strong className="font-semibold text-white">Connection</strong> has the strongest
-            observational evidence here and the weakest interventions — 14 of 20 randomised trials
-            to reduce loneliness failed.
+            observational evidence here
+            <Fn n={3} /> and the weakest interventions — across 20 randomised trials, 14 failed to
+            significantly reduce loneliness.
+            <Fn n={5} />
           </p>
           <p>
             <strong className="font-semibold text-white">Environment</strong> has the only
             double-blinded finding in either research pass.
+            <Fn n={6} />
           </p>
           <p>
             <strong className="font-semibold text-white">Sustenance</strong> shows the widest gap of
-            anything here — 14.6 years of life expectancy between the top and bottom of the income
-            scale — and some of the weakest results when money is given as the intervention.
+            anything here — 14.6 years of life expectancy between the top and bottom one per cent of
+            US incomes
+            <Fn n={7} /> — and some of the weakest results when money is given as the intervention.
+            <Fn n={8} />
           </p>
         </Prose>
       </section>
@@ -316,13 +349,16 @@ function EvidenceTab({
           <p>
             The restoration side is strong, and some of it does not rest on anyone&apos;s
             self-report. Across 154 experimental studies and 1,338 effect sizes, every form of sleep
-            loss reduced positive affect — and of everything measured, positive affect was the
-            domain most consistently damaged. Dehydration of two per cent of body mass impairs
-            attention at g = −0.52. In a double-blinded study, office workers scored 61% higher on
-            cognitive tests in low-VOC air and 101% higher under high ventilation than in
-            conventional office conditions. Unemployment raises all-cause mortality by 63 per cent.
-            The life-expectancy gap between the top and bottom one per cent of US incomes is 14.6
-            years for men.
+            loss reduced positive affect, and of everything measured, positive affect was the domain
+            most consistently damaged.
+            <Fn n={9} /> Dehydration of two per cent of body mass impairs attention at g = −0.52.
+            <Fn n={10} /> In a double-blinded study, office workers scored 61% higher on cognitive
+            tests in low-VOC air and 101% higher under high ventilation than in conventional office
+            conditions.
+            <Fn n={6} /> Unemployment is associated with 63% higher all-cause mortality.
+            <Fn n={11} /> The life-expectancy gap between the top and bottom one per cent of US
+            incomes is 14.6 years for men.
+            <Fn n={7} />
           </p>
           <p>
             The other direction is where it falls apart. Against active control groups — people
@@ -331,13 +367,19 @@ function EvidenceTab({
           </p>
           <p>
             Mindfulness is not superior to active controls for wellbeing, across 136 trials and
-            11,605 people. Meditation&apos;s effect on compassion rose only when the study used a
+            11,605 people.
+            <Fn n={12} /> Meditation&apos;s effect on compassion rose only when the study used a
             waiting-list control rather than an active one, and only when the meditation teacher was
-            a co-author of the paper. Coherent breathing does not separate from credibility-matched
-            placebo breathing. Movement&apos;s wellbeing effect is d = 0.36 overall and falls in the
-            least biased trials. The MIND diet, over three years against a calorie-matched control
-            diet, did nothing for cognition. A thousand dollars a month for three years reduced
-            stress in the first year and nothing by the third.
+            a co-author of the paper.
+            <Fn n={13} /> Coherent breathing did not separate from credibility-matched placebo
+            breathing in a trial of 400 people.
+            <Fn n={14} /> Movement&apos;s effect on subjective wellbeing is d = 0.36 and falls in
+            the least biased trials.
+            <Fn n={15} /> The MIND diet, over three years against a calorie-matched control diet,
+            did nothing for cognition.
+            <Fn n={16} /> Across 38 cash-transfer studies and 111,066 people, giving people money
+            improved mental health and wellbeing at d = 0.13 — smaller than psychotherapy.
+            <Fn n={8} />
           </p>
           <p>
             This is not a fact about meditation and it is not a fact about money. It is a fact about
@@ -360,8 +402,8 @@ function EvidenceTab({
         <Prose>
           <p>
             Income explains under two per cent of the variance in life satisfaction across Britain,
-            Germany, Australia and the United States. That sounds like money barely matters, and it
-            is the opposite.
+            Germany, Australia and the United States.
+            <Fn n={17} /> That sounds like money barely matters, and it is the opposite.
           </p>
           <p>
             Nearly everyone in those studies already has food and a roof. A requirement that is
@@ -383,11 +425,15 @@ function EvidenceTab({
             kinder.
           </p>
           <p>
-            Across thirteen domains and eight inner-state outcomes,{" "}
+            We searched all thirteen levers against all eight of these inner-state outcomes.{" "}
             <strong className="font-semibold text-white">
-              {empty} of {total} possible findings do not exist.
+              Of {total} possible findings, {empty} do not exist.
             </strong>{" "}
-            Contentment has been studied for none of the thirteen. Composure for one.
+            Contentment has been studied for none of the thirteen. Composure for one.{" "}
+            <em className="italic text-[#d2e4f0]">
+              (That count is our own, from our own searches — no published paper reports it, and you
+              are welcome to check it.)
+            </em>
           </p>
           <p>
             These are not minor outcomes. For most people they are the whole point. The research has
@@ -438,7 +484,8 @@ function EvidenceTab({
             </tbody>
           </table>
           <p className="mt-4 text-sm text-[#9fb9cc]">
-            {empty} of {total}. Contentment has been studied for none of the thirteen.
+            {empty} of {total}. Contentment has been studied for none of the thirteen. Our own
+            count, from our own searches.
           </p>
         </div>
 
@@ -455,7 +502,8 @@ function EvidenceTab({
             );
           })}
           <p className="pt-2 text-sm text-[#9fb9cc]">
-            {empty} of {total}. Contentment has been studied for none of the thirteen.
+            {empty} of {total}. Contentment has been studied for none of the thirteen. Our own
+            count, from our own searches.
           </p>
         </div>
       </section>
@@ -526,9 +574,9 @@ function SequenceTab() {
                 </strong>{" "}
                 Once the conditions are stable enough to practise, breath is the fastest-acting and
                 lowest-barrier thing here — it needs no experience, no belief and no particular
-                state of readiness, it produces measurable physiological change within minutes, and
-                it is safe for almost everyone. That makes it a sensible default, not a rule. If
-                what is missing points somewhere else, go there.
+                state of readiness, it produces measurable physiological change within minutes,
+                <Fn n={18} /> and it is safe for almost everyone. That makes it a sensible default,
+                not a rule. If what is missing points somewhere else, go there.
               </p>
             </Prose>
           </div>
