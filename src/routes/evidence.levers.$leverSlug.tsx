@@ -4,7 +4,7 @@ import { Footer } from "@/components/site/Footer";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import {
   BoldMarkedText,
-  CitedText,
+  FindingBlock,
   ReferenceList,
 } from "@/components/evidence/CitedText";
 import { getEvidenceMechanism } from "@/data/evidence";
@@ -114,35 +114,54 @@ function LeverEvidencePage() {
           </div>
         </header>
 
-        <section className="mt-12 space-y-4">
+        <section className="mt-12 space-y-5">
           <h2 className="display text-2xl text-white">What it has been shown to do</h2>
-          <div className="space-y-4 text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
-            {page.shownToDo.map((paragraph) => (
-              <p key={paragraph.slice(0, 48)}>
-                <CitedText text={paragraph} idPrefix={idPrefix} />
-              </p>
+          <div className="space-y-5">
+            {page.shownToDo.map((finding) => (
+              <FindingBlock
+                key={finding.claim.slice(0, 48)}
+                claim={finding.claim}
+                apparatus={finding.apparatus}
+                idPrefix={idPrefix}
+              />
             ))}
           </div>
         </section>
 
-        <section className="mt-12 space-y-4">
+        <section className="mt-12 space-y-5">
           <h2 className="display text-2xl text-white">Whether it survives a fair test</h2>
-          <div className="space-y-4 text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
-            {page.fairTest.map((paragraph) => (
-              <p key={paragraph.slice(0, 48)}>
-                <CitedText text={paragraph} idPrefix={idPrefix} />
-              </p>
+          <p className="text-sm text-[#9fb9cc]">
+            For what a fair comparison means on this site, see{" "}
+            <Link
+              to="/what-matters-most"
+              className="text-[#7ec8e3] underline decoration-[#7ec8e3]/35 underline-offset-2 hover:text-white"
+            >
+              How to read a result like this
+            </Link>{" "}
+            on What Matters Most.
+          </p>
+          <div className="space-y-5">
+            {page.fairTest.map((finding) => (
+              <FindingBlock
+                key={finding.claim.slice(0, 48)}
+                claim={finding.claim}
+                apparatus={finding.apparatus}
+                idPrefix={idPrefix}
+              />
             ))}
           </div>
         </section>
 
-        <section className="mt-12 space-y-4">
+        <section className="mt-12 space-y-5">
           <h2 className="display text-2xl text-white">What it has not been shown to do</h2>
-          <div className="space-y-4 text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
-            {page.notShown.map((paragraph) => (
-              <p key={paragraph.slice(0, 48)}>
-                <CitedText text={paragraph} idPrefix={idPrefix} />
-              </p>
+          <div className="space-y-5">
+            {page.notShown.map((finding) => (
+              <FindingBlock
+                key={finding.claim.slice(0, 48)}
+                claim={finding.claim}
+                apparatus={finding.apparatus}
+                idPrefix={idPrefix}
+              />
             ))}
           </div>
         </section>

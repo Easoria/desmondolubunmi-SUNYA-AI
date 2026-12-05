@@ -152,7 +152,7 @@ function WhatMattersMostPage() {
             <WhatMattersTab bySlug={bySlug} />
           ) : null}
           {tab === "the-evidence" ? (
-            <EvidenceTab filled={filled} empty={empty} total={total} bySlug={bySlug} />
+            <EvidenceTab empty={empty} total={total} />
           ) : null}
           {tab === "the-sequence" ? <SequenceTab /> : null}
           {tab === "lever-map" ? <LeverMapTab levers={levers} /> : null}
@@ -178,6 +178,10 @@ function SectionTitle({ children }: { children: ReactNode }) {
   return <h2 className="display text-2xl text-white sm:text-3xl">{children}</h2>;
 }
 
+function Apparatus({ children }: { children: ReactNode }) {
+  return <p className="text-[0.85rem] italic leading-6 text-[#9fb9cc]">{children}</p>;
+}
+
 function WhatMattersTab({
   bySlug,
 }: {
@@ -198,17 +202,26 @@ function WhatMattersTab({
             your attention, your thoughts and your feelings. You could not make money, find people,
             grow food, get sunlight or change the air.
           </p>
+          <p>The difference shows up in what happens when something goes missing.</p>
           <p>
-            The difference shows up in what happens when something goes missing. Lose sleep and
-            hallucinations begin somewhere between two and four days without it.
-            <Fn n={1} /> Lose food and the damage outlasts the recovery — in the most careful study
-            of human starvation, preoccupation with food and mood disturbance persisted in many
-            subjects after body weight had returned to normal.
-            <Fn n={2} /> Lose other people and it turns up in mortality figures: across 148 studies
-            and 308,849 people, those with stronger social relationships had 50% greater odds of
-            survival.
-            <Fn n={3} /> There is nothing equivalent on the other side. Nobody has ever been harmed
-            by a lack of chanting.
+            Go without sleep and hallucinations start somewhere between the second and fourth day.
+            <Fn n={1} />
+          </p>
+          <p>
+            Go without enough food and the damage outlasts the recovery. In the most careful study
+            ever done on human starvation, men who had regained all their lost weight were still
+            preoccupied with food, and still low in mood, long afterwards.
+            <Fn n={2} />
+          </p>
+          <p>
+            Go without other people and it shortens your life. The largest review of the question
+            put the risk of having weak social ties at roughly the same level as smoking, and higher
+            than being obese.
+            <Fn n={3} />
+          </p>
+          <p>
+            There is nothing equivalent on the other side. Nobody has ever been harmed by a lack of
+            chanting.
           </p>
           <p>
             <strong className="font-semibold text-white">So the six come first.</strong> Not because
@@ -258,50 +271,91 @@ function WhatMattersTab({
         </p>
       </section>
 
-      <section className="space-y-5">
+      <section className="space-y-8">
         <SectionTitle>Where the evidence is strongest</SectionTitle>
-        <Prose>
-          <p>
-            <strong className="font-semibold text-white">Sleep</strong> has the best evidence of the
-            thirteen, in both directions: what happens when you lose it,
-            <Fn n={1} /> and what happens when you fix it.
-            <Fn n={4} />
-          </p>
-          <p>
-            <strong className="font-semibold text-white">Connection</strong> has the strongest
-            observational evidence here
-            <Fn n={3} /> and the weakest interventions — across 20 randomised trials, 14 failed to
-            significantly reduce loneliness.
-            <Fn n={5} />
-          </p>
-          <p>
-            <strong className="font-semibold text-white">Environment</strong> has the only
-            double-blinded finding in either research pass.
-            <Fn n={6} />
-          </p>
-          <p>
-            <strong className="font-semibold text-white">Sustenance</strong> shows the widest gap of
-            anything here — 14.6 years of life expectancy between the top and bottom one per cent of
-            US incomes
-            <Fn n={7} /> — and some of the weakest results when money is given as the intervention.
-            <Fn n={8} />
-          </p>
-        </Prose>
+        <div className="space-y-7">
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">
+                Sleep — the best evidence of the thirteen.
+              </strong>
+            </p>
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              Both directions are well established: what losing it does to you, and what fixing it
+              does for you.
+            </p>
+            <Apparatus>
+              Deprivation: 154 experiments over fifty years.
+              <Fn n={9} /> Improvement: 65 trials, 8,608 people.
+              <Fn n={4} />
+            </Apparatus>
+          </div>
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">
+                Connection — strong evidence that it matters, weak evidence that we know how to fix
+                it.
+              </strong>
+            </p>
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              Being poorly connected predicts dying earlier about as reliably as smoking does. But
+              when researchers have tried to make lonely people less lonely, most attempts have
+              failed.
+            </p>
+            <Apparatus>
+              148 studies, 308,849 people.
+              <Fn n={3} /> Of 20 trials designed to reduce loneliness, 14 produced no significant
+              change.
+              <Fn n={5} />
+            </Apparatus>
+          </div>
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">
+                Environment — the most rigorous single finding in the whole evidence base.
+              </strong>
+            </p>
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              Office workers were tested on different days in air of different quality. Neither they
+              nor the researchers knew which air they were breathing. Scores were 61% higher in
+              low-chemical air, and 101% higher with good ventilation.
+            </p>
+            <Apparatus>
+              One controlled exposure study, 24 participants.
+              <Fn n={6} />
+            </Apparatus>
+          </div>
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">
+                Sustenance — the widest gap of anything here, and some of the weakest results when
+                tested.
+              </strong>
+            </p>
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              The richest one per cent of American men live 14.6 years longer than the poorest one
+              per cent. But giving people money improves their mental health far less than a gap that
+              size would lead you to expect.
+            </p>
+            <Apparatus>
+              Income and life expectancy: US tax and mortality records, 1.4 billion person-years.
+              <Fn n={7} /> Cash transfers: 38 studies, 111,066 people, a small improvement — less
+              than psychotherapy achieves.
+              <Fn n={8} />
+            </Apparatus>
+          </div>
+        </div>
       </section>
     </div>
   );
 }
 
 function EvidenceTab({
-  filled,
   empty,
   total,
-  bySlug,
 }: {
-  filled: number;
   empty: number;
   total: number;
-  bySlug: Record<string, { name: string; slug: string; number: number }>;
 }) {
   const levers = getLeversInOrder();
 
@@ -331,14 +385,13 @@ function EvidenceTab({
         </Prose>
       </section>
 
-      <section className="space-y-5">
+      <section className="space-y-6">
         <SectionTitle>What this evidence can establish</SectionTitle>
         <Prose>
           <p>
-            Two research passes covered all thirteen levers against eleven outcomes: all-cause
-            mortality, depression, anxiety, life satisfaction, perceived stress, positive affect,
-            mental chatter, composure, mental clarity, nervous-system state and contentment. One
-            pattern came out clearer than anything else.
+            Two research passes covered all thirteen levers against eleven different measures of
+            wellbeing — from risk of death to how much your mind races. One pattern came out clearer
+            than anything else.
           </p>
           <p>
             <strong className="font-semibold text-white">
@@ -346,71 +399,161 @@ function EvidenceTab({
               anywhere is improving someone who is already working.
             </strong>
           </p>
-          <p>
-            The restoration side is strong, and some of it does not rest on anyone&apos;s
-            self-report. Across 154 experimental studies and 1,338 effect sizes, every form of sleep
-            loss reduced positive affect, and of everything measured, positive affect was the domain
-            most consistently damaged.
-            <Fn n={9} /> Dehydration of two per cent of body mass impairs attention at g = −0.52.
-            <Fn n={10} /> In a double-blinded study, office workers scored 61% higher on cognitive
-            tests in low-VOC air and 101% higher under high ventilation than in conventional office
-            conditions.
-            <Fn n={6} /> Unemployment is associated with 63% higher all-cause mortality.
-            <Fn n={11} /> The life-expectancy gap between the top and bottom one per cent of US
-            incomes is 14.6 years for men.
-            <Fn n={7} />
+        </Prose>
+
+        <div className="space-y-6">
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">
+                Losing sleep takes away your capacity to feel good.
+              </strong>{" "}
+              Fifty years of experiments — 154 studies — found that every way of shortening or
+              interrupting sleep reduced good feeling, and that of everything measured, this was the
+              most consistent effect of all. It is not simply that you feel worse. You become less
+              able to feel well.
+              <Fn n={9} />
+            </p>
+          </div>
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">
+                Being slightly dehydrated measurably blunts your attention.
+              </strong>{" "}
+              Two per cent of your body weight in water is enough to do it.
+              <Fn n={10} />
+            </p>
+          </div>
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">
+                Bad air makes you think worse — and this is the one finding here that nobody can
+                argue with.
+              </strong>{" "}
+              Office workers were tested in air of different quality without knowing which air they
+              were in. Neither did the researchers. Scores were 61% higher in low-chemical air and
+              101% higher with good ventilation.
+              <Fn n={6} />
+            </p>
+          </div>
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">Losing your job shortens your life.</strong>{" "}
+              Across 42 studies, unemployment carried a 63% higher risk of death.
+              <Fn n={11} />
+            </p>
+          </div>
+          <div className="space-y-1.5">
+            <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+              <strong className="font-semibold text-white">
+                Being poor shortens it a great deal more.
+              </strong>{" "}
+              Between the richest and poorest one per cent of American men, the gap in life
+              expectancy is 14.6 years.
+              <Fn n={7} />
+            </p>
+          </div>
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+            None of those rests on anyone&apos;s opinion of how they feel. Several were measured
+            without the participants knowing what was being tested.
           </p>
-          <p>
-            The other direction is where it falls apart. Against active control groups — people
-            given something else plausible rather than nothing — the picture changes across the
-            entire field.
+        </div>
+
+        <aside className="rounded-2xl border border-[#7ec8e3]/30 bg-[#7ec8e3]/[0.07] px-5 py-6 sm:px-7">
+          <p className="display text-xl text-white sm:text-2xl">How to read a result like this</p>
+          <div className="mt-4 space-y-4 text-[15px] leading-7 text-[#d2e4f0] sm:text-base sm:leading-8">
+            <p>
+              Most research on wellbeing compares people who did the thing against people who did
+              nothing at all. That is a weak test. Being in a study does some of the work by itself —
+              somebody is paying you attention, you expect to improve, and you know which group you
+              are in.
+            </p>
+            <p>
+              The stronger test gives the comparison group something else plausible to do. If the
+              thing being tested is better than <em className="italic">that</em>, the effect is
+              probably real.
+            </p>
+            <p>
+              <strong className="font-semibold text-white">
+                Almost everything in this field looks good against the weak test. Much less survives
+                the strong one.
+              </strong>{" "}
+              That distinction does more work on this page than any single number.
+            </p>
+          </div>
+        </aside>
+
+        <div className="space-y-5">
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+            <strong className="font-semibold text-white">
+              Against the strong test, most of this field stops working.
+            </strong>
           </p>
-          <p>
-            Mindfulness is not superior to active controls for wellbeing, across 136 trials and
-            11,605 people.
-            <Fn n={12} /> Meditation&apos;s effect on compassion rose only when the study used a
-            waiting-list control rather than an active one, and only when the meditation teacher was
-            a co-author of the paper.
-            <Fn n={13} /> Coherent breathing did not separate from credibility-matched placebo
-            breathing in a trial of 400 people.
-            <Fn n={14} /> Movement&apos;s effect on subjective wellbeing is d = 0.36 and falls in
-            the least biased trials.
-            <Fn n={15} /> The MIND diet, over three years against a calorie-matched control diet,
-            did nothing for cognition.
-            <Fn n={16} /> Across 38 cash-transfer studies and 111,066 people, giving people money
-            improved mental health and wellbeing at d = 0.13 — smaller than psychotherapy.
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+            Mindfulness courses turn out to be no better than the other things people were given
+            instead — across 136 trials and 11,605 participants.
+            <Fn n={12} />
+          </p>
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+            Meditation only improved compassion in studies using the weak comparison. And only when
+            the meditation teacher was one of the authors of the paper.
+            <Fn n={13} />
+          </p>
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+            Slow, paced breathing performed no better than a placebo breathing pattern that
+            participants found just as convincing, in a trial of 400 people.
+            <Fn n={14} />
+          </p>
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+            Exercise&apos;s effect on wellbeing is small, and gets smaller in the better-designed
+            studies.
+            <Fn n={15} />
+          </p>
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+            The MIND diet was given to 604 people for three years against a carefully matched
+            control diet. It did nothing measurable for their thinking.
+            <Fn n={16} />
+          </p>
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
+            And giving people money improves their mental health considerably less than
+            psychotherapy does, across 38 studies and 111,066 people.
             <Fn n={8} />
           </p>
-          <p>
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
             This is not a fact about meditation and it is not a fact about money. It is a fact about
             the field.
           </p>
-          <p>
+          <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
             So the claim this framework makes is narrow, and it is the useful one.{" "}
             <strong className="font-semibold text-white">
               Find what is missing and restore it.
             </strong>{" "}
             Not: take a life that already works and optimise it into bliss. The second is what most
-            of this industry sells, and across two full passes, thirteen domains and eleven
-            outcomes, we did not find the evidence for it.
+            of this industry sells, and across two full passes, thirteen levers and eleven measures,
+            we did not find the evidence for it.
           </p>
-        </Prose>
+        </div>
       </section>
 
       <section className="space-y-5">
         <SectionTitle>Why the numbers understate the conditions</SectionTitle>
         <Prose>
           <p>
-            Income explains under two per cent of the variance in life satisfaction across Britain,
-            Germany, Australia and the United States.
-            <Fn n={17} /> That sounds like money barely matters, and it is the opposite.
+            Here is a figure that looks like it contradicts everything above.{" "}
+            <strong className="font-semibold text-white">
+              Income accounts for under two per cent of the difference in life satisfaction between
+              people
+            </strong>
+            , across Britain, Germany, Australia and the United States.
+            <Fn n={17} />
           </p>
+          <p>That sounds like money barely matters. It means close to the opposite.</p>
           <p>
-            Nearly everyone in those studies already has food and a roof. A requirement that is
-            almost always met barely varies, so it can barely explain variation — the figure
-            measures how much money separates people who all have enough, not how much money
-            matters. Oxygen would come out at zero.
+            Nearly everyone in those studies already has food and a roof. When almost everybody has
+            enough of something, that thing cannot explain why some of them are happier than others —
+            there is nothing left for it to explain. The figure measures how much money separates
+            people who all have enough. It does not measure how much money matters.
           </p>
+          <p>Run the same calculation on oxygen and it would come out at zero.</p>
         </Prose>
       </section>
 
@@ -419,30 +562,29 @@ function EvidenceTab({
         <Prose>
           <p>One more thing, and it is why this page gives you no league table.</p>
           <p>
-            Four of those outcomes are almost entirely unstudied. Whether anything produces a quiet
-            mind free of chatter. Whether anything builds composure. Whether anything produces
-            contentment that does not depend on acquiring more. Whether anything makes a person
-            kinder.
+            Four of the things people most want from this are almost entirely unstudied. Whether
+            anything produces a quiet mind. Whether anything makes you better at holding yourself
+            together. Whether anything produces the kind of contentment that does not depend on
+            getting more. Whether anything makes a person kinder.
           </p>
           <p>
-            We searched all thirteen levers against all eight of these inner-state outcomes.{" "}
+            We looked for all four across all thirteen levers.{" "}
             <strong className="font-semibold text-white">
               Of {total} possible findings, {empty} do not exist.
             </strong>{" "}
-            Contentment has been studied for none of the thirteen. Composure for one.{" "}
-            <em className="italic text-[#d2e4f0]">
-              (That count is our own, from our own searches — no published paper reports it, and you
-              are welcome to check it.)
-            </em>
+            Contentment has been studied for none of the thirteen. Composure for one.
+          </p>
+          <p className="italic text-[#d2e4f0]">
+            (That count is ours, from our own searches. No published paper reports it, and you are
+            welcome to check it.)
           </p>
           <p>
             These are not minor outcomes. For most people they are the whole point. The research has
-            not reached them, which means anyone ranking wellbeing practices against them is
-            guessing — including this page, which is why it does not.
+            not reached them — which means anybody ranking wellbeing practices against them is
+            guessing, including this page, which is why it does not.
           </p>
         </Prose>
 
-        {/* Desktop / tablet grid */}
         <div className="mt-8 hidden overflow-x-auto sm:block">
           <table className="w-full min-w-[40rem] border-collapse text-left">
             <thead>
@@ -489,7 +631,6 @@ function EvidenceTab({
           </p>
         </div>
 
-        {/* Phone collapse */}
         <div className="mt-6 space-y-3 sm:hidden">
           {OUTCOMES.map((outcome) => {
             const studied = levers.filter(
@@ -573,8 +714,9 @@ function SequenceTab() {
                   Breath is the usual way in, and not because it does the most.
                 </strong>{" "}
                 Once the conditions are stable enough to practise, breath is the fastest-acting and
-                lowest-barrier thing here — it needs no experience, no belief and no particular
-                state of readiness, it produces measurable physiological change within minutes,
+                lowest-barrier thing here. It needs no experience, no belief and no particular state
+                of readiness; it changes your heart rate and blood pressure within minutes of
+                starting;
                 <Fn n={18} /> and it is safe for almost everyone. That makes it a sensible default,
                 not a rule. If what is missing points somewhere else, go there.
               </p>

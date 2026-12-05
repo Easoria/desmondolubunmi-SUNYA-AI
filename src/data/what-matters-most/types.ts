@@ -17,6 +17,14 @@ export type OutcomeId =
   | "contentment"
   | "kindness";
 
+/** Spec 52 v4 — plain claim first; numbers in the apparatus line beneath. */
+export type EvidenceFinding = {
+  /** Plain-language claim; may include **bold** markers. */
+  claim: string;
+  /** Optional italic apparatus line with study sizes and [^n] footnotes. */
+  apparatus?: string;
+};
+
 export type LeverEvidencePage = {
   leverSlug: LeverSlug;
   title: string;
@@ -24,10 +32,9 @@ export type LeverEvidencePage = {
   researchStrength: string;
   /** Full traditional-convergence line with **markers**. */
   traditionalConvergence: string;
-  /** Prose paragraphs; embed [^n] markers for footnotes. */
-  shownToDo: string[];
-  fairTest: string[];
-  notShown: string[];
+  shownToDo: EvidenceFinding[];
+  fairTest: EvidenceFinding[];
+  notShown: EvidenceFinding[];
   whereItSits: string;
   mechanismSlugs: string[];
   /** APA 7th entries, 1-indexed to match [^n] markers in the body. */
