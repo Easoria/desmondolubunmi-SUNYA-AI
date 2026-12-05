@@ -66,10 +66,13 @@ export function getFrameworkLinkTerms(): FrameworkLinkTerm[] {
     add(name, hub, true);
   }
 
-  // In-page zone anchors on /practices/where-to-begin
-  for (let zone = 1; zone <= 5; zone++) {
-    add(`Zone ${zone}`, `#zone-${zone}`, false);
-  }
+  // Spec 52 — failure-pattern labels on /what-matters-most (Sequence tab)
+  add("Survival Crisis", "/what-matters-most", false);
+  add("Nervous System Collapse", "/what-matters-most", false);
+  add("Emotional Accumulation", "/what-matters-most", false);
+  add("Mental Fragmentation", "/what-matters-most", false);
+  add("The Hollow Seeker", "/what-matters-most", false);
+  add("What Matters Most", "/what-matters-most", false);
 
   return [...byPhrase.values()].sort((a, b) => b.phrase.length - a.phrase.length);
 }

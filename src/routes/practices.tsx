@@ -142,15 +142,21 @@ function PracticesIndexPage() {
           </div>
 
           <p className="mx-auto mt-12 max-w-3xl text-center text-sm text-[#b8d4e8]">
-            Not sure where to start? Use the order of operations — which zone you are in, which
-            lever matters first, and what can wait.
+            For what the research says matters in general, and which levers the evidence can speak
+            for, see what matters most. For what matters for you right now, start where you are.
           </p>
-          <div className="mt-4 flex flex-col items-center gap-3 text-center sm:flex-row sm:justify-center">
+          <div className="mt-4 flex flex-col items-center gap-3 text-center sm:flex-row sm:justify-center sm:gap-6">
             <Link
-              to="/practices/where-to-begin"
+              to="/what-matters-most"
               className="inline-flex items-center gap-2 text-sm text-[#7ec8e3] transition hover:text-white"
             >
-              Where to begin →
+              What matters most →
+            </Link>
+            <Link
+              to="/problems"
+              className="inline-flex items-center gap-2 text-sm text-[#7ec8e3] transition hover:text-white"
+            >
+              Find what helps →
             </Link>
           </div>
         </div>

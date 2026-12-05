@@ -109,6 +109,17 @@ function EvidenceIndexPage() {
             handles a thought. There are far fewer of those than there are practices. Each one is
             set out below with what the research shows, including where it shows very little.
           </p>
+          <p className="mt-5 text-sm leading-relaxed text-[#b8d4e8]/85">
+            For the ordering across the thirteen levers — what matters in general, and what the
+            evidence can establish — see{" "}
+            <Link
+              to="/what-matters-most"
+              className="text-[#7ec8e3] underline decoration-[#7ec8e3]/35 underline-offset-2 transition hover:text-white hover:decoration-white/50"
+            >
+              what matters most
+            </Link>
+            .
+          </p>
         </header>
 
         {/* 2 · Opening statement */}
