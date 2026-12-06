@@ -26,11 +26,11 @@ export const PROBLEM_START_HERE: Record<string, ProblemStartHereEntry[]> = {
     },
     {
       leverSlug: "mind",
-      practiceSlug: "bringing-on-the-sensation",
-      name: "Bringing On the Sensation",
+      practiceSlug: "facing-things-on-purpose",
+      name: "Facing Things on Purpose",
       whyFirst:
-        "The first three settle the system when it is running hot. The fourth is for a specific case: if what frightens you most is the sensations themselves — the heartbeat, the breathlessness, the unreality — then calming them is only half the work, and the research on that particular fear points somewhere else.",
-      mechanisms: [{ slug: "interoception-and-body-scan", name: "Interoception and body scan" }],
+        "The first three settle the system when it is running hot. If what frightens you most is the sensations themselves — the heartbeat, the breathlessness, the unreality — stay with them when they arrive rather than checking, bracing or distracting. That is the same practice as facing anything else.",
+      mechanisms: [],
       addressesCause: true,
     },
   ],

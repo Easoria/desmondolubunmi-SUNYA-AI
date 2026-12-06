@@ -233,7 +233,7 @@ export const awarenessLever: Lever = {
         "non-sleep-deep-rest",
         "whole-system-awareness",
         "compassionate-presence",
-        "bringing-on-the-sensation",
+        "facing-things-on-purpose",
       ],
       metaTitle: "Reading Your Vital State — How to Practise It | Sunya",
       metaDescription: "Holding awareness on how settled or agitated your system is as a whole. Where other practices work on it indirectly, this one places attention on it directly.",
@@ -257,8 +257,8 @@ export const awarenessLever: Lever = {
             reason: "Adjacent in source order within the same lever sequence."
           },
           {
-            slug: "bringing-on-the-sensation",
-            reason: "Notices the internal state; Bringing On the Sensation provokes it deliberately.",
+            slug: "facing-things-on-purpose",
+            reason: "Notices what is happening inside; facing stays with it when it is unwelcome.",
           },
         ]
       }
