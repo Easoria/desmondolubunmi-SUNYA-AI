@@ -13,7 +13,7 @@ export const WHAT_MATTERS_REFERENCES: string[] = [
   // [^4] [V]
   "Scott, A. J., Webb, T. L., Martyn-St James, M., Rowse, G., & Weich, S. (2021). Improving sleep quality leads to better mental health: A meta-analysis of randomised controlled trials. *Sleep Medicine Reviews, 60*, 101556. https://doi.org/10.1016/j.smrv.2021.101556",
   // [^5] [R]
-  "Masi, C. M., Chen, H.-Y., Hawkley, L. C., & Cacioppo, J. T. (2011). A meta-analysis of interventions to reduce loneliness. *Personality and Social Psychology Review, 15*(3), 219–266. https://doi.org/10.1177/1088868310377394",
+  "Lasgaard, M., Qualter, P., Løvschall, C., Laustsen, L. M., Lim, M. H., Sjøl, S. E., Burke, L., Blæhr, E. E., Maindal, H. T., Hargaard, A.-S., Christensen, R., & Christiansen, J. (2026). Are loneliness interventions effective for reducing loneliness? A meta-analytic review of 280 studies. *American Psychologist, 81*(1), 36–52. https://doi.org/10.1037/amp0001578",
   // [^6] [V]
   "Allen, J. G., MacNaughton, P., Satish, U., Santanam, S., Vallarino, J., & Spengler, J. D. (2016). Associations of cognitive function scores with carbon dioxide, ventilation, and volatile organic compound exposures in office workers: A controlled exposure study of green and conventional office environments. *Environmental Health Perspectives, 124*(6), 805–812. https://doi.org/10.1289/ehp.1510037",
   // [^7] [R]

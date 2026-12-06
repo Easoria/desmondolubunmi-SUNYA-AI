@@ -293,19 +293,20 @@ function WhatMattersTab({
           <div className="space-y-1.5">
             <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
               <strong className="font-semibold text-white">
-                Connection — strong evidence that it matters, weak evidence that we know how to fix
-                it.
+                Connection — strong evidence that it matters, and the fix is narrower than people
+                assume.
               </strong>
             </p>
             <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
-              Being poorly connected predicts dying earlier about as reliably as smoking does. But
-              when researchers have tried to make lonely people less lonely, most attempts have
-              failed.
+              Being poorly connected predicts dying earlier about as reliably as smoking does. And
+              it can be changed — but what works is group settings rather than one-to-one, in person
+              rather than through a screen, and psychological work on how a person reads social
+              situations rather than simply more contact.
             </p>
             <Apparatus>
               148 studies, 308,849 people.
-              <Fn n={3} /> Of 20 trials designed to reduce loneliness, 14 produced no significant
-              change.
+              <Fn n={3} /> Across 280 studies, group-based work reduced loneliness about twice as
+              much as individual work, and in-person about twice as much as digital.
               <Fn n={5} />
             </Apparatus>
           </div>
@@ -502,11 +503,11 @@ function EvidenceTab({
           <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
             Slow, paced breathing performed no better than a placebo breathing pattern that
             participants found just as convincing, in a trial of 400 people.
-            <Fn n={14} />
+            <Fn n={14} /> Both groups improved. They just did not differ from each other — which is
+            what these results usually mean.
           </p>
           <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
-            Exercise&apos;s effect on wellbeing is small, and gets smaller in the better-designed
-            studies.
+            Exercise&apos;s effect on wellbeing is small.
             <Fn n={15} />
           </p>
           <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
@@ -548,7 +549,7 @@ function EvidenceTab({
               Income accounts for under two per cent of the difference in life satisfaction between
               people
             </strong>
-            , across Britain, Germany, Australia and the United States.
+            , across Britain, Australia, the United States and Indonesia.
             <Fn n={17} />
           </p>
           <p>That sounds like money barely matters. It means close to the opposite.</p>
@@ -720,8 +721,8 @@ function SequenceTab() {
                 </strong>{" "}
                 Once the conditions are stable enough to practise, breath is the fastest-acting and
                 lowest-barrier thing here. It needs no experience, no belief and no particular state
-                of readiness; it changes your heart rate and blood pressure within minutes of
-                starting;
+                of readiness; it changes your heart rate within minutes, and your blood pressure
+                over a few weeks of daily practice;
                 <Fn n={18} /> and it is safe for almost everyone. That makes it a sensible default,
                 not a rule. If what is missing points somewhere else, go there.
               </p>
