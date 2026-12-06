@@ -472,6 +472,7 @@ export const mindLever: Lever = {
       ],
       leverSlug: "mind",
       relatedPractices: [
+        "facing-things-on-purpose",
         "conscious-affirmation"
       ],
       metaTitle: "Mindful Reflection — How to Practise It | Sunya",
@@ -484,6 +485,10 @@ export const mindLever: Lever = {
         durationSource: "OMITTED",
         relatedPracticeRationale: [
           {
+            slug: "facing-things-on-purpose",
+            reason: "Shows a prediction to be a thought; facing it tests whether the forecast is accurate."
+          },
+          {
             slug: "conscious-affirmation",
             reason: "Adjacent in source order within the same lever sequence."
           }
@@ -495,54 +500,62 @@ export const mindLever: Lever = {
       slug: "facing-things-on-purpose",
       name: "Facing Things on Purpose",
       essence:
-        "Going towards what you have been avoiding, in steps you choose, until you find out whether the thing you feared was ever going to happen. Avoidance brings relief in seconds. That is why it holds, and why the fear underneath it never gets corrected.",
+        "Avoidance shrinks your life to fit a forecast. This is how you test the forecast: approach the thing in steps you choose, and stay until you have seen what actually happens.",
       mechanism: [
-        "You avoid something and the discomfort stops. Relief comes within seconds, and it comes every time, so the habit sets hard. What never comes is the information. You still do not know whether they would have been cold with you, whether the room would have been unbearable, whether the letter says what you think it says.",
-        "So the fear keeps its shape. And the list grows. Each new thing is easier to add than the last, because by then there is a list.",
-        "What breaks it is not feeling braver first. It is going, and finding out.",
-        "This is where the usual instruction misleads. You are not waiting for the anxiety to subside. You are waiting to learn what happens. Those are different lengths of time and only one of them teaches you anything. Sometimes the anxiety is still there when you leave and the practice has worked.",
-        "The method stays the same. What you point it at changes. A situation — the room, the call, the drive. A memory you keep pushing away, held on purpose for twenty minutes instead of flinched at forty times a day. A bodily sensation, brought on rather than waited for. Or an urge, felt and not obeyed, which is the whole of the Conservation lever.",
-        "Where the fear has a specific object, and that object is survivable, this is the strongest thing clinical psychology has. For fear of your own heartbeat it is the part of the treatment that does the work. For a specific phobia, one long session clears most cases. For obsessive-compulsive patterns it is the treatment — and when researchers strip it out to see what the rest of the package achieves alone, the answer is much less.",
-        "For general worry about everything, the evidence thins. For ordinary avoidance in people who are not ill, there is almost none. Putting off a hard conversation is not panic disorder. The method is sound and the reasoning carries. There is no trial behind that case and this page will not imply there is.",
+        "Fear is mostly about things that have not happened. The prediction arrives, you believe it, and you arrange your life around it without ever checking.",
+        "The arrangement is easy to make because it pays immediately. Turn away and the discomfort stops at once. That relief comes every time without fail, and a reward that reliable builds a very strong habit.",
+        "What it costs is not comfort. Every avoidance hands a piece of your life to a forecast. The room you do not enter, the person you do not call, the work you do not submit — those are real parts of a real life, and they have been replaced by something you made up and then believed. Do this long enough and the world you live in is smaller than the world that exists, with the border drawn by a projection nobody ever tested.",
+        "That is the loop. Predict, avoid, feel better, predict again. It tightens on its own and needs nothing from outside to keep going.",
+        "Breaking it takes contact. You go towards the thing, stay long enough to see what happens, and let the event answer instead of the forecast.",
+        "Three things can come of that and all three are worth having. The prediction turns out wrong — you expected hostility and met mild indifference. Or it turns out right and you find you handled it anyway, which is a different lesson and just as useful. Or there was no false belief to begin with, only something unfamiliar: driving on a motorway for the first time is not a mistaken assumption, it is an unknown, and contact is what makes it known.",
+        "So this does not promise your fear was imaginary. It promises you will find out. Most of the time what you find is smaller than what you were carrying.",
+        "Seeing that a prediction is only a thought is a separate operation, and there are practices here for it already. Stepping back shows you that you are holding a forecast. It cannot tell you whether the forecast is accurate. For that you have to go and look.",
+        "One instruction decides whether any of this works. Most people stay until they calm down. That is the wrong finish line. Calming down proves only that you can outlast a feeling. Staying until you have seen the outcome is what corrects the prediction, and the fear is often still present when you leave.",
+        "Four things can go on the ladder. A situation: the room, the call, the drive. A memory: held on purpose for twenty minutes instead of flinched at forty times a day. A bodily sensation: brought on rather than waited for. An urge: felt and not obeyed, which is the whole of the Conservation lever.",
+        "Where the fear has one specific object and that object is survivable, this is the best-established approach in clinical psychology — it survives the hardest test available, which is removing it from a treatment and measuring what the rest achieves without it. Diffuse worry about everything is a weaker case. Ordinary avoidance in people who are not unwell has barely been examined at all. Putting off a hard conversation is not a panic disorder; the reasoning carries over and the evidence does not.",
+        "What you get back is not courage. It is accuracy, and accuracy returns the parts of your life the forecast had been holding.",
       ],
       protocol: [
         {
-          text: "Name the prediction: Not \"I am scared of calling them.\" Say what you think will happen. \"They will be cold with me and I will not think of anything to say.\" A fear cannot be tested. A prediction can.",
+          text: "Name the prediction: Not the fear — the prediction. \"They will be cold and I will have nothing to say\" can turn out false. \"I'm scared of calling\" cannot. Write it down before you go, or you will quietly revise it afterwards.",
         },
         {
-          text: "Build a ladder: Four or five versions of the same thing. The lowest is something you could do this week. The highest is what you are actually avoiding. Your ladder will not look like anyone else's.",
+          text: "Build a ladder: Four or five versions of the same thing, lowest to highest. The lowest should be possible this week. The highest is the thing you are actually avoiding.",
         },
         {
-          text: "Start at the bottom and stay: Stay until you know whether the prediction was right. Not until you feel calm. People get this backwards and then conclude the method does not work.",
+          text: "Start at the bottom and stay: Until you know what happened. Not until you feel better.",
         },
         {
-          text: "Drop the protections: The rehearsed opening line. The planned exit. The phone in your hand. The friend who came along. If it goes well and a protection was in place, the protection gets the credit.",
+          text: "Remove the protections: Rehearsed lines, a planned exit, the phone in your hand, the friend who came along. Each one lets a good outcome be credited to the protection instead of to the fact that nothing happened.",
         },
         {
-          text: "Repeat, and change the conditions: Once proves nothing. Change the time, the place, the version. What you learn in one setting often does not carry to another.",
+          text: "Check the prediction against the event: What did you say would happen? What happened? This is the step people skip, and skipping it wastes the attempt.",
         },
         {
-          text: "Move up when a rung gets boring: Not when it gets comfortable. When it gets dull.",
+          text: "Repeat it somewhere else: Once is a sample of one. Change the time, the place, the person. What you learn in one setting does not reliably transfer to another.",
+        },
+        {
+          text: "Climb when it gets dull: Boredom is the signal. Not comfort.",
         },
       ],
       beforeYouStart: [
-        "Three situations need care, and they are the reason this note exists.",
-        "**If what you are avoiding is a trauma memory.** Holding a memory of something severe can bring up distress, flashbacks, or a numbness that does not lift when the session ends. This approach does work for trauma. It works far better with someone trained alongside you, and that is the version to use.",
-        "**If obsessive-compulsive patterns have taken over your day.** This is the treatment for that, and it is also easy to do in a way that makes things worse — by stopping at the worst moment, or by swapping one compulsion for a quieter one. Guided is the right form here.",
-        "**If the thing you are avoiding is actually dangerous.** Then the avoidance is correct and this is not the practice. This is for fears larger than the facts.",
-        "If an attempt reliably leaves you worse than when you started, the rung was too high. That is information, not failure.",
+        "Three situations need care.",
+        "**A trauma memory.** Holding one deliberately can bring on flashbacks, or a numbness that outlasts the session. The approach does work here. It works considerably better with a trained person in the room, and that is the version to use.",
+        "**Obsessive-compulsive patterns that have taken over the day.** This is the standard treatment for that, and it is easy to run badly — stopping at the worst moment, or trading one compulsion for a quieter one. Get help with it.",
+        "**A danger that is real.** Then the avoidance is correct and this is the wrong page.",
+        "If an attempt reliably leaves you worse than when you started, the rung was too high.",
       ],
       layers: ["Mental Body", "Intellectual Body"],
       leverSlug: "mind",
       relatedPractices: [
         "bringing-on-the-sensation",
+        "mindful-reflection",
         "deciding-in-advance",
         "journaling",
-        "emotional-presence",
       ],
       metaTitle: "Facing Things on Purpose — How to Practise It | Sunya",
       metaDescription:
-        "Going towards what you have been avoiding, in steps you choose, until you find out whether the thing you feared was ever going to happen.",
+        "Avoidance shrinks your life to fit a forecast. Approach the thing in steps you choose, and stay until you have seen what actually happens.",
       families: ["L3", "H1", "M2", "M1"],
       directions: ["clarify"],
       problems: [
@@ -559,9 +572,9 @@ export const mindLever: Lever = {
         durationSource: "OMITTED",
         relatedPracticeRationale: [
           { slug: "bringing-on-the-sensation", reason: "The same method aimed at a bodily sensation rather than a situation." },
-          { slug: "deciding-in-advance", reason: "Turns an intended approach into something scheduled." },
-          { slug: "journaling", reason: "The written route into a memory or feared outcome." },
-          { slug: "emotional-presence", reason: "Accepts what has already arrived. This one goes to meet it." },
+          { slug: "mindful-reflection", reason: "Shows a prediction to be a thought. This one tests whether it is accurate." },
+          { slug: "deciding-in-advance", reason: "Puts the next rung in the week with a time on it." },
+          { slug: "journaling", reason: "The written route into a memory or a feared outcome." },
         ],
       },
     },
