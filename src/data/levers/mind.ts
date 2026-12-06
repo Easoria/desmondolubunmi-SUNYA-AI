@@ -144,31 +144,31 @@ export const mindLever: Lever = {
       slug: "deciding-in-advance",
       name: "Deciding In Advance",
       essence:
-        "Choosing what you will do, and when, while you are still able to choose well — then doing it regardless of how you feel on the day. The practice that turns a named purpose into something that actually happened.",
+        "Choosing what you will do, and when, while you can still choose well — then doing it regardless of how you feel on the day. This is what turns a named purpose into something that happened.",
       mechanism: [
-        "When you are low, the decision about what to do is made by the part of you that is low. It will choose rest, and rest does not work — not this kind. Withdrawal feels like recovery and functions like a hole: the less you do, the less you can face, and the less there is in the week to feel anything about.",
-        "The way out is to move the decision earlier, to a moment when you can still think clearly, and then to treat it as settled. This is not willpower. It is removing the need for willpower at the point where you have least of it.",
-        "Two things make the difference to what you choose. Things that matter to you, and things you are competent at. The second is not vanity: doing something you are good at is one of the few reliable ways out of a flat stretch, and it is the one people skip because it feels indulgent.",
-        "And the order runs the other way round from how it feels. The motivation does not arrive and then produce the action. The action arrives first, reluctantly, and the motivation follows it at a distance.",
+        "When you are low, the decision about what to do gets made by the part of you that is low. It chooses rest. This kind of rest does not work. Withdrawal feels like recovery and behaves like a hole: the less you do, the less you can face, and the less there is in the week to feel anything about.",
+        "So move the decision earlier, to a point where you can still think, and then treat it as settled. This is not willpower. It removes the need for willpower at the moment you have least of it.",
+        "Two things decide whether the week holds. Something that matters to you, and something you are good at. People skip the second because it feels indulgent. It is one of the few reliable ways out of a flat stretch.",
+        "And the order runs backwards from how it feels. Motivation does not arrive and then produce the action. The action comes first, reluctantly, and motivation follows some way behind.",
       ],
       protocol: [
         {
-          text: "Write down what you would do if you were well: Not goals. Specific actions, from specific parts of your life — someone you would see, something you would make, somewhere you would go, something that has been waiting too long.",
+          text: "Write down what you would do if you were well: Not goals. Specific things. Someone you would see. Something you would make. Somewhere you would go. Something that has been waiting too long.",
         },
         {
-          text: "Put two or three of them in the week, with times: Not \"see a friend sometime.\" Thursday, six o'clock, this person. An appointment, not an intention. Two is usually right; five is a way of guaranteeing failure.",
+          text: "Put two or three of them in the week, with times: Not \"see a friend sometime.\" Thursday, six o'clock, this person. An appointment, not an intention. Two is usually right. Five guarantees failure.",
         },
         {
-          text: "Choose for both reasons: One thing that matters to you, and one thing you are good at. If everything on the list is worthy and nothing on it is satisfying, the week will not hold.",
+          text: "Pick for both reasons: One thing that matters. One thing you are good at. If everything on the list is worthy and nothing is satisfying, the week will not hold.",
         },
         {
-          text: "Name what you are working against: For each one, write the thing you would otherwise have done instead. That is usually the real content of the exercise — the avoidance becomes visible once it has a name and a time attached.",
+          text: "Write down what you would otherwise have done instead: This is usually the real content of the exercise. The avoidance becomes visible once it has a name and a time next to it.",
         },
         {
-          text: "Do them whether or not you feel like it: This is the part that is not negotiable and the part that sounds unkind. On the day, the feeling will argue. Let it argue and go anyway.",
+          text: "Go whether or not you feel like it: On the day, the feeling will argue. Let it argue and go anyway.",
         },
         {
-          text: "Review on a fixed day: What happened, what did not, and why not. Adjust next week from what you found rather than from how you happen to feel while reviewing. A fixed day matters more than the right day.",
+          text: "Review on a fixed day: What happened, what did not, and why not. Adjust from what you found, not from how you happen to feel while reviewing. A fixed day matters more than the right day.",
         },
       ],
       layers: ["Mental Body", "Intellectual Body"],
@@ -180,7 +180,7 @@ export const mindLever: Lever = {
       ],
       metaTitle: "Deciding In Advance — How to Practise It | Sunya",
       metaDescription:
-        "Choosing what you will do, and when, while you are still able to choose well — then doing it regardless of how you feel on the day.",
+        "Choosing what you will do, and when, while you can still choose well — then doing it regardless of how you feel on the day.",
       families: ["L4", "L3", "H2", "M4"],
       directions: ["clarify", "restore"],
       problems: [
@@ -196,9 +196,9 @@ export const mindLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
-          { slug: "clarity-of-purpose", reason: "Names the purpose; this one puts it in the week." },
+          { slug: "clarity-of-purpose", reason: "Names the purpose. This one puts it in the week." },
           { slug: "facing-things-on-purpose", reason: "What gets scheduled is often the thing being avoided." },
-          { slug: "right-livelihood", reason: "The same logic applied to work rather than to the week." },
+          { slug: "right-livelihood", reason: "The same logic applied to work rather than the week." },
         ],
       },
     },
@@ -495,41 +495,42 @@ export const mindLever: Lever = {
       slug: "facing-things-on-purpose",
       name: "Facing Things on Purpose",
       essence:
-        "Going deliberately toward what you have been avoiding, in steps you choose, until the prediction that kept you away actually gets tested. Avoidance relieves discomfort immediately — which is exactly why it persists, and why the fear underneath it never gets corrected.",
+        "Going towards what you have been avoiding, in steps you choose, until you find out whether the thing you feared was ever going to happen. Avoidance brings relief in seconds. That is why it holds, and why the fear underneath it never gets corrected.",
       mechanism: [
-        "Avoidance works, and that is the problem with it. Every time you don't make the call, don't go to the thing, don't open the letter, the discomfort drops within seconds. The relief is real and it arrives fast, so the behaviour is reinforced. What never happens is the part that would help: finding out whether the thing you expected was ever going to happen.",
-        "So the fear stays intact, and it usually grows. The list of things you are steering around gets longer, each one slightly cheaper to add than the last, while evidence against any of them never arrives. The avoidance protects the belief that made it necessary.",
-        "The correction is not to feel differently and then act. It is to act, and let the feeling be wrong. This is also where the usual advice misleads: the instruction is not to stay until the anxiety subsides. It is to stay until you have found out what actually happens. Those are different lengths of time and only one of them teaches anything.",
-        "What you point this at can vary without the method changing. A situation — the room, the call, the drive, the conversation three months old. A thought or a memory you keep pushing away, held deliberately for a set period instead of arriving and fleeing a hundred times a day; writing is usually the way in. A bodily sensation, produced on purpose rather than waited for, which has its own instructions. Or an urge, felt and not acted on, which is the whole of the Conservation lever.",
-        "Where the fear is of a specific thing and the thing is survivable, this is the strongest single operation in clinical psychology. For fear of one's own bodily sensations it is the component that carries the treatment. For a specific phobia, a single long session clears most of them. For obsessive-compulsive patterns it is the treatment, and it survives every attempt to remove it from the package and test what is left. Where the fear is diffuse — general worry about everything — it is much less established. And for ordinary avoidance in people who are not unwell, it has barely been studied at all. Putting off a difficult conversation is not a panic disorder. The method is sound and the reasoning carries, but there is no trial behind that case and this page will not pretend otherwise.",
-        "So the question worth asking before starting is which of the two you are. If there is a specific thing you are going around, and going around it is costing you, this is the best tool that exists. It is not a general answer to being afraid.",
+        "You avoid something and the discomfort stops. Relief comes within seconds, and it comes every time, so the habit sets hard. What never comes is the information. You still do not know whether they would have been cold with you, whether the room would have been unbearable, whether the letter says what you think it says.",
+        "So the fear keeps its shape. And the list grows. Each new thing is easier to add than the last, because by then there is a list.",
+        "What breaks it is not feeling braver first. It is going, and finding out.",
+        "This is where the usual instruction misleads. You are not waiting for the anxiety to subside. You are waiting to learn what happens. Those are different lengths of time and only one of them teaches you anything. Sometimes the anxiety is still there when you leave and the practice has worked.",
+        "The method stays the same. What you point it at changes. A situation — the room, the call, the drive. A memory you keep pushing away, held on purpose for twenty minutes instead of flinched at forty times a day. A bodily sensation, brought on rather than waited for. Or an urge, felt and not obeyed, which is the whole of the Conservation lever.",
+        "Where the fear has a specific object, and that object is survivable, this is the strongest thing clinical psychology has. For fear of your own heartbeat it is the part of the treatment that does the work. For a specific phobia, one long session clears most cases. For obsessive-compulsive patterns it is the treatment — and when researchers strip it out to see what the rest of the package achieves alone, the answer is much less.",
+        "For general worry about everything, the evidence thins. For ordinary avoidance in people who are not ill, there is almost none. Putting off a hard conversation is not panic disorder. The method is sound and the reasoning carries. There is no trial behind that case and this page will not imply there is.",
       ],
       protocol: [
         {
-          text: "Name the prediction, not the fear: Not \"I'm scared of calling them\" but \"they will be cold with me and I won't be able to think of anything to say.\" Specific enough to be wrong. A fear cannot be tested; a prediction can.",
+          text: "Name the prediction: Not \"I am scared of calling them.\" Say what you think will happen. \"They will be cold with me and I will not think of anything to say.\" A fear cannot be tested. A prediction can.",
         },
         {
-          text: "Build a ladder: Four or five versions of the same thing, from one you could do this week to the one you are actually avoiding. The ladder is yours — nobody else's would look the same, and the rungs that matter are the ones you flinch at slightly.",
+          text: "Build a ladder: Four or five versions of the same thing. The lowest is something you could do this week. The highest is what you are actually avoiding. Your ladder will not look like anyone else's.",
         },
         {
-          text: "Go to the lowest rung and stay: Not until the feeling goes. Stay until you have found out whether the prediction was right. This is the instruction most people get backwards, and getting it backwards is why exposure sometimes fails.",
+          text: "Start at the bottom and stay: Stay until you know whether the prediction was right. Not until you feel calm. People get this backwards and then conclude the method does not work.",
         },
         {
-          text: "Drop the small protections: The rehearsed opening line, the exit planned in advance, the phone in your hand, the friend you brought along. If it goes fine and a protection was in place, the protection gets the credit and the prediction survives.",
+          text: "Drop the protections: The rehearsed opening line. The planned exit. The phone in your hand. The friend who came along. If it goes well and a protection was in place, the protection gets the credit.",
         },
         {
-          text: "Repeat it, and vary it: Once is not learning. Change the time, the place, the version. A lesson learned in one setting often does not travel to another, and variation is what makes it stick.",
+          text: "Repeat, and change the conditions: Once proves nothing. Change the time, the place, the version. What you learn in one setting often does not carry to another.",
         },
         {
-          text: "Move up when a rung stops being interesting: That is the signal it is finished. Not when it becomes comfortable — when it becomes dull.",
+          text: "Move up when a rung gets boring: Not when it gets comfortable. When it gets dull.",
         },
       ],
       beforeYouStart: [
-        "This method is well established in clinical settings and it is not suitable for every case unsupervised. Three situations warrant care.",
-        "**If what you are avoiding is a trauma memory.** Deliberately holding a memory of something severe can bring up distress, flashbacks, or numbness and detachment that does not lift when the session ends. This approach does work for trauma — it works considerably better with someone trained alongside you, and that is the form to use.",
-        "**If obsessive-compulsive patterns have taken over your day.** Exposure and response prevention is the treatment for this, and it is also easy to do in a way that makes it worse — by stopping at the peak of distress, or by replacing one compulsion with a subtler one. Guided is the right version here.",
-        "**If the thing you are avoiding is genuinely dangerous.** Then the avoidance is correct and this is not the practice. The method is for fears that are larger than the facts, not for accurate ones.",
-        "Difficult experiences during this kind of work are documented rather than rare. If an attempt reliably leaves you worse than when you started, that is information about the rung being too high, not about you failing.",
+        "Three situations need care, and they are the reason this note exists.",
+        "**If what you are avoiding is a trauma memory.** Holding a memory of something severe can bring up distress, flashbacks, or a numbness that does not lift when the session ends. This approach does work for trauma. It works far better with someone trained alongside you, and that is the version to use.",
+        "**If obsessive-compulsive patterns have taken over your day.** This is the treatment for that, and it is also easy to do in a way that makes things worse — by stopping at the worst moment, or by swapping one compulsion for a quieter one. Guided is the right form here.",
+        "**If the thing you are avoiding is actually dangerous.** Then the avoidance is correct and this is not the practice. This is for fears larger than the facts.",
+        "If an attempt reliably leaves you worse than when you started, the rung was too high. That is information, not failure.",
       ],
       layers: ["Mental Body", "Intellectual Body"],
       leverSlug: "mind",
@@ -541,9 +542,9 @@ export const mindLever: Lever = {
       ],
       metaTitle: "Facing Things on Purpose — How to Practise It | Sunya",
       metaDescription:
-        "Going deliberately toward what you have been avoiding, in steps you choose, until the prediction that kept you away actually gets tested.",
+        "Going towards what you have been avoiding, in steps you choose, until you find out whether the thing you feared was ever going to happen.",
       families: ["L3", "H1", "M2", "M1"],
-      directions: ["clarify", "initiate"],
+      directions: ["clarify"],
       problems: [
         "procrastination-and-avoidance",
         "anxiety-and-worry",
@@ -557,10 +558,10 @@ export const mindLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
-          { slug: "bringing-on-the-sensation", reason: "The same method applied to bodily sensation rather than situation." },
-          { slug: "deciding-in-advance", reason: "Turns an intended approach into something scheduled and reviewed." },
+          { slug: "bringing-on-the-sensation", reason: "The same method aimed at a bodily sensation rather than a situation." },
+          { slug: "deciding-in-advance", reason: "Turns an intended approach into something scheduled." },
           { slug: "journaling", reason: "The written route into a memory or feared outcome." },
-          { slug: "emotional-presence", reason: "Accepts what has already arrived; this one goes to meet it." },
+          { slug: "emotional-presence", reason: "Accepts what has already arrived. This one goes to meet it." },
         ],
       },
     },
@@ -569,45 +570,46 @@ export const mindLever: Lever = {
       slug: "bringing-on-the-sensation",
       name: "Bringing On the Sensation",
       notes: [
-        "Several of these exercises use the breath, and the Breath lever contains practices that produce the same physiology. **They are not the same practice.** Activating breathwork is full intensity, done for energy, with no frame around it — and it is not recommended for panic. This is brief, graded and repeated, done to find out that a sensation is survivable. If you have come here from the Breath lever, the distinction matters.",
+        "Some of these exercises use the breath, and the Breath lever has practices that produce the same physiology. **They are not the same practice.** Activating breathwork is done at full intensity, for energy, and it is not recommended for panic. This is brief, graded and repeated, and the point is to learn that a sensation is survivable.",
       ],
       essence:
-        "Producing a frightening bodily sensation on purpose, in small doses, until the body stops filing it as an emergency. For people whose fear is of the heartbeat, the breathlessness or the unreality itself rather than of any situation.",
+        "Producing the bodily sensation you are frightened of, deliberately and in small doses, until your body stops treating it as an emergency. For people whose fear is of the heartbeat, the breathlessness or the unreality itself, rather than of any place or event.",
       mechanism: [
-        "For some people the frightening thing is not out in the world. It is the heartbeat, the tightness in the chest, the breath that will not go deep enough, the floor going slightly unreal. And the fear is not of a place or an event but of the sensation — of what it might mean, or where it might be heading.",
-        "If that is the shape of it, avoiding situations helps very little, because the thing being avoided travels with you. What is needed is the opposite, and it is counter-intuitive enough that most people never try it: bringing the sensation on deliberately, briefly, again and again, until it stops carrying the meaning it has acquired.",
-        "The means are interchangeable — breath, spinning, exertion — and that interchangeability is how you can tell they are not the point. You choose whichever one reproduces your particular symptom and swap it for another if it does not. What stays constant is the relationship to the sensation and the fear sitting on top of it. That is why this is a practice of the mind and not of the breath or the body.",
-        "In the research on panic specifically, this is the component that carries the result — and relaxation, which is the intuitive response, performs worse. That is an uncomfortable finding for a framework with a great deal of relaxation in it, and it is reported here rather than quietly omitted.",
+        "For some people the frightening thing is not out in the world. It is the heartbeat. The tightness. The breath that will not go deep enough. The floor going slightly unreal. The fear is of the sensation — of what it might mean, or where it might be going.",
+        "If that is the shape of it, avoiding places helps very little. What you are avoiding travels with you.",
+        "So you do the opposite. You bring the sensation on, briefly, again and again, until it stops carrying the meaning it picked up.",
+        "The means do not matter much. Breath, spinning, exertion — you use whichever one reproduces your symptom and swap it if it does not. That interchangeability is how you can tell the means are not the point. What stays constant is the sensation and the fear sitting on it. Which is why this is a practice of the mind rather than of the breath.",
+        "In the research on panic, this is the component that carries the result. Relaxation, which is the intuitive response, performs worse. That is an awkward finding for a framework with a great deal of relaxation in it. It is reported here rather than left out.",
       ],
       protocol: [
         {
-          text: "Pick one sensation: The one that frightens you most. Not a list — one, and the one you would least like to feel on purpose.",
+          text: "Pick one sensation: The one you would least like to feel on purpose.",
         },
         {
-          text: "Start with the three that work best: Spinning in a swivel chair, beginning with two or three turns, for dizziness and unreality. Fast shallow breathing for thirty to sixty seconds, for tingling and light-headedness. Breathing through a drinking straw for thirty seconds, nose pinched if needed, for breathlessness and chest tightness. These produce the strongest response in people who fear bodily sensations.",
+          text: "Start with the three strongest: Spin in a swivel chair, two or three turns to begin with — dizziness and unreality. Breathe fast and shallow for thirty to sixty seconds — tingling and light-headedness. Breathe through a drinking straw for thirty seconds, nose pinched if needed — breathlessness and chest tightness. These produce the biggest response in people who fear bodily sensations.",
         },
         {
-          text: "Use the others if none of those three fits: Breath holding for thirty seconds, for light-headedness. Head shaking side to side for thirty seconds, for dizziness. Jogging or stepping in place for sixty seconds, for a raised heart rate and heat. Tensing the whole body, for trembling and weakness. Swallowing quickly ten times, for throat tightness. Head between the knees and then lifting, for faintness.",
+          text: "Use another if none of those fits: Hold the breath for thirty seconds — light-headedness. Shake your head side to side for thirty seconds — dizziness. Jog or step in place for sixty seconds — raised heart rate and heat. Tense the whole body — trembling and weakness. Swallow quickly ten times — throat tightness. Put your head between your knees and lift it — faintness.",
         },
         {
-          text: "Do one, stop, and sit with what follows: Notice what you expected to happen and what actually happened. The gap between those two is the whole practice.",
+          text: "Do one, stop, and sit with what follows: Notice what you expected. Notice what happened. The gap between them is the practice.",
         },
         {
-          text: "Stop because the set is finished, not because the feeling got strong: Stopping at the peak of fear teaches precisely the opposite of what you came for. Decide the length before you begin and keep to it.",
+          text: "Stop when the set is finished, not when the feeling peaks: Decide the length before you begin. Stopping at the worst moment teaches the opposite of what you came for.",
         },
         {
-          text: "Do not soften it: No sitting by the door, no checking your pulse afterwards, no one on standby. Those are the protections that let the fear survive the evidence.",
+          text: "Do not soften it: No sitting by the door. No checking your pulse afterwards. No one on standby.",
         },
         {
-          text: "Repeat: Several times in a sitting, most days, briefly, for a couple of weeks. Once proves nothing and twice proves very little.",
+          text: "Repeat: Several times in a sitting, most days, for a couple of weeks. Once proves nothing.",
         },
       ],
       beforeYouStart: [
-        "This practice deliberately produces sensations that are unpleasant and, in a few circumstances, unsafe. Read this before trying any of it.",
-        "**Do not use this if you have epilepsy, uncontrolled high blood pressure, significant heart or lung disease, or if you are pregnant.** These are the same cautions that apply across the breath and movement work, and they apply here in full.",
-        "**If the sensations are new, or have changed recently, get them looked at medically first.** This practice assumes a doctor has already told you there is nothing physically wrong. It is for a fear that has outlived its cause, not for an uninvestigated symptom.",
-        "**If you have had a panic attack that frightened you badly**, this is worth doing with someone alongside you rather than alone — not because it is dangerous, but because the first few attempts are where people stop, and stopping badly is worse than not starting.",
-        "If an exercise reliably leaves you worse at the end of a fortnight than at the start, that is information rather than failure. Use a milder version, or work with someone.",
+        "This practice deliberately produces unpleasant sensations, and in a few circumstances that is unsafe.",
+        "**Do not use this if you have epilepsy, uncontrolled high blood pressure, significant heart or lung disease, or if you are pregnant.** The same cautions apply across the breath and movement work and they apply here in full.",
+        "**If the sensations are new, or have changed, see a doctor first.** This practice assumes you have already been told there is nothing physically wrong. It is for a fear that has outlived its cause.",
+        "**If a panic attack has frightened you badly, do the first few with someone there.** Not because it is dangerous, but because the first attempts are where people stop, and stopping badly is worse than not starting.",
+        "If a fortnight of this leaves you worse than when you began, use a milder version or work with someone.",
       ],
       duration: "5–10 minutes",
       layers: ["Mental Body", "Physical Body"],
@@ -619,9 +621,9 @@ export const mindLever: Lever = {
       ],
       metaTitle: "Bringing On the Sensation — How to Practise It | Sunya",
       metaDescription:
-        "Producing a frightening bodily sensation on purpose, in small doses, until the body stops filing it as an emergency.",
+        "Producing the bodily sensation you are frightened of, deliberately and in small doses, until your body stops treating it as an emergency.",
       families: ["H1", "P1"],
-      directions: ["clarify", "initiate"],
+      directions: ["clarify"],
       problems: [
         "anxiety-and-worry",
         "physical-tension",
@@ -632,9 +634,9 @@ export const mindLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "STATED",
         relatedPracticeRationale: [
-          { slug: "facing-things-on-purpose", reason: "The general method; this is one of its four targets." },
-          { slug: "reading-your-vital-state", reason: "Notices the internal state; this one provokes it deliberately." },
-          { slug: "coherent-breathing", reason: "The calming counterpart, and what to use when the aim is to settle rather than to learn." },
+          { slug: "facing-things-on-purpose", reason: "The general method. This is one of its four targets." },
+          { slug: "reading-your-vital-state", reason: "Notices the internal state. This one provokes it." },
+          { slug: "coherent-breathing", reason: "What to use when the aim is to settle rather than to learn." },
         ],
       },
     }
