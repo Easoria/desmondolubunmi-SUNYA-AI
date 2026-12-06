@@ -119,9 +119,6 @@ async function handlePracticeSpecialResponse(
 
 const CROSS_LEVER_RELATED: Record<string, { leverSlug: LeverSlug; practiceSlug: string }[]> = {
   "breath/4-7-8-breathing": [{ leverSlug: "sleep", practiceSlug: "the-wind-down-hour" }],
-  "mind/facing-things-on-purpose": [
-    { leverSlug: "heart", practiceSlug: "emotional-presence" },
-  ],
   "mind/deciding-in-advance": [
     { leverSlug: "sustenance", practiceSlug: "right-livelihood" },
   ],
