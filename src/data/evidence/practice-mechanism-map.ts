@@ -417,12 +417,6 @@ export const PRACTICE_MECHANISM_MAP: Record<string, PracticeEvidenceMapping> = {
       },
     ],
   },
-  "mind/bringing-on-the-sensation": {
-    key: "mind/bringing-on-the-sensation",
-    mechanisms: [
-      { slug: "interoception-and-body-scan", name: "Interoception and body scan" },
-    ],
-  },
   "mind/facing-things-on-purpose": {
     key: "mind/facing-things-on-purpose",
     mechanisms: null,
@@ -849,7 +843,6 @@ export const MECHANISM_PRACTICES: Record<string, MechanismPracticeRef[]> = {
     { leverSlug: "movement", slug: "the-corpse-pose", name: "The Corpse Pose" },
     { leverSlug: "awareness", slug: "whole-system-awareness", name: "Whole-System Awareness" },
     { leverSlug: "nutrition", slug: "how-you-eat", name: "How You Eat" },
-    { leverSlug: "mind", slug: "bringing-on-the-sensation", name: "Bringing On the Sensation" },
   ],
   "meditation": [
     { leverSlug: "mind", slug: "laser-focus", name: "Laser Focus" },

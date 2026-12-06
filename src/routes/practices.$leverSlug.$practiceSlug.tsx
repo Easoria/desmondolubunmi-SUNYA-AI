@@ -122,15 +122,14 @@ const CROSS_LEVER_RELATED: Record<string, { leverSlug: LeverSlug; practiceSlug: 
   "mind/deciding-in-advance": [
     { leverSlug: "sustenance", practiceSlug: "right-livelihood" },
   ],
-  "mind/bringing-on-the-sensation": [
+  "mind/facing-things-on-purpose": [
     { leverSlug: "awareness", practiceSlug: "reading-your-vital-state" },
-    { leverSlug: "breath", practiceSlug: "coherent-breathing" },
   ],
   "conservation/stopping-what-harms-you": [
     { leverSlug: "mind", practiceSlug: "deciding-in-advance" },
   ],
   "awareness/reading-your-vital-state": [
-    { leverSlug: "mind", practiceSlug: "bringing-on-the-sensation" },
+    { leverSlug: "mind", practiceSlug: "facing-things-on-purpose" },
   ],
   "awareness/looking-at-death": [
     { leverSlug: "mind", practiceSlug: "facing-things-on-purpose" },

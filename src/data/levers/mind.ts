@@ -144,32 +144,32 @@ export const mindLever: Lever = {
       slug: "deciding-in-advance",
       name: "Deciding In Advance",
       essence:
-        "Choosing what you will do, and when, while you can still choose well — then doing it regardless of how you feel on the day. This is what turns a named purpose into something that happened.",
+        "People decide what to do based on how they feel at the time. So things get said and not done, and the days take whatever shape the mood gives them. This practice is the alternative: decide beforehand, put a time on it, and go whether or not you feel like it.",
       mechanism: [
-        "When you are low, the decision about what to do gets made by the part of you that is low. It chooses rest. This kind of rest does not work. Withdrawal feels like recovery and behaves like a hole: the less you do, the less you can face, and the less there is in the week to feel anything about.",
-        "So move the decision earlier, to a point where you can still think, and then treat it as settled. This is not willpower. It removes the need for willpower at the moment you have least of it.",
-        "Two things decide whether the week holds. Something that matters to you, and something you are good at. People skip the second because it feels indulgent. It is one of the few reliable ways out of a flat stretch.",
-        "And the order runs backwards from how it feels. Motivation does not arrive and then produce the action. The action comes first, reluctantly, and motivation follows some way behind.",
+        "The feeling comes after the action, not before it. Most of the time you wait until you feel like doing something and then you do it, and that works well enough. In a flat stretch it never arrives, because the flatness is partly produced by the inactivity it is stopping you from ending.",
+        "So the order has to be reversed. You go first, without conviction, and the motivation turns up behind you. That is the only part of this that is not obvious, and it is the whole of it.",
+        "Deciding in the moment is the problem, because the person deciding is the one who is low. That person chooses rest. Rest works for tiredness and it does not work for this. Make the decision on a day when you can make it well, and on the day itself there is nothing left to decide — only something to carry out.",
+        "Two things are worth putting in: something that matters to you, and something you are good at. People leave out the second because it feels indulgent. Doing something you are competent at is one of the few reliable ways to move a flat mood, and a week built only from obligations will not hold.",
       ],
       protocol: [
         {
-          text: "Write down what you would do if you were well: Not goals. Specific things. Someone you would see. Something you would make. Somewhere you would go. Something that has been waiting too long.",
+          text: "Write down two or three specific things: Not goals. A person you would see, something you would make, somewhere you would go. Specific enough to put a time on.",
         },
         {
-          text: "Put two or three of them in the week, with times: Not \"see a friend sometime.\" Thursday, six o'clock, this person. An appointment, not an intention. Two is usually right. Five guarantees failure.",
+          text: "Put a time on each one: Thursday, six o'clock, this person. \"Sometime this week\" is not a commitment and will not survive Wednesday.",
         },
         {
-          text: "Pick for both reasons: One thing that matters. One thing you are good at. If everything on the list is worthy and nothing is satisfying, the week will not hold.",
+          text: "Include one thing you are good at: Not only the worthy ones.",
         },
         {
-          text: "Write down what you would otherwise have done instead: This is usually the real content of the exercise. The avoidance becomes visible once it has a name and a time next to it.",
+          text: "Go whether or not you feel like it: On the day the feeling will argue. You are not deciding anything — that was done already.",
         },
         {
-          text: "Go whether or not you feel like it: On the day, the feeling will argue. Let it argue and go anyway.",
+          text: "Review on a fixed day: What happened, what did not, and why not. Without this you repeat the same week and conclude that nothing works.",
         },
-        {
-          text: "Review on a fixed day: What happened, what did not, and why not. Adjust from what you found, not from how you happen to feel while reviewing. A fixed day matters more than the right day.",
-        },
+      ],
+      beforeYouStart: [
+        "**If low mood has been severe, or has gone on for months, this is one piece of something larger.** Scheduling activity is a real component of treatment for depression and it is not the whole of it. If it is not shifting, that is a reason to get help rather than to plan harder.",
       ],
       layers: ["Mental Body", "Intellectual Body"],
       leverSlug: "mind",
@@ -180,7 +180,7 @@ export const mindLever: Lever = {
       ],
       metaTitle: "Deciding In Advance — How to Practise It | Sunya",
       metaDescription:
-        "Choosing what you will do, and when, while you can still choose well — then doing it regardless of how you feel on the day.",
+        "People decide what to do based on how they feel at the time. Decide beforehand, put a time on it, and go whether or not you feel like it.",
       families: ["L4", "L3", "H2", "M4"],
       directions: ["clarify", "restore"],
       problems: [
@@ -196,9 +196,9 @@ export const mindLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
-          { slug: "clarity-of-purpose", reason: "Names the purpose. This one puts it in the week." },
+          { slug: "clarity-of-purpose", reason: "Names the purpose. This one puts a time on it." },
           { slug: "facing-things-on-purpose", reason: "What gets scheduled is often the thing being avoided." },
-          { slug: "right-livelihood", reason: "The same logic applied to work rather than the week." },
+          { slug: "right-livelihood", reason: "The same logic applied to work rather than to the week." },
         ],
       },
     },
@@ -511,7 +511,7 @@ export const mindLever: Lever = {
         "So this does not promise your fear was imaginary. It promises you will find out. Most of the time what you find is smaller than what you were carrying.",
         "Seeing that a prediction is only a thought is a separate operation, and there are practices here for it already. Stepping back shows you that you are holding a forecast. It cannot tell you whether the forecast is accurate. For that you have to go and look.",
         "One instruction decides whether any of this works. Most people stay until they calm down. That is the wrong finish line. Calming down proves only that you can outlast a feeling. Staying until you have seen the outcome is what corrects the prediction, and the fear is often still present when you leave.",
-        "Four things can go on the ladder. A situation: the room, the call, the drive. A memory: held on purpose for twenty minutes instead of flinched at forty times a day. A bodily sensation: brought on rather than waited for. An urge: felt and not obeyed, which is the whole of the Conservation lever.",
+        "Four things can go on the ladder. A situation: the room, the call, the drive. A memory: held on purpose for twenty minutes instead of flinched at forty times a day. A sensation: tension, a racing heart, shallow breath — stayed with when it arrives, rather than checked, braced against or distracted from. An urge: felt and not obeyed, which is the whole of the Conservation lever.",
         "Where the fear has one specific object and that object is survivable, this is the best-established approach in clinical psychology — it survives the hardest test available, which is removing it from a treatment and measuring what the rest achieves without it. Diffuse worry about everything is a weaker case. Ordinary avoidance in people who are not unwell has barely been examined at all. Putting off a hard conversation is not a panic disorder; the reasoning carries over and the evidence does not.",
         "What you get back is not courage. It is accuracy, and accuracy returns the parts of your life the forecast had been holding.",
       ],
@@ -548,10 +548,10 @@ export const mindLever: Lever = {
       layers: ["Mental Body", "Intellectual Body"],
       leverSlug: "mind",
       relatedPractices: [
-        "bringing-on-the-sensation",
         "mindful-reflection",
         "deciding-in-advance",
         "journaling",
+        "reading-your-vital-state",
       ],
       metaTitle: "Facing Things on Purpose — How to Practise It | Sunya",
       metaDescription:
@@ -571,85 +571,10 @@ export const mindLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
-          { slug: "bringing-on-the-sensation", reason: "The same method aimed at a bodily sensation rather than a situation." },
           { slug: "mindful-reflection", reason: "Shows a prediction to be a thought. This one tests whether it is accurate." },
           { slug: "deciding-in-advance", reason: "Puts the next rung in the week with a time on it." },
           { slug: "journaling", reason: "The written route into a memory or a feared outcome." },
-        ],
-      },
-    },
-    {
-      sourceNumber: 10,
-      slug: "bringing-on-the-sensation",
-      name: "Bringing On the Sensation",
-      notes: [
-        "Some of these exercises use the breath, and the Breath lever has practices that produce the same physiology. **They are not the same practice.** Activating breathwork is done at full intensity, for energy, and it is not recommended for panic. This is brief, graded and repeated, and the point is to learn that a sensation is survivable.",
-      ],
-      essence:
-        "Producing the bodily sensation you are frightened of, deliberately and in small doses, until your body stops treating it as an emergency. For people whose fear is of the heartbeat, the breathlessness or the unreality itself, rather than of any place or event.",
-      mechanism: [
-        "For some people the frightening thing is not out in the world. It is the heartbeat. The tightness. The breath that will not go deep enough. The floor going slightly unreal. The fear is of the sensation — of what it might mean, or where it might be going.",
-        "If that is the shape of it, avoiding places helps very little. What you are avoiding travels with you.",
-        "So you do the opposite. You bring the sensation on, briefly, again and again, until it stops carrying the meaning it picked up.",
-        "The means do not matter much. Breath, spinning, exertion — you use whichever one reproduces your symptom and swap it if it does not. That interchangeability is how you can tell the means are not the point. What stays constant is the sensation and the fear sitting on it. Which is why this is a practice of the mind rather than of the breath.",
-        "In the research on panic, this is the component that carries the result. Relaxation, which is the intuitive response, performs worse. That is an awkward finding for a framework with a great deal of relaxation in it. It is reported here rather than left out.",
-      ],
-      protocol: [
-        {
-          text: "Pick one sensation: The one you would least like to feel on purpose.",
-        },
-        {
-          text: "Start with the three strongest: Spin in a swivel chair, two or three turns to begin with — dizziness and unreality. Breathe fast and shallow for thirty to sixty seconds — tingling and light-headedness. Breathe through a drinking straw for thirty seconds, nose pinched if needed — breathlessness and chest tightness. These produce the biggest response in people who fear bodily sensations.",
-        },
-        {
-          text: "Use another if none of those fits: Hold the breath for thirty seconds — light-headedness. Shake your head side to side for thirty seconds — dizziness. Jog or step in place for sixty seconds — raised heart rate and heat. Tense the whole body — trembling and weakness. Swallow quickly ten times — throat tightness. Put your head between your knees and lift it — faintness.",
-        },
-        {
-          text: "Do one, stop, and sit with what follows: Notice what you expected. Notice what happened. The gap between them is the practice.",
-        },
-        {
-          text: "Stop when the set is finished, not when the feeling peaks: Decide the length before you begin. Stopping at the worst moment teaches the opposite of what you came for.",
-        },
-        {
-          text: "Do not soften it: No sitting by the door. No checking your pulse afterwards. No one on standby.",
-        },
-        {
-          text: "Repeat: Several times in a sitting, most days, for a couple of weeks. Once proves nothing.",
-        },
-      ],
-      beforeYouStart: [
-        "This practice deliberately produces unpleasant sensations, and in a few circumstances that is unsafe.",
-        "**Do not use this if you have epilepsy, uncontrolled high blood pressure, significant heart or lung disease, or if you are pregnant.** The same cautions apply across the breath and movement work and they apply here in full.",
-        "**If the sensations are new, or have changed, see a doctor first.** This practice assumes you have already been told there is nothing physically wrong. It is for a fear that has outlived its cause.",
-        "**If a panic attack has frightened you badly, do the first few with someone there.** Not because it is dangerous, but because the first attempts are where people stop, and stopping badly is worse than not starting.",
-        "If a fortnight of this leaves you worse than when you began, use a milder version or work with someone.",
-      ],
-      duration: "5–10 minutes",
-      layers: ["Mental Body", "Physical Body"],
-      leverSlug: "mind",
-      relatedPractices: [
-        "facing-things-on-purpose",
-        "reading-your-vital-state",
-        "coherent-breathing",
-      ],
-      metaTitle: "Bringing On the Sensation — How to Practise It | Sunya",
-      metaDescription:
-        "Producing the bodily sensation you are frightened of, deliberately and in small doses, until your body stops treating it as an emergency.",
-      families: ["H1", "P1"],
-      directions: ["clarify"],
-      problems: [
-        "anxiety-and-worry",
-        "physical-tension",
-        "fear-of-death",
-        "craving-and-restlessness",
-      ],
-      generated: {
-        layersSource: "INFERRED",
-        durationSource: "STATED",
-        relatedPracticeRationale: [
-          { slug: "facing-things-on-purpose", reason: "The general method. This is one of its four targets." },
-          { slug: "reading-your-vital-state", reason: "Notices the internal state. This one provokes it." },
-          { slug: "coherent-breathing", reason: "What to use when the aim is to settle rather than to learn." },
+          { slug: "reading-your-vital-state", reason: "Notices what is happening inside. This one stays with it when it is unwelcome." },
         ],
       },
     }
