@@ -492,7 +492,9 @@ function EvidenceTab({
           </p>
           <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
             Mindfulness courses turn out to be no better than the other things people were given
-            instead — across 136 trials and 11,605 participants.
+            instead. The review covering this ran to 136 trials and 11,605 people, though only a
+            handful of those used a genuine comparison activity — which is itself part of the
+            problem.
             <Fn n={12} />
           </p>
           <p className="text-[15px] leading-7 text-[#b8d4e8] sm:text-base sm:leading-8">
