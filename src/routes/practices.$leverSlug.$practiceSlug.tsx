@@ -119,6 +119,25 @@ async function handlePracticeSpecialResponse(
 
 const CROSS_LEVER_RELATED: Record<string, { leverSlug: LeverSlug; practiceSlug: string }[]> = {
   "breath/4-7-8-breathing": [{ leverSlug: "sleep", practiceSlug: "the-wind-down-hour" }],
+  "mind/facing-things-on-purpose": [
+    { leverSlug: "heart", practiceSlug: "emotional-presence" },
+  ],
+  "mind/deciding-in-advance": [
+    { leverSlug: "sustenance", practiceSlug: "right-livelihood" },
+  ],
+  "mind/bringing-on-the-sensation": [
+    { leverSlug: "awareness", practiceSlug: "reading-your-vital-state" },
+    { leverSlug: "breath", practiceSlug: "coherent-breathing" },
+  ],
+  "conservation/stopping-what-harms-you": [
+    { leverSlug: "mind", practiceSlug: "deciding-in-advance" },
+  ],
+  "awareness/reading-your-vital-state": [
+    { leverSlug: "mind", practiceSlug: "bringing-on-the-sensation" },
+  ],
+  "awareness/looking-at-death": [
+    { leverSlug: "mind", practiceSlug: "facing-things-on-purpose" },
+  ],
 };
 const DUPLICATE_PRACTICE_NAMES = new Set(
   Object.entries(

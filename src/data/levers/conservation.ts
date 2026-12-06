@@ -13,8 +13,67 @@ export const conservationLever: Lever = {
   leadMechanism:
     "Stop the draining and the effect compounds. What you are not spending is still there — in energy, in attention, in patience. Conservation forces nothing; it removes the constant leaking that keeps the system low. The gathering happens on its own.",
   leadBridgeLine:
-    "Energy leaks through a handful of predictable outlets. Each practice below seals one of them.",
+    "Energy leaks through a handful of predictable outlets. Each practice below seals one of them. What they share is a pull felt and not acted on — the same operation clinical research calls response prevention.",
   practices: [
+    {
+      slug: "stopping-what-harms-you",
+      name: "Stopping What Harms You",
+      essence:
+        "Naming the single thing you are doing that is costing you, and stopping it. Most of what is written about wellbeing is about adding something; the better-evidenced half is about taking something away.",
+      mechanism: [
+        "Quitting smoking does not only lengthen your life. It lifts mood, lowers anxiety, and reduces the chance of developing depression or an anxiety disorder in the first place — which is the opposite of what most smokers believe they are getting from it. Bringing heavy drinking down within low-risk limits does something similar. These are among the largest and best-replicated effects in this entire evidence base, and both of them are subtractions rather than additions.",
+        "Part of why they work is simply that the harm stops. But part of it is the belief that comes apart in the process. Most harmful habits are maintained by a conviction that they are providing something — calm, relief, energy, sleep — and in most cases the thing being relieved is the withdrawal from the last time. Stopping reveals this, which is also why the first fortnight is the hardest and the most misleading.",
+        "This practice shares its mechanism with the rest of this lever. Fasting is hunger, felt and not acted on. Silence is the urge to speak, felt and not acted on. Sexual conservation is desire, felt and not acted on. What all of them train is the same capacity, and this one simply applies it to something that is actively doing damage.",
+      ],
+      protocol: [
+        {
+          text: "Name one thing: Not a list. The single thing you are doing that you already know is costing you — and be honest about which one it actually is rather than which one would be easiest to give up.",
+        },
+        {
+          text: "Decide what stopping means: Completely, or to a defined limit. Vague intentions fail and \"less\" is not a target. For tobacco, complete cessation is better evidenced than reduction. For alcohol, a defined weekly ceiling is a legitimate aim.",
+        },
+        {
+          text: "Expect the first fortnight to be worse: With nicotine, irritability and restlessness rise for one to three weeks before they fall. This is the stage at which almost everyone concludes it is not working. It is working — that is what the beginning of it feels like.",
+        },
+        {
+          text: "Plan the specific moments, not willpower in general: Decide now what you will do at the particular times you would normally reach for it. The moments are predictable and the decisions are much easier made in advance.",
+        },
+        {
+          text: "Let the lever do the rest: The capacity you are using here is the same one Fasting and Silence train. If stopping directly proves too hard, practising the same restraint somewhere lower-stakes first is not avoidance — it is sequencing.",
+        },
+      ],
+      beforeYouStart: [
+        "One of these needs medical supervision rather than resolve.",
+        "**Heavy daily drinking must not be stopped abruptly without medical advice.** Withdrawal from physical alcohol dependence can cause seizures and is occasionally fatal. This is the one place in this entire framework where doing it alone is dangerous rather than merely hard. Speak to a doctor first; this is routine and they will not be surprised.",
+        "**If you are on medication, tell your prescriber that you are stopping smoking.** Smoking changes how the body processes several common drugs, and some doses need adjusting when it stops.",
+        "**If the habit is holding something else in place** — if it is the only thing that gets you to sleep, or the only thing that makes a situation bearable — then stopping it without putting something in its place tends not to hold. Look at what it is carrying before you remove it.",
+      ],
+      layers: ["Physical Body", "The Vital Body", "Mental Body"],
+      leverSlug: "conservation",
+      relatedPractices: ["fasting", "silence", "deciding-in-advance"],
+      metaTitle: "Stopping What Harms You — How to Practise It | Sunya",
+      metaDescription:
+        "Naming the single thing you are doing that is costing you, and stopping it — the better-evidenced half of wellbeing is subtraction.",
+      families: ["L4", "L1", "P3"],
+      directions: ["reduce", "restore"],
+      problems: [
+        "craving-and-restlessness",
+        "low-physical-energy",
+        "exhaustion",
+        "cant-sleep",
+        "money-pressure",
+        "low-mood-and-heaviness",
+      ],
+      generated: {
+        layersSource: "INFERRED",
+        durationSource: "OMITTED",
+        relatedPracticeRationale: [
+          { slug: "fasting", reason: "The same restraint applied to hunger rather than to a habit." },
+          { slug: "silence", reason: "The same restraint applied to speech." },
+          { slug: "deciding-in-advance", reason: "How the specific moments get planned rather than willed." },
+        ],
+      },
+    },
     {
       slug: "silence",
       name: "Silence",
@@ -43,7 +102,8 @@ export const conservationLever: Lever = {
       ],
       layers: ["The Vital Body", "Mental Body", "Physical Body"],
       leverSlug: "conservation",
-      relatedPractices: ["sensory-rest", "deep-belly-breathing", "coherent-breathing"],
+      relatedPractices: [
+        "stopping-what-harms-you","sensory-rest", "deep-belly-breathing", "coherent-breathing"],
       metaTitle: "Silence — How to Practise It | Sunya",
       metaDescription:
         "Speech takes more out of you than most people notice. It keeps attention turned outward, and much of what gets said is unnecessary.",
@@ -54,6 +114,10 @@ export const conservationLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
+          {
+            slug: "stopping-what-harms-you",
+            reason: "The same restraint applied to a harmful habit rather than a neutral pull."
+          },
           {
             slug: "sensory-rest",
             reason: "Both reduce outward sensory and cognitive leakage before deeper practice.",
@@ -100,7 +164,8 @@ export const conservationLever: Lever = {
       ],
       layers: ["Mental Body", "The Vital Body", "Environment"],
       leverSlug: "conservation",
-      relatedPractices: ["silence", "coherent-breathing", "alternate-nostril-breathing"],
+      relatedPractices: [
+        "stopping-what-harms-you","silence", "coherent-breathing", "alternate-nostril-breathing"],
       metaTitle: "Sensory Rest — How to Practise It | Sunya",
       metaDescription:
         "The senses reach outward all day toward stimulation — screens, noise, endless input. Sensory rest withdraws them.",
@@ -111,6 +176,10 @@ export const conservationLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
+          {
+            slug: "stopping-what-harms-you",
+            reason: "The same restraint applied to a harmful habit rather than a neutral pull."
+          },
           {
             slug: "silence",
             reason: "Both reduce outward engagement and preserve energy.",
@@ -158,7 +227,8 @@ export const conservationLever: Lever = {
       ],
       layers: ["Physical Body", "The Vital Body", "Mental Body"],
       leverSlug: "conservation",
-      relatedPractices: ["sexual-conservation", "deep-belly-breathing", "coherent-breathing"],
+      relatedPractices: [
+        "stopping-what-harms-you","sexual-conservation", "deep-belly-breathing", "coherent-breathing"],
       metaTitle: "Fasting — How to Practise It | Sunya",
       metaDescription: "A great deal of the body’s energy goes into digestion.",
       families: ["L1", "H2"],
@@ -168,6 +238,10 @@ export const conservationLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
+          {
+            slug: "stopping-what-harms-you",
+            reason: "The same restraint applied to a harmful habit rather than a neutral pull."
+          },
           {
             slug: "sexual-conservation",
             reason: "Both are direct conservation practices that reduce major vitality drains.",
@@ -222,7 +296,8 @@ export const conservationLever: Lever = {
       ],
       layers: ["Physical Body"],
       leverSlug: "conservation",
-      relatedPractices: ["the-root-lock", "fasting", "spinal-breathing"],
+      relatedPractices: [
+        "stopping-what-harms-you","the-root-lock", "fasting", "spinal-breathing"],
       metaTitle: "Sexual Conservation — How to Practise It | Sunya",
       metaDescription:
         "Moderation and attention rather than suppression or quotas — with affection evidence kept and retracted testosterone myths removed.",
@@ -233,6 +308,10 @@ export const conservationLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
+          {
+            slug: "stopping-what-harms-you",
+            reason: "The same restraint applied to a harmful habit rather than a neutral pull."
+          },
           {
             slug: "the-root-lock",
             reason: "Both prevent downward loss and support upward redirection of force.",
@@ -309,7 +388,7 @@ export const conservationLever: Lever = {
           },
         ],
       },
-    },
+    }
   ],
   groups: [],
   relatedZones: [

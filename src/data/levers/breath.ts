@@ -272,6 +272,7 @@ export const breathLever: Lever = {
       safetyNote: [
         "A note on safety — read before practising any of these. Because they are rapid and forceful, these breaths can leave you light-headed, dizzy, or tingling. Always practise sitting or lying down — never standing, never in or near water, and never while driving. Stop and rest if you feel unwell.",
         "Avoid them in pregnancy, and if you have high blood pressure, a heart condition, or epilepsy. Begin gently and build up slowly.",
+        "Activating breathwork is for energy and is not the graded, brief, repeated work described in Bringing On the Sensation. Do not use these practices for panic.",
       ],
       practices: [
         {

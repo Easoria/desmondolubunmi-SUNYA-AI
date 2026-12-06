@@ -24,6 +24,15 @@ export const PROBLEM_START_HERE: Record<string, ProblemStartHereEntry[]> = {
       whyFirst: "The daily version of the same thing",
       mechanisms: [{ slug: "slow-and-paced-breathing", name: "Slow and paced breathing", qualifier: "calming" }],
     },
+    {
+      leverSlug: "mind",
+      practiceSlug: "bringing-on-the-sensation",
+      name: "Bringing On the Sensation",
+      whyFirst:
+        "The first three settle the system when it is running hot. The fourth is for a specific case: if what frightens you most is the sensations themselves — the heartbeat, the breathlessness, the unreality — then calming them is only half the work, and the research on that particular fear points somewhere else.",
+      mechanisms: [{ slug: "interoception-and-body-scan", name: "Interoception and body scan" }],
+      addressesCause: true,
+    },
   ],
   "a-racing-mind": [
     {
@@ -97,10 +106,22 @@ export const PROBLEM_START_HERE: Record<string, ProblemStartHereEntry[]> = {
   "procrastination-and-avoidance": [
     {
       leverSlug: "mind",
-      practiceSlug: "clarity-of-purpose",
-      name: "Clarity of Purpose",
-      whyFirst: "Reconnects the task to why it matters",
-      mechanisms: [{ slug: "values-clarification-and-self-affirmation", name: "Values clarification and self-affirmation" }],
+      practiceSlug: "facing-things-on-purpose",
+      name: "Facing Things on Purpose",
+      whyFirst: "Goes to the avoidance itself — the prediction that keeps you away",
+      mechanisms: [],
+    },
+    {
+      leverSlug: "mind",
+      practiceSlug: "deciding-in-advance",
+      name: "Deciding In Advance",
+      whyFirst: "Schedules the approach while you can still choose well",
+      mechanisms: [
+        {
+          slug: "values-clarification-and-self-affirmation",
+          name: "Values clarification and self-affirmation",
+        },
+      ],
     },
     {
       leverSlug: "heart",
@@ -111,10 +132,10 @@ export const PROBLEM_START_HERE: Record<string, ProblemStartHereEntry[]> = {
     },
     {
       leverSlug: "mind",
-      practiceSlug: "visualisation-and-action",
-      name: "Visualisation and Action",
-      whyFirst: "Makes the first step concrete enough to start",
-      mechanisms: [{ slug: "mental-imagery-and-visualisation", name: "Mental imagery and visualisation" }],
+      practiceSlug: "clarity-of-purpose",
+      name: "Clarity of Purpose",
+      whyFirst: "Reconnects the task to why it matters",
+      mechanisms: [{ slug: "values-clarification-and-self-affirmation", name: "Values clarification and self-affirmation" }],
     },
   ],
   "low-mood-and-heaviness": [
@@ -124,6 +145,18 @@ export const PROBLEM_START_HERE: Record<string, ProblemStartHereEntry[]> = {
       name: "Free Movement",
       whyFirst: "Movement has the strongest intervention evidence for low mood of anything here",
       mechanisms: [{ slug: "movement-mobility-and-exercise-timing", name: "Movement, mobility and exercise timing" }],
+    },
+    {
+      leverSlug: "mind",
+      practiceSlug: "deciding-in-advance",
+      name: "Deciding In Advance",
+      whyFirst: "Moves the decision earlier, before the low mood chooses rest for you",
+      mechanisms: [
+        {
+          slug: "values-clarification-and-self-affirmation",
+          name: "Values clarification and self-affirmation",
+        },
+      ],
     },
     {
       leverSlug: "sleep",
@@ -241,6 +274,18 @@ export const PROBLEM_START_HERE: Record<string, ProblemStartHereEntry[]> = {
       mechanisms: [{ slug: "values-clarification-and-self-affirmation", name: "Values clarification and self-affirmation" }],
     },
     {
+      leverSlug: "mind",
+      practiceSlug: "deciding-in-advance",
+      name: "Deciding In Advance",
+      whyFirst: "Puts the reason into the week as scheduled action",
+      mechanisms: [
+        {
+          slug: "values-clarification-and-self-affirmation",
+          name: "Values clarification and self-affirmation",
+        },
+      ],
+    },
+    {
       leverSlug: "connection",
       practiceSlug: "service",
       name: "Service",
@@ -269,6 +314,13 @@ export const PROBLEM_START_HERE: Record<string, ProblemStartHereEntry[]> = {
       name: "Aware of Awareness",
       whyFirst: "Goes to the same depth from the other side",
       mechanisms: [{ slug: "awareness-without-thought", name: "Awareness without thought", qualifier: "Quieting repetitive thought, depth 4 of 4" }],
+    },
+    {
+      leverSlug: "mind",
+      practiceSlug: "facing-things-on-purpose",
+      name: "Facing Things on Purpose",
+      whyFirst: "The same deliberate approach when the avoidance is of ordinary situations around mortality",
+      mechanisms: [],
     },
   ],
   "exhaustion": [
@@ -402,6 +454,13 @@ export const PROBLEM_START_HERE: Record<string, ProblemStartHereEntry[]> = {
   ],
   "craving-and-restlessness": [
     {
+      leverSlug: "conservation",
+      practiceSlug: "stopping-what-harms-you",
+      name: "Stopping What Harms You",
+      whyFirst: "Names the habit that is costing you and stops it — subtraction rather than addition",
+      mechanisms: [],
+    },
+    {
       leverSlug: "mind",
       practiceSlug: "input-control",
       name: "Input Control",
@@ -421,13 +480,6 @@ export const PROBLEM_START_HERE: Record<string, ProblemStartHereEntry[]> = {
       name: "Sensory Rest",
       whyFirst: "Lowers the load that keeps the system hungry for the next thing",
       mechanisms: [{ slug: "input-restriction-and-attentional-load", name: "Input restriction and attentional load" }],
-    },
-    {
-      leverSlug: "awareness",
-      practiceSlug: "inner-gaze",
-      name: "Inner Gaze",
-      whyFirst: "Builds the clarity to meet an urge rather than obey it",
-      mechanisms: [{ slug: "meditation", name: "Meditation", qualifier: "Quieting repetitive thought, depth 2 of 4" }],
     },
   ],
   "money-pressure": [
