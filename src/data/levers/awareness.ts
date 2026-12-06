@@ -232,7 +232,8 @@ export const awarenessLever: Lever = {
       relatedPractices: [
         "non-sleep-deep-rest",
         "whole-system-awareness",
-        "compassionate-presence"
+        "compassionate-presence",
+        "bringing-on-the-sensation",
       ],
       metaTitle: "Reading Your Vital State — How to Practise It | Sunya",
       metaDescription: "Holding awareness on how settled or agitated your system is as a whole. Where other practices work on it indirectly, this one places attention on it directly.",
@@ -254,7 +255,11 @@ export const awarenessLever: Lever = {
           {
             slug: "compassionate-presence",
             reason: "Adjacent in source order within the same lever sequence."
-          }
+          },
+          {
+            slug: "bringing-on-the-sensation",
+            reason: "Notices the internal state; Bringing On the Sensation provokes it deliberately.",
+          },
         ]
       }
     },
@@ -632,7 +637,8 @@ export const awarenessLever: Lever = {
       relatedPractices: [
         "self-inquiry",
         "non-doing",
-        "aware-of-awareness"
+        "aware-of-awareness",
+        "facing-things-on-purpose",
       ],
       metaTitle: "Looking at Death — How to Practise It | Sunya",
       metaDescription: "Meditating on the nature of death, on what existed before birth, and on the ending of time — to cut through the illusion of the separate self at its deepest root.",
@@ -646,6 +652,10 @@ export const awarenessLever: Lever = {
           {
             slug: "self-inquiry",
             reason: "Adjacent in source order within the same lever sequence."
+          },
+          {
+            slug: "facing-things-on-purpose",
+            reason: "The same deliberate approach applied to ordinary avoided situations rather than death.",
           },
           {
             slug: "non-doing",

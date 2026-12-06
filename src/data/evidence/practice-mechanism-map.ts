@@ -406,6 +406,35 @@ export const PRACTICE_MECHANISM_MAP: Record<string, PracticeEvidenceMapping> = {
       { slug: "decentering", name: "Decentering", qualifier: "Quieting repetitive thought, depth 1" },
     ],
   },
+  // Spec 58 — graded-exposure / activity-scheduling / substance-cessation pages not yet built.
+  // Map only existing mechanism slugs so Evidence lines do not 404.
+  "mind/deciding-in-advance": {
+    key: "mind/deciding-in-advance",
+    mechanisms: [
+      {
+        slug: "values-clarification-and-self-affirmation",
+        name: "Values clarification and self-affirmation",
+      },
+    ],
+  },
+  "mind/bringing-on-the-sensation": {
+    key: "mind/bringing-on-the-sensation",
+    mechanisms: [
+      { slug: "interoception-and-body-scan", name: "Interoception and body scan" },
+    ],
+  },
+  "mind/facing-things-on-purpose": {
+    key: "mind/facing-things-on-purpose",
+    mechanisms: null,
+    orphanNote:
+      "evidence page forthcoming — graded exposure (Meeting what is avoided)",
+  },
+  "conservation/stopping-what-harms-you": {
+    key: "conservation/stopping-what-harms-you",
+    mechanisms: null,
+    orphanNote:
+      "evidence page forthcoming — cessation of harmful substances; graded exposure",
+  },
   "movement/joint-rotations": {
     key: "movement/joint-rotations",
     mechanisms: [
@@ -820,6 +849,7 @@ export const MECHANISM_PRACTICES: Record<string, MechanismPracticeRef[]> = {
     { leverSlug: "movement", slug: "the-corpse-pose", name: "The Corpse Pose" },
     { leverSlug: "awareness", slug: "whole-system-awareness", name: "Whole-System Awareness" },
     { leverSlug: "nutrition", slug: "how-you-eat", name: "How You Eat" },
+    { leverSlug: "mind", slug: "bringing-on-the-sensation", name: "Bringing On the Sensation" },
   ],
   "meditation": [
     { leverSlug: "mind", slug: "laser-focus", name: "Laser Focus" },
@@ -932,6 +962,7 @@ export const MECHANISM_PRACTICES: Record<string, MechanismPracticeRef[]> = {
   "values-clarification-and-self-affirmation": [
     { leverSlug: "mind", slug: "clarity-of-purpose", name: "Clarity of Purpose" },
     { leverSlug: "mind", slug: "conscious-affirmation", name: "Conscious Affirmation" },
+    { leverSlug: "mind", slug: "deciding-in-advance", name: "Deciding In Advance" },
     { leverSlug: "connection", slug: "knowing-yourself", name: "Knowing Yourself" },
   ],
   "work-and-values-congruence": [
