@@ -19,41 +19,51 @@ export const conservationLever: Lever = {
       slug: "stopping-what-harms-you",
       name: "Stopping What Harms You",
       essence:
-        "Naming the one thing you are doing that is costing you, and stopping it. Most writing about wellbeing is about adding something. The better-evidenced half is subtraction.",
+        "There is usually something you are doing that you already know is harming you. Stopping it is worth more than anything you could add. This practice is about how to stop, which turns out to be a separate problem from knowing you should.",
       mechanism: [
-        "Across 102 studies and more than 169,500 people, those who stopped smoking had less anxiety and less depression afterwards than those who carried on. The effects are modest and the certainty is mixed. They point the opposite way from what most smokers believe they are getting from it.",
-        "Part of why stopping works is that the harm stops. Part of it is that a belief comes apart. Most harmful habits are held in place by the conviction that they are providing something — calm, relief, energy, sleep. Usually what is being relieved is the withdrawal from the last time. Stopping shows you that, which is also why the first fortnight is the hardest and the most misleading.",
-        "This is the same mechanism as the rest of this lever. Fasting is hunger, felt and not acted on. Silence is the urge to speak, felt and not acted on. Sexual conservation is desire, felt and not acted on. This one applies the same restraint to something that is doing damage.",
+        "A body left alone tends towards health. It is not a machine that wants optimising; it is a system that works when it is not being interfered with. Almost everything that damages wellbeing is something added — smoke, sugar, alcohol, light at midnight, hours awake that should have been asleep. None of it is natural to a human being and the body has no good answer to any of it.",
+        "So this lever asks for nothing to be added. It asks for things to be taken away. That makes it the cheapest work available and, for most people, the most productive. You are not building a capacity. You are stopping a leak.",
+        "The difficulty is never identification. Almost everyone can name the thing. They have named it many times, usually while doing it. Knowing something is harmful turns out to have very little effect on whether you stop.",
+        "The reason is that the habit is doing a job. It relieves something — boredom, tension, loneliness, the end of a long day. And much of the time what it relieves is the absence of itself. A cigarette calms you because you have been without one for two hours. Remove it for a fortnight and the thing it was calming no longer exists.",
+        "So two things have to happen, not one. The habit has to go, and the job it was doing has to be covered. Removing the thing and leaving the job undone is why most attempts collapse in the second week. If the drink is how you manage a room full of people, you need something else to hold while you are in that room. If the sugar is the only pleasant thing in your afternoon, the afternoon needs something else in it.",
+        "There is also a capacity being trained here, and it is the one this entire lever trains. An urge arrives and you do not act on it. Urges rise, hold and subside, usually within a few minutes, and they do that whether or not you obey them. Almost nobody has watched this happen, because almost nobody sits through one.",
+        "The effort is real but it is short. With nicotine, irritability and restlessness increase for one to three weeks and then decline. Most people stop inside that window, conclude the attempt has failed, and remember it afterwards as something about their character rather than about the timing.",
+        "Stopping smoking is followed by less anxiety and less depression, not more. That is the reverse of what most smokers expect, and it is one of the better-supported findings in this evidence base.",
+        "If you are unsure whether something counts, the question is whether it costs you. Does it take from your energy, your sleep, your mood or your health? Does it make your thinking less clear? Does it put disorder into your week? That is enough to start with. This page has no diet and no regime to recommend. It is asking you to act on something you worked out a long time ago.",
       ],
       protocol: [
         {
-          text: "Name one thing: Not a list. The one thing you already know is costing you. Be honest about which one it actually is rather than which one would be easiest to give up.",
+          text: "Name one thing: Not a list. The one you already know about. If more than one comes to mind, take the one you would least like to write down.",
         },
         {
-          text: "Decide what stopping means: Completely, or to a number. Vague intentions fail and \"less\" is not a target. For tobacco, stopping altogether is better evidenced than cutting down. For alcohol, a weekly ceiling is a legitimate aim.",
+          text: "Find out what job it is doing, and cover it: Before removing anything, work out what it is for. Is it how you get to sleep, how you handle a social evening, the only pleasant thing in your afternoon? Then find the workaround. Something to hold at a party that is not alcohol. A smaller or better form of the sugar rather than none of it. A different way to close the day. A workaround is not a failure of discipline. It is what makes the stop last past the second week.",
         },
         {
-          text: "Expect the first fortnight to be worse: With nicotine, irritability and restlessness rise for one to three weeks before they fall. This is where almost everyone concludes it is not working. It is working. That is what the beginning feels like.",
+          text: "Set a definite line: Completely, or to a number. \"Less\" cannot be kept because it cannot be checked. For tobacco, stopping altogether is better supported than cutting down. For drink, a weekly ceiling works.",
         },
         {
-          text: "Plan the specific moments: Not willpower in general. Decide now what you will do at the particular times you would normally reach for it. The moments are predictable and the decisions are far easier made in advance.",
+          text: "Sit through one urge, all the way: Before relying on resolve, look at what you are actually afraid of. When the craving comes, do nothing, and time it. It rises, holds and goes, on its own, without your help.",
         },
         {
-          text: "Train the capacity somewhere smaller first if you need to: The restraint this asks for is the same one Fasting and Silence build. Practising it at lower stakes is not avoidance. It is sequencing.",
+          text: "Decide the moments in advance: List when you would normally reach for it — after dinner, on the walk home, eleven at night — and settle now what happens instead. Move whatever triggers it if you can: the packet in the drawer, the app on the home screen, the bottle in the fridge.",
+        },
+        {
+          text: "Expect one to three weeks of it being worse: Then it improves. This is where nearly everyone stops, and nothing has gone wrong at that point.",
+        },
+        {
+          text: "Practise the same restraint somewhere easier if you need to: Skip a meal. Keep silence for a morning. The operation is identical and the stakes are lower.",
         },
       ],
       beforeYouStart: [
-        "One of these needs a doctor rather than resolve.",
-        "**Heavy daily drinking must not be stopped abruptly without medical advice.** Withdrawal from physical alcohol dependence can cause seizures and is occasionally fatal. This is the one place in this framework where doing it alone is dangerous rather than hard. Speak to a doctor first. It is a routine conversation and they will not be surprised.",
+        "**Heavy daily drinking must not be stopped abruptly without medical advice.** Withdrawal from physical alcohol dependence can cause seizures and is occasionally fatal. This is the one place in this framework where doing it alone is dangerous rather than hard. Speak to a doctor first — it is a routine conversation and they will not be surprised.",
         "**If you take any medication, tell your prescriber you are stopping smoking.** Smoking changes how the body handles several common drugs, and some doses need adjusting when it stops.",
-        "**If the habit is holding something else in place** — if it is the only thing that gets you to sleep, or the only thing making a situation bearable — removing it without putting anything in its place tends not to hold. Look at what it is carrying first.",
       ],
       layers: ["Physical Body", "The Vital Body", "Mental Body"],
       leverSlug: "conservation",
-      relatedPractices: ["fasting", "silence", "deciding-in-advance"],
+      relatedPractices: ["fasting", "silence", "sensory-rest", "deciding-in-advance"],
       metaTitle: "Stopping What Harms You — How to Practise It | Sunya",
       metaDescription:
-        "Naming the one thing you are doing that is costing you, and stopping it. The better-evidenced half of wellbeing is subtraction.",
+        "There is usually something you are doing that you already know is harming you. This practice is about how to stop, which is a separate problem from knowing you should.",
       families: ["L4", "L1", "P3"],
       directions: ["reduce", "restore"],
       problems: [
@@ -68,9 +78,10 @@ export const conservationLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
-          { slug: "fasting", reason: "The same restraint applied to hunger." },
+          { slug: "fasting", reason: "The same restraint applied to hunger, where less is at stake." },
           { slug: "silence", reason: "The same restraint applied to speech." },
-          { slug: "deciding-in-advance", reason: "How the specific moments get planned rather than willed." },
+          { slug: "sensory-rest", reason: "The same restraint applied to input." },
+          { slug: "deciding-in-advance", reason: "How the specific moments get settled rather than willed." },
         ],
       },
     },
