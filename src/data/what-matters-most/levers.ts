@@ -9,9 +9,14 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
     leverSlug: "conservation",
     title: "Conservation",
     researchStrength:
-      "**Research strength — Preliminary** for fasting and input restriction, **None found** for speech restraint, sensory rest, or sexual conservation.",
+      "**Research strength — Moderate** for stopping smoking. **Preliminary** for fasting and input restriction. **None found** for speech restraint, sensory rest, or sexual conservation.",
     traditionalConvergence: "**Traditional convergence — Very strong**.",
     shownToDo: [
+      {
+        claim:
+          "People who stopped smoking had less anxiety and less depression afterwards than people who carried on.",
+        apparatus: "102 studies, over 169,500 people.[^5]",
+      },
       {
         claim:
           "Fasting has been tested and helps a little with low mood and stress.",
@@ -25,6 +30,11 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       },
     ],
     fairTest: [
+      {
+        claim:
+          "The smoking finding compares people who quit against people who kept smoking. Nobody was assigned to quit. Cochrane rated the certainty very low for depression, low for anxiety, and moderate only for the two measured together — and suspected publication bias.",
+        apparatus: "Same review.[^5]",
+      },
       {
         claim:
           "A second review of fasting found nothing for anxiety or mood at all.",
@@ -55,6 +65,7 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "Castelo, N., Kushlev, K., Ward, A. F., & Whillans, A. V. (2025). Reducing smartphone use improves wellbeing and attention. *PNAS Nexus, 4*(2), pgaf017.",
       "Fernández-Rodríguez, R., et al. (2023). Intermittent fasting and mental health: A systematic review and meta-analysis. *Critical Reviews in Food Science and Nutrition, 63*(32), 11169–11184.",
       "Lemahieu, L., et al. (2025). Social media abstinence and affect: A meta-analysis of ten studies. *Scientific Reports, 15*(1), 7581.",
+      "Taylor, G. M. J., Lindson, N., Farley, A., Leinberger-Jabari, A., Sawyer, K., te Water Naudé, R., Theodoulou, A., King, N., Burke, C., & Aveyard, P. (2021). Smoking cessation for improving mental health. *Cochrane Database of Systematic Reviews*, (3), CD013522. https://doi.org/10.1002/14651858.CD013522.pub2",
     ],
   },
   {

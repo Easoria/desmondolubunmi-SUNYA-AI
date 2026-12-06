@@ -13,47 +13,47 @@ export const conservationLever: Lever = {
   leadMechanism:
     "Stop the draining and the effect compounds. What you are not spending is still there — in energy, in attention, in patience. Conservation forces nothing; it removes the constant leaking that keeps the system low. The gathering happens on its own.",
   leadBridgeLine:
-    "Energy leaks through a handful of predictable outlets. Each practice below seals one of them. What they share is a pull felt and not acted on — the same operation clinical research calls response prevention.",
+    "Every practice here does the same thing. A pull is felt and not acted on. Hunger, the urge to speak, the reach for the phone, desire, a craving. Clinical research calls this response prevention and has studied it closely in a different setting. None of these practices has been tested on its own.",
   practices: [
     {
       slug: "stopping-what-harms-you",
       name: "Stopping What Harms You",
       essence:
-        "Naming the single thing you are doing that is costing you, and stopping it. Most of what is written about wellbeing is about adding something; the better-evidenced half is about taking something away.",
+        "Naming the one thing you are doing that is costing you, and stopping it. Most writing about wellbeing is about adding something. The better-evidenced half is subtraction.",
       mechanism: [
-        "Quitting smoking does not only lengthen your life. It lifts mood, lowers anxiety, and reduces the chance of developing depression or an anxiety disorder in the first place — which is the opposite of what most smokers believe they are getting from it. Bringing heavy drinking down within low-risk limits does something similar. These are among the largest and best-replicated effects in this entire evidence base, and both of them are subtractions rather than additions.",
-        "Part of why they work is simply that the harm stops. But part of it is the belief that comes apart in the process. Most harmful habits are maintained by a conviction that they are providing something — calm, relief, energy, sleep — and in most cases the thing being relieved is the withdrawal from the last time. Stopping reveals this, which is also why the first fortnight is the hardest and the most misleading.",
-        "This practice shares its mechanism with the rest of this lever. Fasting is hunger, felt and not acted on. Silence is the urge to speak, felt and not acted on. Sexual conservation is desire, felt and not acted on. What all of them train is the same capacity, and this one simply applies it to something that is actively doing damage.",
+        "Across 102 studies and more than 169,500 people, those who stopped smoking had less anxiety and less depression afterwards than those who carried on. The effects are modest and the certainty is mixed. They point the opposite way from what most smokers believe they are getting from it.",
+        "Part of why stopping works is that the harm stops. Part of it is that a belief comes apart. Most harmful habits are held in place by the conviction that they are providing something — calm, relief, energy, sleep. Usually what is being relieved is the withdrawal from the last time. Stopping shows you that, which is also why the first fortnight is the hardest and the most misleading.",
+        "This is the same mechanism as the rest of this lever. Fasting is hunger, felt and not acted on. Silence is the urge to speak, felt and not acted on. Sexual conservation is desire, felt and not acted on. This one applies the same restraint to something that is doing damage.",
       ],
       protocol: [
         {
-          text: "Name one thing: Not a list. The single thing you are doing that you already know is costing you — and be honest about which one it actually is rather than which one would be easiest to give up.",
+          text: "Name one thing: Not a list. The one thing you already know is costing you. Be honest about which one it actually is rather than which one would be easiest to give up.",
         },
         {
-          text: "Decide what stopping means: Completely, or to a defined limit. Vague intentions fail and \"less\" is not a target. For tobacco, complete cessation is better evidenced than reduction. For alcohol, a defined weekly ceiling is a legitimate aim.",
+          text: "Decide what stopping means: Completely, or to a number. Vague intentions fail and \"less\" is not a target. For tobacco, stopping altogether is better evidenced than cutting down. For alcohol, a weekly ceiling is a legitimate aim.",
         },
         {
-          text: "Expect the first fortnight to be worse: With nicotine, irritability and restlessness rise for one to three weeks before they fall. This is the stage at which almost everyone concludes it is not working. It is working — that is what the beginning of it feels like.",
+          text: "Expect the first fortnight to be worse: With nicotine, irritability and restlessness rise for one to three weeks before they fall. This is where almost everyone concludes it is not working. It is working. That is what the beginning feels like.",
         },
         {
-          text: "Plan the specific moments, not willpower in general: Decide now what you will do at the particular times you would normally reach for it. The moments are predictable and the decisions are much easier made in advance.",
+          text: "Plan the specific moments: Not willpower in general. Decide now what you will do at the particular times you would normally reach for it. The moments are predictable and the decisions are far easier made in advance.",
         },
         {
-          text: "Let the lever do the rest: The capacity you are using here is the same one Fasting and Silence train. If stopping directly proves too hard, practising the same restraint somewhere lower-stakes first is not avoidance — it is sequencing.",
+          text: "Train the capacity somewhere smaller first if you need to: The restraint this asks for is the same one Fasting and Silence build. Practising it at lower stakes is not avoidance. It is sequencing.",
         },
       ],
       beforeYouStart: [
-        "One of these needs medical supervision rather than resolve.",
-        "**Heavy daily drinking must not be stopped abruptly without medical advice.** Withdrawal from physical alcohol dependence can cause seizures and is occasionally fatal. This is the one place in this entire framework where doing it alone is dangerous rather than merely hard. Speak to a doctor first; this is routine and they will not be surprised.",
-        "**If you are on medication, tell your prescriber that you are stopping smoking.** Smoking changes how the body processes several common drugs, and some doses need adjusting when it stops.",
-        "**If the habit is holding something else in place** — if it is the only thing that gets you to sleep, or the only thing that makes a situation bearable — then stopping it without putting something in its place tends not to hold. Look at what it is carrying before you remove it.",
+        "One of these needs a doctor rather than resolve.",
+        "**Heavy daily drinking must not be stopped abruptly without medical advice.** Withdrawal from physical alcohol dependence can cause seizures and is occasionally fatal. This is the one place in this framework where doing it alone is dangerous rather than hard. Speak to a doctor first. It is a routine conversation and they will not be surprised.",
+        "**If you take any medication, tell your prescriber you are stopping smoking.** Smoking changes how the body handles several common drugs, and some doses need adjusting when it stops.",
+        "**If the habit is holding something else in place** — if it is the only thing that gets you to sleep, or the only thing making a situation bearable — removing it without putting anything in its place tends not to hold. Look at what it is carrying first.",
       ],
       layers: ["Physical Body", "The Vital Body", "Mental Body"],
       leverSlug: "conservation",
       relatedPractices: ["fasting", "silence", "deciding-in-advance"],
       metaTitle: "Stopping What Harms You — How to Practise It | Sunya",
       metaDescription:
-        "Naming the single thing you are doing that is costing you, and stopping it — the better-evidenced half of wellbeing is subtraction.",
+        "Naming the one thing you are doing that is costing you, and stopping it. The better-evidenced half of wellbeing is subtraction.",
       families: ["L4", "L1", "P3"],
       directions: ["reduce", "restore"],
       problems: [
@@ -68,7 +68,7 @@ export const conservationLever: Lever = {
         layersSource: "INFERRED",
         durationSource: "OMITTED",
         relatedPracticeRationale: [
-          { slug: "fasting", reason: "The same restraint applied to hunger rather than to a habit." },
+          { slug: "fasting", reason: "The same restraint applied to hunger." },
           { slug: "silence", reason: "The same restraint applied to speech." },
           { slug: "deciding-in-advance", reason: "How the specific moments get planned rather than willed." },
         ],
