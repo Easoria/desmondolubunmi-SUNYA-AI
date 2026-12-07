@@ -120,15 +120,13 @@ export const EVIDENCE_INDEX_CARD_GROUPS: Array<{
         slug: "graded-exposure",
         name: "Graded exposure and expectancy violation",
         grade: "Strong",
-        note:
-          "Confronting avoided situations, sensations or memories systematically produces large clinical gains across panic disorder (remission OR up to 7.69 for best combinations), PTSD (*g* = 1.524 vs waitlist) and specific phobias, matching or beating standalone relaxation and cognitive approaches on average except in social anxiety. Its core mechanism remains contested — a 2025 secondary analysis of 268 panic patients found expectancy violation was not necessary for symptom reduction — and no randomised trials were found testing standalone graded exposure for non-clinical everyday procrastination or avoidance.",
+        note: "Works for clinical anxiety, OCD and PTSD. Everyday avoidance is untested.",
       },
       {
         slug: "activity-scheduling",
         name: "Activity scheduling",
         grade: "Strong",
-        note:
-          "Scheduling rewarding and valued activities regardless of mood matches full cognitive therapy across 105 randomised depression trials (*N* = 13,933), showing no significant difference against other psychotherapies (SMD = 0.04). Crucially, therapist-guided outpatient delivery nearly doubles the effect of self-guided formats (SMD = 0.67 across 61 trials vs SMD = 0.36 across 15 self-guided trials), and benefits drop to negligible in people with minimal depressive symptoms.",
+        note: "Matches full therapy for depression when guided. Self-help does half as well.",
       },
     ],
   },
@@ -260,8 +258,7 @@ export const EVIDENCE_INDEX_CARD_GROUPS: Array<{
         slug: "substance-cessation",
         name: "Cessation of harmful substances",
         grade: "Moderate",
-        note:
-          "Across 102 studies (>169,500 participants), stopping smoking is associated with small-to-moderate improvements in anxiety (SMD −0.28), depression (SMD −0.30), mixed symptoms (SMD −0.31) and positive affect (SMD 0.22, falling to 0.12 in adjusted estimates), though comparisons are observational rather than randomised. Cutting heavy drinking brings clear physical and mental gains, while abrupt stopping in alcohol dependence carries life-threatening seizure and delirium risks requiring medical supervision.",
+        note: "Quitting smoking tracks with better mood, not worse. Don't stop heavy alcohol alone.",
       },
     ],
   },
