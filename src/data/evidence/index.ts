@@ -43,6 +43,9 @@ import handPositions from "./hand-positions.content";
 import soundVibrationActingOnTissue from "./sound-vibration-acting-on-tissue.content";
 import energeticPropertiesOfObjectsAndSpaces from "./energetic-properties-of-objects-and-spaces.content";
 import pelvicFloorContractionAsAnInnerPractice from "./pelvic-floor-contraction-as-an-inner-practice.content";
+import gradedExposure from "./graded-exposure.content";
+import activityScheduling from "./activity-scheduling.content";
+import substanceCessation from "./substance-cessation.content";
 
 export type MechanismStatus = "complete" | "planned";
 
@@ -337,6 +340,32 @@ export const EVIDENCE_MECHANISMS: EvidenceMechanism[] = [
     markdown: withNormalizedGrades(inputRestrictionAndAttentionalLoad),
   },
   {
+    slug: "graded-exposure",
+    title: "Graded exposure and expectancy violation",
+    group: "attention-and-cognition",
+    status: "complete",
+    reviewDate: "December 2026",
+    researchGrade:
+      "Strong for clinical anxiety disorders, obsessive-compulsive disorder and post-traumatic stress disorder, None found for standalone graded exposure in non-clinical everyday avoidance",
+    traditionalGrade: "Moderate",
+    description:
+      "Facing avoided situations, sensations or memories deliberately — clinical gains across panic, OCD and PTSD, and where everyday avoidance remains untested.",
+    markdown: withNormalizedGrades(gradedExposure),
+  },
+  {
+    slug: "activity-scheduling",
+    title: "Activity scheduling",
+    group: "attention-and-cognition",
+    status: "complete",
+    reviewDate: "December 2026",
+    researchGrade:
+      "Strong for therapist-delivered behavioural activation in adult depression, Moderate for self-guided formats, Preliminary for everyday low motivation in non-clinical populations",
+    traditionalGrade: "Strong",
+    description:
+      "Scheduling valued or rewarding action ahead of mood — clinician-led gains matching cognitive therapy, and thinner self-guided and non-clinical results.",
+    markdown: withNormalizedGrades(activityScheduling),
+  },
+  {
     slug: "compassion-and-loving-kindness-training",
     title: "Compassion and loving-kindness training",
     group: "emotion-and-relationship",
@@ -586,6 +615,19 @@ export const EVIDENCE_MECHANISMS: EvidenceMechanism[] = [
     description:
       "Partnered intimacy, affection and abstinence claims — the once-a-week well-being plateau, retracted testosterone myths, and shame-forum risks.",
     markdown: withNormalizedGrades(sexualBehaviourAndAbstinence),
+  },
+  {
+    slug: "substance-cessation",
+    title: "Cessation of harmful substances",
+    group: "body-and-lifestyle",
+    status: "complete",
+    reviewDate: "December 2026",
+    researchGrade:
+      "Moderate for observational associations between tobacco cessation and improved mental health and for brief interventions reducing hazardous drinking, Preliminary for mental-health gains from cutting light alcohol or stopping caffeine and cannabis",
+    traditionalGrade: "Very strong",
+    description:
+      "Stopping tobacco, heavy alcohol and other disruptive substances — mental-health associations after quitting, brief alcohol interventions, and withdrawal timing.",
+    markdown: withNormalizedGrades(substanceCessation),
   },
 
   {

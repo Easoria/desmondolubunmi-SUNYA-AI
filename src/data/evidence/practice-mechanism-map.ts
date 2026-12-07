@@ -235,24 +235,28 @@ export const PRACTICE_MECHANISM_MAP: Record<string, PracticeEvidenceMapping> = {
     key: "conservation/fasting",
     mechanisms: [
       { slug: "time-restricted-eating-and-fasting", name: "Time-restricted eating and fasting" },
+      { slug: "graded-exposure", name: "Graded exposure and expectancy violation" },
     ],
   },
   "conservation/sensory-rest": {
     key: "conservation/sensory-rest",
     mechanisms: [
       { slug: "input-restriction-and-attentional-load", name: "Input restriction and attentional load" },
+      { slug: "graded-exposure", name: "Graded exposure and expectancy violation" },
     ],
   },
   "conservation/sexual-conservation": {
     key: "conservation/sexual-conservation",
     mechanisms: [
       { slug: "sexual-behaviour-and-abstinence", name: "Sexual behaviour and abstinence" },
+      { slug: "graded-exposure", name: "Graded exposure and expectancy violation" },
     ],
   },
   "conservation/silence": {
     key: "conservation/silence",
     mechanisms: [
       { slug: "input-restriction-and-attentional-load", name: "Input restriction and attentional load" },
+      { slug: "graded-exposure", name: "Graded exposure and expectancy violation" },
     ],
   },
   "conservation/the-root-lock": {
@@ -368,6 +372,7 @@ export const PRACTICE_MECHANISM_MAP: Record<string, PracticeEvidenceMapping> = {
     mechanisms: [
       { slug: "values-clarification-and-self-affirmation", name: "Values clarification and self-affirmation" },
       { slug: "work-and-values-congruence", name: "Work and values congruence" },
+      { slug: "activity-scheduling", name: "Activity scheduling" },
     ],
   },
   "mind/conscious-affirmation": {
@@ -406,28 +411,24 @@ export const PRACTICE_MECHANISM_MAP: Record<string, PracticeEvidenceMapping> = {
       { slug: "decentering", name: "Decentering", qualifier: "Quieting repetitive thought, depth 1" },
     ],
   },
-  // Spec 58 — graded-exposure / activity-scheduling / substance-cessation pages not yet built.
-  // Map only existing mechanism slugs so Evidence lines do not 404.
   "mind/deciding-in-advance": {
     key: "mind/deciding-in-advance",
     mechanisms: [
-      {
-        slug: "values-clarification-and-self-affirmation",
-        name: "Values clarification and self-affirmation",
-      },
+      { slug: "activity-scheduling", name: "Activity scheduling" },
     ],
   },
   "mind/facing-things-on-purpose": {
     key: "mind/facing-things-on-purpose",
-    mechanisms: null,
-    orphanNote:
-      "evidence page forthcoming — graded exposure (Meeting what is avoided)",
+    mechanisms: [
+      { slug: "graded-exposure", name: "Graded exposure and expectancy violation" },
+    ],
   },
   "conservation/stopping-what-harms-you": {
     key: "conservation/stopping-what-harms-you",
-    mechanisms: null,
-    orphanNote:
-      "evidence page forthcoming — cessation of harmful substances; graded exposure",
+    mechanisms: [
+      { slug: "substance-cessation", name: "Cessation of harmful substances" },
+      { slug: "graded-exposure", name: "Graded exposure and expectancy violation" },
+    ],
   },
   "movement/joint-rotations": {
     key: "movement/joint-rotations",
@@ -597,6 +598,7 @@ export const PRACTICE_MECHANISM_MAP: Record<string, PracticeEvidenceMapping> = {
     key: "sleep/caffeine-alcohol-and-timing",
     mechanisms: [
       { slug: "sleep-behaviour", name: "Sleep behaviour" },
+      { slug: "substance-cessation", name: "Cessation of harmful substances" },
     ],
   },
   "sleep/taking-the-pressure-off": {
@@ -717,6 +719,7 @@ export const PRACTICE_MECHANISM_MAP: Record<string, PracticeEvidenceMapping> = {
     key: "sustenance/right-livelihood",
     mechanisms: [
       { slug: "work-and-values-congruence", name: "Work and values congruence" },
+      { slug: "activity-scheduling", name: "Activity scheduling" },
     ],
   },
   "sustenance/spending-less": {
@@ -745,6 +748,11 @@ export const MECHANISM_PRACTICES: Record<string, MechanismPracticeRef[]> = {
   "acceptance-and-psychological-flexibility": [
     { leverSlug: "heart", slug: "emotional-presence", name: "Emotional Presence" },
     { leverSlug: "heart", slug: "surrendering", name: "Surrendering" },
+  ],
+  "activity-scheduling": [
+    { leverSlug: "mind", slug: "deciding-in-advance", name: "Deciding In Advance" },
+    { leverSlug: "mind", slug: "clarity-of-purpose", name: "Clarity of Purpose" },
+    { leverSlug: "sustenance", slug: "right-livelihood", name: "Right Livelihood" },
   ],
   "activating-breathwork": [
     { leverSlug: "breath", slug: "bellows-breath", name: "Bellows Breath" },
@@ -819,6 +827,14 @@ export const MECHANISM_PRACTICES: Record<string, MechanismPracticeRef[]> = {
   ],
   "forgiveness": [
     { leverSlug: "connection", slug: "forgiveness", name: "Forgiveness" },
+  ],
+  "graded-exposure": [
+    { leverSlug: "mind", slug: "facing-things-on-purpose", name: "Facing Things on Purpose" },
+    { leverSlug: "conservation", slug: "silence", name: "Silence" },
+    { leverSlug: "conservation", slug: "sensory-rest", name: "Sensory Rest" },
+    { leverSlug: "conservation", slug: "fasting", name: "Fasting" },
+    { leverSlug: "conservation", slug: "sexual-conservation", name: "Sexual Conservation" },
+    { leverSlug: "conservation", slug: "stopping-what-harms-you", name: "Stopping What Harms You" },
   ],
   "grounding-and-earthing": [
     { leverSlug: "nature", slug: "earth", name: "Earth" },
@@ -942,6 +958,10 @@ export const MECHANISM_PRACTICES: Record<string, MechanismPracticeRef[]> = {
     { leverSlug: "sleep", slug: "sharing-a-bed", name: "Sharing a Bed" },
     { leverSlug: "environment", slug: "where-you-live", name: "Where You Live" },
   ],
+  "substance-cessation": [
+    { leverSlug: "conservation", slug: "stopping-what-harms-you", name: "Stopping What Harms You" },
+    { leverSlug: "sleep", slug: "caffeine-alcohol-and-timing", name: "Caffeine, Alcohol and Timing" },
+  ],
   "sustained-vocalisation": [
     { leverSlug: "sound", slug: "chanting", name: "Chanting" },
     { leverSlug: "sound", slug: "humming", name: "Humming" },
@@ -955,7 +975,6 @@ export const MECHANISM_PRACTICES: Record<string, MechanismPracticeRef[]> = {
   "values-clarification-and-self-affirmation": [
     { leverSlug: "mind", slug: "clarity-of-purpose", name: "Clarity of Purpose" },
     { leverSlug: "mind", slug: "conscious-affirmation", name: "Conscious Affirmation" },
-    { leverSlug: "mind", slug: "deciding-in-advance", name: "Deciding In Advance" },
     { leverSlug: "connection", slug: "knowing-yourself", name: "Knowing Yourself" },
   ],
   "work-and-values-congruence": [
@@ -972,7 +991,9 @@ export function getPracticesForMechanism(mechanismSlug: string) {
   return MECHANISM_PRACTICES[mechanismSlug] ?? [];
 }
 
-/** Replace the Practices that rest on it list with SPEC 47 linked assignments. */
+/** Replace the Practices that rest on it list with SPEC 47 linked assignments.
+ * Trailing note paragraphs under the list (e.g. Conservation qualifier on
+ * graded-exposure) are preserved. */
 export function withMappedPracticeLinks(markdown: string, mechanismSlug: string): string {
   const practices = getPracticesForMechanism(mechanismSlug);
   if (!practices.length) return markdown;
@@ -982,8 +1003,12 @@ export function withMappedPracticeLinks(markdown: string, mechanismSlug: string)
     .join(" · ");
 
   return markdown.replace(
-    /## Practices that rest on it\n\n[\s\S]*?(?=\n## )/,
-    `## Practices that rest on it\n\n${links}\n\n`,
+    /## Practices that rest on it\n\n([\s\S]*?)(?=\n## )/,
+    (_match, body: string) => {
+      const parts = body.trimEnd().split(/\n\n+/);
+      const notes = parts.slice(1).join("\n\n").trim();
+      return `## Practices that rest on it\n\n${links}\n\n${notes ? `${notes}\n\n` : ""}`;
+    },
   );
 }
 
