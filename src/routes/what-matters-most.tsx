@@ -692,6 +692,82 @@ function SequenceTab() {
         </Prose>
       </section>
 
+      <section className="space-y-5">
+        <SectionTitle>Practise more often rather than for longer</SectionTitle>
+        <Prose>
+          <p>
+            The clearest thing known about how much of something to do is that frequency matters
+            more than total amount. In psychological treatment, the total number of sessions and the
+            total hours spent predict almost nothing once everything else is accounted for. What
+            predicted a better outcome was doing it twice a week instead of once, with the same
+            number of sessions in total.
+            <Fn n={19} />
+          </p>
+          <p>
+            One randomised trial tested exactly that. Everyone got the same treatment and the same
+            maximum number of sessions; only the frequency changed. The twice-weekly group improved
+            more, and half as many of them dropped out.
+            <Fn n={20} />
+          </p>
+        </Prose>
+        <Apparatus>
+          70 studies and 5,403 people for the pattern;
+          <Fn n={19} /> one randomised trial of 200 for the direct test.
+          <Fn n={20} /> A later re-analysis weakened the first finding, and the trial&apos;s
+          advantage had faded by two years, so treat this as the better bet rather than a settled
+          fact.
+        </Apparatus>
+        <Prose>
+          <p>
+            The practical version:{" "}
+            <strong className="font-semibold text-white">
+              ten minutes most days beats an hour on Sunday.
+            </strong>{" "}
+            And if you can only do one thing, do it more often rather than for longer.
+          </p>
+        </Prose>
+      </section>
+
+      <section className="space-y-5">
+        <SectionTitle>Look for movement early. Don&apos;t give up early.</SectionTitle>
+        <Prose>
+          <p>
+            The instinct when a practice isn&apos;t working is to do more of it. The research on how
+            much treatment people actually need points somewhere more useful than that: improvement
+            is front-loaded. Most of the change that is going to happen happens in the early part,
+            and the returns on continuing flatten out after that. The people who respond fastest
+            show the first signs within about the first four sessions, and by around the eighth most
+            of the improvement that is coming has arrived.
+            <Fn n={21} />
+          </p>
+          <p>
+            But &quot;front-loaded&quot; is not the same as &quot;quick.&quot; The point at which
+            someone is more likely than not to be a non-responder sits much later — around
+            twenty-six sessions, not four. Nothing moving in the first month means you are not one
+            of the fast responders. It does not yet mean this is the wrong lever.
+          </p>
+          <p>
+            So: practise it consistently and look honestly for movement in the first few weeks. If
+            something has shifted, keep going — you are on the curve. If nothing has, give it a
+            proper run rather than switching immediately. Change the lever when you have given it a
+            real stretch and it has still done nothing, not at the first month of silence.
+          </p>
+        </Prose>
+        <Apparatus>
+          This cuts against how most of this is taught, in both directions. It is also the one piece
+          of structure that nearly everything with good evidence behind it has, and that most
+          self-help does not.
+          <Fn n={21} />
+        </Apparatus>
+        <Prose>
+          <p>
+            One caveat the research is clear about: these are figures from clinical treatment,
+            mostly in counselling centres and mostly for common problems. Nobody has tested what the
+            right stopping point is for a self-administered practice.
+          </p>
+        </Prose>
+      </section>
+
       <section className="space-y-8">
         <div>
           <SectionTitle>Three phases</SectionTitle>

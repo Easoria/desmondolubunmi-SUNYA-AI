@@ -40,4 +40,10 @@ export const WHAT_MATTERS_REFERENCES: string[] = [
   "Clark, A. E., Flèche, S., Layard, R., Powdthavee, N., & Ward, G. (2017). The key determinants of happiness and misery. In J. Helliwell, R. Layard, & J. Sachs (Eds.), *World Happiness Report 2017* (ch. 5, pp. 122–143). Also published as *The Origins of Happiness: The Science of Well-Being over the Life Course*, Princeton University Press, 2018.",
   // [^18] [R]
   "Laborde, S., Allen, M. S., Borges, U., Dosseville, F., Hosang, T. J., Iskra, M., Mosley, E., Salvotti, C., Spolverato, L., Zammit, N., & Javelle, F. (2022). Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis. *Neuroscience & Biobehavioral Reviews, 138*, 104711. https://doi.org/10.1016/j.neubiorev.2022.104711",
+  // [^19] [V] Spec 60 Part 1 — frequency over duration
+  "Cuijpers, P., Huibers, M., Ebert, D. D., Koole, S. L., & Andersson, G. (2013). How much psychotherapy is needed to treat depression? A metaregression analysis. *Journal of Affective Disorders, 149*(1–3), 1–13. https://doi.org/10.1016/j.jad.2013.02.030",
+  // [^20] [V] Spec 60 Part 1 — twice-weekly RCT
+  "Bruijniks, S. J. E., Lemmens, L. H. J. M., Hollon, S. D., Peeters, F. P. M. L., Cuijpers, P., Arntz, A., et al. (2020). The effects of once- versus twice-weekly sessions on psychotherapy outcomes in depressed patients. *British Journal of Psychiatry, 216*(4), 222–230. https://doi.org/10.1192/bjp.2019.265",
+  // [^21] [V] Spec 60 Parts 1–2 — dose-response / stopping rule
+  "Robinson, L., Delgadillo, J., & Kellett, S. (2020). The dose–response effect in routinely delivered psychological therapies: A systematic review. *Psychotherapy Research, 30*(1), 79–96. https://doi.org/10.1080/10503307.2019.1566676",
 ];
