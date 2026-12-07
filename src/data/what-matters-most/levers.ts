@@ -59,6 +59,8 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "time-restricted-eating-and-fasting",
       "sexual-behaviour-and-abstinence",
       "pelvic-floor-contraction-as-an-inner-practice",
+      "substance-cessation",
+      "graded-exposure",
     ],
     references: [
       "Berthelot, E., Etchecopaz-Chevreuil, C., & Piolino, P. (2021). Fasting interventions for major depressive disorder: A systematic review and meta-analysis. *Nutrients, 13*(11), 3947. https://doi.org/10.3390/nu13113947",
@@ -221,6 +223,8 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "input-restriction-and-attentional-load",
       "decentering",
       "meditation",
+      "graded-exposure",
+      "activity-scheduling",
     ],
     references: [
       "Creswell, J. D., Welch, W. T., Taylor, S. E., Sherman, D. K., Gruenewald, T. L., & Mann, T. (2005). Affirmation of personal values buffers neuroendocrine and psychological stress responses. *Psychological Science, 16*(11), 846–851.",
@@ -431,6 +435,7 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "financial-security-and-scarcity",
       "skill-mastery-and-self-efficacy",
       "work-and-values-congruence",
+      "activity-scheduling",
     ],
     references: [
       "Chetty, R., Stepner, M., Abraham, S., Lin, S., Scuderi, B., Turner, N., Bergeron, A., & Cutler, D. (2016). The association between income and life expectancy in the United States, 2001–2014. *JAMA, 315*(16), 1750–1766. https://doi.org/10.1001/jama.2016.4226",
@@ -483,6 +488,7 @@ export const LEVER_EVIDENCE_PAGES: LeverEvidencePage[] = [
       "sleep-behaviour",
       "circadian-light-exposure-and-entrainment",
       "progressive-muscle-relaxation-and-stillness",
+      "substance-cessation",
     ],
     references: [
       "Palmer, C. A., Bower, J. L., Cho, K. W., Clementi, M. A., Lau, S., Oosterhoff, B., & Alfano, C. A. (2024). Sleep loss and emotion: A systematic review and meta-analysis of over 50 years of experimental research. *Psychological Bulletin, 150*(4), 440–463. https://doi.org/10.1037/bul0000410",
