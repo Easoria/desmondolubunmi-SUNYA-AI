@@ -137,4 +137,3 @@ In Buddhism, the Fifth Precept (*Dhammika Sutta*, *Sutta Nipāta* 2.14) instruct
 [^15]: Crabb, A. B., Allen, J., & Taylor, G. (2025). What if I fail? Unsuccessful smoking cessation attempts and symptoms of depression and anxiety: A systematic review and meta-analysis. *BMJ Open, 15*(5), e091419. https://doi.org/10.1136/bmjopen-2024-091419
 
 [^16]: Meyer, J. M. (2001). Individual changes in clozapine levels after smoking cessation: Results and a predictive model. *Journal of Clinical Psychopharmacology, 21*(6), 569–574. https://doi.org/10.1097/00004714-200112000-00005 *[Note: published over 10 years ago]*
-```

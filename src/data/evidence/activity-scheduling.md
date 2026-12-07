@@ -128,4 +128,3 @@ In Christian monasticism, Chapter 48 of the *Rule of Saint Benedict* sets exact 
 [^14]: Weinstock, L. M., Melvin, C., Munroe, M. K., & Miller, I. W. (2016). Adjunctive behavioral activation for the treatment of bipolar depression: A proof of concept trial. *Journal of Psychiatric Practice, 22*(2), 149–158. https://doi.org/10.1097/PRA.0000000000000142 *[Note: published over 10 years ago]*
 
 [^15]: Wright, K., Mostazir, M., Bailey, E., Dunn, B. D., O'Mahen, H., Sibsey, M., & Thomas, Z. (2022). Adapted Behavioural Activation for Bipolar Depression: A Randomised Multiple Baseline Case Series. *Brain Sciences, 12*(10), 1407. https://doi.org/10.3390/brainsci12101407
-```
