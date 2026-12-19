@@ -12,7 +12,6 @@ const FRAMEWORK_CHILDREN = [
 ];
 
 const NAV_ITEMS = [
-  { label: "Gatherings", to: "/gatherings" as const },
   { label: "About", to: "/about" as const },
   { label: "Contact", to: "/contact" as const },
 ];

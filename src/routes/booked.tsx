@@ -4,7 +4,7 @@ import { createFileRoute, redirect } from "@tanstack/react-router";
 export const Route = createFileRoute("/booked")({
   beforeLoad: () => {
     throw redirect({
-      to: "/gatherings",
+      to: "/",
       statusCode: 301,
     });
   },

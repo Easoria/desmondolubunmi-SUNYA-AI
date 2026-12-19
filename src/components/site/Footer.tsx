@@ -45,16 +45,13 @@ export function Footer() {
             </Link>
           </div>
 
-          <div className="grid flex-1 gap-10 sm:grid-cols-3">
+          <div className="grid flex-1 gap-10 sm:grid-cols-2">
             <FooterColumn label="The Work">
               <FooterLink to="/framework">Sunya Framework</FooterLink>
               <FooterLink to="/philosophy">Philosophy</FooterLink>
               <FooterLink to="/practices">Practices</FooterLink>
               <FooterLink to="/evidence">Evidence</FooterLink>
-            </FooterColumn>
-
-            <FooterColumn label="Gatherings">
-              <FooterLink to="/gatherings">Gatherings</FooterLink>
+              <FooterLink to="/problems">Find what helps</FooterLink>
             </FooterColumn>
 
             <FooterColumn label="About">

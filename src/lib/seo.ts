@@ -288,7 +288,7 @@ export function buildWebSiteSchema() {
     alternateName: ["Desmond Olubunmi", "Sunya by Desmond Olubunmi"],
     url: CANONICAL_ORIGIN,
     description:
-      "Desmond Olubunmi's complete, non-sectarian map of human wellbeing — philosophy, practices, gatherings and evidence.",
+      "Desmond Olubunmi's complete, non-sectarian map of human wellbeing — philosophy, practices, and evidence.",
     inLanguage: "en-IE",
     publisher: {
       "@type": "Organization",
@@ -335,7 +335,7 @@ export const ORGANIZATION_SCHEMA = {
   url: CANONICAL_ORIGIN,
   logo: canonicalUrl("/og/core.jpg"),
   description:
-    "A complete, non-sectarian system for human wellbeing — philosophy, practices, gatherings, writing and evidence.",
+    "A complete, non-sectarian system for human wellbeing — philosophy, practices, writing and evidence.",
   founder: {
     "@type": "Person",
     name: "Desmond Olubunmi",

@@ -21,7 +21,7 @@ export function FounderBio({ className = "space-y-4 text-[#b8d4e8]" }: { classNa
         He is the author of{" "}
         <em className="italic font-medium text-white">The Sleep Rhythm Reset</em>, an Amazon #1
         bestseller in its category, and the creator of the Sunya Sleep app. He teaches through
-        writing, practice and gatherings, in Dublin and online.
+        writing and practice.
       </p>
     </div>
   );

@@ -4,7 +4,6 @@ import { getCompleteEvidenceMechanisms } from "@/data/evidence";
 import { getAllLeverPractices, getLeversInOrder } from "@/data/levers";
 import { LEVER_EVIDENCE_PAGES } from "@/data/what-matters-most";
 import { getAllTagProblemSlugs } from "@/lib/family-labels";
-import { supabaseAdmin } from "@/integrations/supabase/client.server";
 import { CANONICAL_ORIGIN, normalizePath } from "@/lib/seo";
 
 interface SitemapEntry {
@@ -28,7 +27,6 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/what-matters-most", lastmod: generatedAt, changefreq: "monthly", priority: "0.85" },
           { path: "/privacy", lastmod: generatedAt, changefreq: "yearly", priority: "0.5" },
           { path: "/terms", lastmod: generatedAt, changefreq: "yearly", priority: "0.5" },
-          { path: "/gatherings", lastmod: generatedAt, changefreq: "weekly", priority: "0.8" },
           { path: "/problems", lastmod: generatedAt, changefreq: "weekly", priority: "0.9" },
           { path: "/framework", lastmod: generatedAt, changefreq: "monthly", priority: "0.9" },
           { path: "/evidence", lastmod: generatedAt, changefreq: "monthly", priority: "0.85" },
@@ -56,24 +54,6 @@ export const Route = createFileRoute("/sitemap.xml")({
           })),
         ]);
 
-        let gatherings: Array<{ slug: string; updated_at: string | null; starts_at: string }> = [];
-        try {
-          const { data } = await supabaseAdmin
-            .from("gatherings")
-            .select("slug, updated_at, starts_at")
-            .eq("published", true);
-          gatherings = data ?? [];
-        } catch (error) {
-          console.warn("Sitemap: skipping gatherings fetch due to missing Supabase admin env.", error);
-        }
-
-        const gatheringEntries: SitemapEntry[] = gatherings.map((g) => ({
-          path: `/gatherings/${g.slug}`,
-          lastmod: (g.updated_at ?? g.starts_at ?? generatedAt) as string,
-          changefreq: "monthly",
-          priority: "0.75",
-        }));
-
         const evidenceEntries: SitemapEntry[] = getCompleteEvidenceMechanisms().map((m) => ({
           path: `/evidence/${m.slug}`,
           lastmod: generatedAt,
@@ -92,7 +72,6 @@ export const Route = createFileRoute("/sitemap.xml")({
           ...staticEntries,
           ...familyProblemEntries,
           ...practiceEntries,
-          ...gatheringEntries,
           ...evidenceEntries,
           ...leverEvidenceEntries,
         ];

@@ -38,11 +38,11 @@ function ContactPage() {
           </a>
         </p>
         <p className="mt-10 text-sm leading-relaxed text-[#b8d4e8]/80">
-          Free gatherings in Dublin and online are listed on the{" "}
-          <Link to="/gatherings" className="text-[#7ec8e3] transition hover:text-white">
-            Gatherings
-          </Link>{" "}
-          page.
+          For the framework and practices, start at{" "}
+          <Link to="/problems" className="text-[#7ec8e3] transition hover:text-white">
+            Find what helps
+          </Link>
+          .
         </p>
       </main>
       <Footer />

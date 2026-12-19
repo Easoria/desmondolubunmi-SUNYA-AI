@@ -101,13 +101,6 @@ function ProblemsIndexPage() {
             >
               what matters most
             </Link>
-            — or come to a{" "}
-            <Link
-              to="/gatherings"
-              className="text-[#7ec8e3] underline decoration-[#7ec8e3]/35 underline-offset-2 transition hover:text-white hover:decoration-white/50"
-            >
-              gathering
-            </Link>
             .
           </p>
           <div className="mt-10">
