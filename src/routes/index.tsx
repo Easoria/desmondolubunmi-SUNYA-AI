@@ -13,7 +13,7 @@ export const Route = createFileRoute("/")({
   head: () => {
     const title = "Desmond Olubunmi — Sunya";
     const description =
-      "Desmond Olubunmi founded Sunya — a complete, non-sectarian map of human wellbeing. Philosophy, practices, gatherings and evidence for finding where you're stuck.";
+      "Desmond Olubunmi founded Sunya — a complete, non-sectarian map of human wellbeing. Philosophy, practices, and evidence for finding where you're stuck.";
 
     const seo = buildSeoHead({
       title,

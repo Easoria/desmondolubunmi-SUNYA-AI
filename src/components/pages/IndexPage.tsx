@@ -1,13 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import { useQuery } from "@tanstack/react-query";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { EmailCapture } from "@/components/site/EmailCapture";
-import { fetchNextUpcomingGatheringClient } from "@/lib/gatherings-browser";
-import {
-  formatGatheringCardWhen,
-  gatheringLocationLine,
-} from "@/lib/gatherings";
 import { FounderSection } from "@/components/site/FounderBio";
 import heroJpg from "@/assets/desmond-hero.jpg";
 import heroWebp from "@/assets/desmond-hero.webp";
@@ -29,9 +23,6 @@ const heroPrimaryBtn =
 
 const heroSecondaryBtn =
   "inline-flex items-center justify-center rounded-full border border-white/45 bg-transparent px-8 py-3.5 text-sm font-medium tracking-wide text-white transition hover:border-white/80 hover:bg-white/10";
-
-/** Kept for quieter section CTAs below the hero. */
-const heroGatheringsBtn = heroSecondaryBtn;
 
 function HeroPhoto({
   className,
@@ -96,10 +87,10 @@ function HeroCopy({ className = "" }: { className?: string }) {
           Find what helps
         </Link>
         <Link
-          to="/gatherings"
+          to="/practices"
           className={`${heroSecondaryBtn} md:px-9 md:py-4 md:text-[0.95rem]`}
         >
-          Upcoming gatherings
+          Explore the practices
         </Link>
       </div>
     </div>
@@ -251,48 +242,15 @@ function About() {
     <FounderSection
       actions={
         <div className="flex flex-col items-start gap-3">
-          <Link to="/gatherings" className={heroGatheringsBtn}>
-            Upcoming gatherings
+          <Link to="/about" className={heroSecondaryBtn}>
+            About Desmond
           </Link>
-          <Link to="/contact" className={heroGatheringsBtn}>
+          <Link to="/contact" className={heroSecondaryBtn}>
             Contact
           </Link>
         </div>
       }
     />
-  );
-}
-
-function NextGathering() {
-  const { data: gathering, isLoading } = useQuery({
-    queryKey: ["gatherings", "next-upcoming"],
-    queryFn: fetchNextUpcomingGatheringClient,
-    staleTime: 60_000,
-  });
-
-  if (isLoading || !gathering) return null;
-
-  const location = gatheringLocationLine(gathering);
-
-  return (
-    <section className="relative overflow-hidden bg-[#0a1628] py-20">
-      <div className="relative z-10 mx-auto max-w-3xl px-6 text-center">
-        <div className="label-eyebrow">Next gathering</div>
-        <p className="mt-5 font-display text-lg tracking-wide text-white sm:text-xl">
-          {formatGatheringCardWhen(gathering.starts_at, gathering.timezone)} · {gathering.title}
-        </p>
-        {location ? (
-          <p className="mt-3 text-sm text-[#b8d4e8]/80">{location}</p>
-        ) : null}
-        <Link
-          to="/gatherings/$slug"
-          params={{ slug: gathering.slug }}
-          className={`mt-6 ${sectionCtaClass}`}
-        >
-          Details →
-        </Link>
-      </div>
-    </section>
   );
 }
 
@@ -309,7 +267,6 @@ export function IndexPage() {
             <EmailCapture variant="home" />
           </div>
         </section>
-        <NextGathering />
       </main>
       <Footer />
     </div>

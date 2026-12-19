@@ -380,11 +380,6 @@ function ProblemPageView() {
 
         <div>
           <EmailCapture variant="problem" />
-          <p className="mt-6 text-sm text-[#b8d4e8]/65">
-            <Link to="/gatherings" className="transition hover:text-white">
-              Or come to a gathering →
-            </Link>
-          </p>
         </div>
 
         <section className="mt-12 border-t border-white/10 pt-8 sm:mt-14 sm:pt-10">

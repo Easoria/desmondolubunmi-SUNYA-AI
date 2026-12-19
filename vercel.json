@@ -21,6 +21,41 @@
       "source": "/practices/nutrition/conscious-consumption",
       "destination": "/practices/nutrition/how-you-eat",
       "permanent": true
+    },
+    {
+      "source": "/gatherings",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gatherings/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/work-with-me",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/booked",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sessions",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sessions/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/admin/gatherings",
+      "destination": "/admin/writing",
+      "permanent": true
     }
   ]
 }

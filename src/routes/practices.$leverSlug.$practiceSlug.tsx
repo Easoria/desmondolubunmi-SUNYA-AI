@@ -658,10 +658,7 @@ function PracticeDetailPage() {
               >
                 Start from what you&apos;re experiencing
               </Link>
-              , or come to a{" "}
-              <Link to="/gatherings" className="transition hover:text-white">
-                gathering →
-              </Link>
+              .
             </p>
           </div>
         </div>

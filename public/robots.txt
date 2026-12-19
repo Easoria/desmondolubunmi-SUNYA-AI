@@ -5,6 +5,8 @@ Disallow: /dashboard
 Disallow: /account
 Disallow: /sessions
 Disallow: /booked
+Disallow: /gatherings
+Disallow: /work-with-me
 Disallow: /login
 Disallow: /forgot-password
 Disallow: /reset-password

@@ -30,7 +30,7 @@ export const Route = createFileRoute("/about")({
     ...buildSeoHead({
       title: "About Desmond Olubunmi — Founder of Sunya | Sunya",
       description:
-        "Desmond Olubunmi is the founder of Sunya — a complete, non-sectarian framework for human wellbeing. Author of The Sleep Rhythm Reset; teaches in Dublin and online.",
+        "Desmond Olubunmi is the founder of Sunya — a complete, non-sectarian framework for human wellbeing. Author of The Sleep Rhythm Reset.",
       path: "/about",
       ogType: "website",
       imageKind: "core",
@@ -129,9 +129,9 @@ function AboutPage() {
           <h3 className="display mt-16 text-2xl text-white sm:text-3xl">Where this is now</h3>
           <div className="mt-6 space-y-6 text-[15px] leading-8 text-[#b8d4e8] sm:text-base">
             <p>
-              Sunya is early. There is a framework, a book, an app, a practice library, and
-              occasional gatherings in Dublin and online. It is built and maintained by one
-              person. What exists is real. What does not exist yet is not announced here.
+              Sunya is early. There is a framework, a book, an app, and a practice library. It is
+              built and maintained by one person. What exists is real. What does not exist yet is
+              not announced here.
             </p>
           </div>
 
@@ -142,10 +142,10 @@ function AboutPage() {
             </div>
             <div>
               <Link
-                to="/gatherings"
+                to="/contact"
                 className="inline-flex text-sm text-[#7ec8e3] transition hover:text-white"
               >
-                Gatherings →
+                Contact →
               </Link>
             </div>
           </div>

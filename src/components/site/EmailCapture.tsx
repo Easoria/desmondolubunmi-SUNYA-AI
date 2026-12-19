@@ -27,12 +27,12 @@ const COPY: Record<
   },
   philosophy: {
     title: "The rest of the map",
-    body: "The complete framework, new writing, and gatherings as they are announced.",
+    body: "The complete framework and new writing, when there is something worth sending.",
     button: "Stay in touch",
   },
   home: {
     title: "Stay close to the work",
-    body: "Occasional writing, new practices, and gatherings — in Dublin and online.",
+    body: "Occasional writing and new practices — quiet, useful, no noise.",
     button: "Join the list",
   },
   writing: {

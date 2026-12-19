@@ -26,7 +26,7 @@ function PrivacyPage() {
       <main className="mx-auto max-w-3xl px-6 pb-24 pt-12">
         <div className="label-eyebrow">Privacy Policy</div>
         <h1 className="display mt-4 text-4xl text-white sm:text-5xl">Your privacy matters.</h1>
-        <p className="mt-3 text-sm text-[#b8d4e8]/70">Last updated: 29 October 2026</p>
+        <p className="mt-3 text-sm text-[#b8d4e8]/70">Last updated: 19 December 2026</p>
 
         <div className="mt-10 space-y-10 text-[15px] leading-relaxed text-[#b8d4e8]">
           <section>
@@ -45,6 +45,16 @@ function PrivacyPage() {
           </section>
 
           <section>
+            <h2 className="display text-2xl text-white">What Sunya is today</h2>
+            <p className="mt-4">
+              This website publishes free content: the Sunya framework, philosophy, practices,
+              problem guides, and evidence pages. There are no live sessions, group gatherings,
+              online courses, or community groups on this site today. This policy describes only
+              what actually exists now.
+            </p>
+          </section>
+
+          <section>
             <h2 className="display text-2xl text-white">What we collect, and why</h2>
             <div className="mt-5 overflow-x-auto rounded-xl border border-white/10">
               <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -58,42 +68,25 @@ function PrivacyPage() {
                 </thead>
                 <tbody className="divide-y divide-white/10">
                   <tr>
+                    <td className="px-4 py-3 align-top">You join the email list</td>
                     <td className="px-4 py-3 align-top">
-                      You register for Sunday Stillness or join the email list
+                      Your email address; optionally your first name
                     </td>
                     <td className="px-4 py-3 align-top">
-                      Your first name and email address; optionally, your answer to &quot;What brings
-                      you here?&quot;
-                    </td>
-                    <td className="px-4 py-3 align-top">
-                      To send you the session link, reminders and occasional emails from Desmond; to
-                      understand what people are seeking, so sessions serve them better
+                      To send occasional writing and updates from Desmond about the framework and
+                      practices
                     </td>
                     <td className="px-4 py-3 align-top">
                       Your consent, which you can withdraw at any time
                     </td>
                   </tr>
                   <tr>
-                    <td className="px-4 py-3 align-top">
-                      You buy a course
-                    </td>
-                    <td className="px-4 py-3 align-top">Your name, email and payment details</td>
-                    <td className="px-4 py-3 align-top">
-                      To provide what you&apos;ve bought and to keep required records
-                    </td>
-                    <td className="px-4 py-3 align-top">
-                      To perform our contract with you; legal obligations
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3 align-top">
-                      You create an account (for example, for an online course)
-                    </td>
+                    <td className="px-4 py-3 align-top">You create an account</td>
                     <td className="px-4 py-3 align-top">
                       Your email address and an encrypted password; optionally your name
                     </td>
                     <td className="px-4 py-3 align-top">
-                      To give you secure access to what you&apos;ve purchased
+                      To give you secure access to your account on this website
                     </td>
                     <td className="px-4 py-3 align-top">To perform our contract with you</td>
                   </tr>
@@ -111,24 +104,15 @@ function PrivacyPage() {
           </section>
 
           <section>
-            <h2 className="display text-2xl text-white">Live sessions and recordings</h2>
-            <p className="mt-4">
-              Sunday Stillness and other live sessions are held on Zoom.{" "}
-              <span className="text-white">
-                Sessions are recorded, but only Desmond is recorded.
-              </span>{" "}
-              Participants&apos; faces and voices never appear in anything we publish. If a
-              participant asks a question, it may be shown as on-screen text with anything
-              identifying removed.
-            </p>
-          </section>
-
-          <section>
             <h2 className="display text-2xl text-white">What we do not do</h2>
             <ul className="mt-4 list-disc space-y-2 pl-5">
               <li>We do not sell or share your data with advertisers.</li>
               <li>We do not use tracking pixels or third-party analytics that profile you.</li>
               <li>We do not collect more than we need.</li>
+              <li>
+                We do not run live video sessions, record participants, or host a community group
+                through this website.
+              </li>
             </ul>
           </section>
 
@@ -142,22 +126,10 @@ function PrivacyPage() {
                 <span className="text-white">MailerLite:</span> our email list and emails.
               </li>
               <li>
-                <span className="text-white">Zoom:</span> live sessions.
-              </li>
-              <li>
-                <span className="text-white">Stripe:</span> payments. We never see or store your
-                full card details.
-              </li>
-              <li>
                 <span className="text-white">Supabase:</span> account logins and our database.
               </li>
               <li>
-                <span className="text-white">YouTube:</span> some course videos are hosted on
-                YouTube and shown on our website.
-              </li>
-              <li>
-                <span className="text-white">Telegram:</span> the optional community group, if you
-                choose to join it. Members see usernames, not phone numbers.
+                <span className="text-white">Vercel:</span> website hosting.
               </li>
             </ul>
             <p className="mt-4">
@@ -172,10 +144,6 @@ function PrivacyPage() {
             <ul className="mt-4 list-disc space-y-2 pl-5">
               <li>
                 <span className="text-white">Email list:</span> until you unsubscribe.
-              </li>
-              <li>
-                <span className="text-white">Purchases:</span> as long as the law requires for tax
-                and accounting records.
               </li>
               <li>
                 <span className="text-white">Accounts:</span> until you delete your account, or ask

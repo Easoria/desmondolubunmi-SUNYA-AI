@@ -37,13 +37,10 @@ import { Route as WhatMattersMostRouteImport } from './routes/what-matters-most'
 import { Route as WorkWithMeRouteImport } from './routes/work-with-me'
 import { Route as WritingRouteImport } from './routes/writing'
 import { Route as AdminBlogRouteImport } from './routes/admin.blog'
-import { Route as AdminGatheringsRouteImport } from './routes/admin.gatherings'
 import { Route as AdminWritingRouteImport } from './routes/admin.writing'
 import { Route as ApiCommunitySignupRouteImport } from './routes/api/community-signup'
 import { Route as ApiContributorSignupRouteImport } from './routes/api/contributor-signup'
 import { Route as ApiEmailCaptureRouteImport } from './routes/api/email-capture'
-import { Route as ApiGatheringsSignupRouteImport } from './routes/api/gatherings-signup'
-import { Route as ApiSundaySessionSignupRouteImport } from './routes/api/sunday-session-signup'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as EssaysSlugRouteImport } from './routes/essays.$slug'
 import { Route as EvidenceSlugRouteImport } from './routes/evidence.$slug'
@@ -55,7 +52,6 @@ import { Route as ProblemsIndexRouteImport } from './routes/problems.index'
 import { Route as ProblemsSlugRouteImport } from './routes/problems.$slug'
 import { Route as TimelessSolutionSlugRouteImport } from './routes/timeless-solution.$slug'
 import { Route as WritingSlugRouteImport } from './routes/writing.$slug'
-import { Route as ApiAdminBootstrapGatheringsRouteImport } from './routes/api/admin/bootstrap-gatherings'
 import { Route as EvidenceLeversLeverSlugRouteImport } from './routes/evidence.levers.$leverSlug'
 import { Route as LeversLeverSlugPracticeSlugRouteImport } from './routes/levers.$leverSlug.$practiceSlug'
 import { Route as LeversLeverSlugCompleteRouteImport } from './routes/levers.$leverSlug.complete'
@@ -202,11 +198,6 @@ const AdminBlogRoute = AdminBlogRouteImport.update({
   path: '/admin/blog',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AdminGatheringsRoute = AdminGatheringsRouteImport.update({
-  id: '/admin/gatherings',
-  path: '/admin/gatherings',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const AdminWritingRoute = AdminWritingRouteImport.update({
   id: '/admin/writing',
   path: '/admin/writing',
@@ -225,16 +216,6 @@ const ApiContributorSignupRoute = ApiContributorSignupRouteImport.update({
 const ApiEmailCaptureRoute = ApiEmailCaptureRouteImport.update({
   id: '/api/email-capture',
   path: '/api/email-capture',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiGatheringsSignupRoute = ApiGatheringsSignupRouteImport.update({
-  id: '/api/gatherings-signup',
-  path: '/api/gatherings-signup',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiSundaySessionSignupRoute = ApiSundaySessionSignupRouteImport.update({
-  id: '/api/sunday-session-signup',
-  path: '/api/sunday-session-signup',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogSlugRoute = BlogSlugRouteImport.update({
@@ -292,12 +273,6 @@ const WritingSlugRoute = WritingSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => WritingRoute,
 } as any)
-const ApiAdminBootstrapGatheringsRoute =
-  ApiAdminBootstrapGatheringsRouteImport.update({
-    id: '/api/admin/bootstrap-gatherings',
-    path: '/api/admin/bootstrap-gatherings',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const EvidenceLeversLeverSlugRoute = EvidenceLeversLeverSlugRouteImport.update({
   id: '/levers/$leverSlug',
   path: '/levers/$leverSlug',
@@ -356,13 +331,10 @@ export interface FileRoutesByFullPath {
   '/work-with-me': typeof WorkWithMeRoute
   '/writing': typeof WritingRouteWithChildren
   '/admin/blog': typeof AdminBlogRoute
-  '/admin/gatherings': typeof AdminGatheringsRoute
   '/admin/writing': typeof AdminWritingRoute
   '/api/community-signup': typeof ApiCommunitySignupRoute
   '/api/contributor-signup': typeof ApiContributorSignupRoute
   '/api/email-capture': typeof ApiEmailCaptureRoute
-  '/api/gatherings-signup': typeof ApiGatheringsSignupRoute
-  '/api/sunday-session-signup': typeof ApiSundaySessionSignupRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/essays/$slug': typeof EssaysSlugRoute
   '/evidence/$slug': typeof EvidenceSlugRoute
@@ -374,7 +346,6 @@ export interface FileRoutesByFullPath {
   '/timeless-solution/$slug': typeof TimelessSolutionSlugRoute
   '/writing/$slug': typeof WritingSlugRoute
   '/problems/': typeof ProblemsIndexRoute
-  '/api/admin/bootstrap-gatherings': typeof ApiAdminBootstrapGatheringsRoute
   '/evidence/levers/$leverSlug': typeof EvidenceLeversLeverSlugRoute
   '/levers/$leverSlug/$practiceSlug': typeof LeversLeverSlugPracticeSlugRoute
   '/levers/$leverSlug/complete': typeof LeversLeverSlugCompleteRoute
@@ -410,13 +381,10 @@ export interface FileRoutesByTo {
   '/work-with-me': typeof WorkWithMeRoute
   '/writing': typeof WritingRouteWithChildren
   '/admin/blog': typeof AdminBlogRoute
-  '/admin/gatherings': typeof AdminGatheringsRoute
   '/admin/writing': typeof AdminWritingRoute
   '/api/community-signup': typeof ApiCommunitySignupRoute
   '/api/contributor-signup': typeof ApiContributorSignupRoute
   '/api/email-capture': typeof ApiEmailCaptureRoute
-  '/api/gatherings-signup': typeof ApiGatheringsSignupRoute
-  '/api/sunday-session-signup': typeof ApiSundaySessionSignupRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/essays/$slug': typeof EssaysSlugRoute
   '/evidence/$slug': typeof EvidenceSlugRoute
@@ -428,7 +396,6 @@ export interface FileRoutesByTo {
   '/timeless-solution/$slug': typeof TimelessSolutionSlugRoute
   '/writing/$slug': typeof WritingSlugRoute
   '/problems': typeof ProblemsIndexRoute
-  '/api/admin/bootstrap-gatherings': typeof ApiAdminBootstrapGatheringsRoute
   '/evidence/levers/$leverSlug': typeof EvidenceLeversLeverSlugRoute
   '/levers/$leverSlug/$practiceSlug': typeof LeversLeverSlugPracticeSlugRoute
   '/levers/$leverSlug/complete': typeof LeversLeverSlugCompleteRoute
@@ -465,13 +432,10 @@ export interface FileRoutesById {
   '/work-with-me': typeof WorkWithMeRoute
   '/writing': typeof WritingRouteWithChildren
   '/admin/blog': typeof AdminBlogRoute
-  '/admin/gatherings': typeof AdminGatheringsRoute
   '/admin/writing': typeof AdminWritingRoute
   '/api/community-signup': typeof ApiCommunitySignupRoute
   '/api/contributor-signup': typeof ApiContributorSignupRoute
   '/api/email-capture': typeof ApiEmailCaptureRoute
-  '/api/gatherings-signup': typeof ApiGatheringsSignupRoute
-  '/api/sunday-session-signup': typeof ApiSundaySessionSignupRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/essays/$slug': typeof EssaysSlugRoute
   '/evidence/$slug': typeof EvidenceSlugRoute
@@ -483,7 +447,6 @@ export interface FileRoutesById {
   '/timeless-solution/$slug': typeof TimelessSolutionSlugRoute
   '/writing/$slug': typeof WritingSlugRoute
   '/problems/': typeof ProblemsIndexRoute
-  '/api/admin/bootstrap-gatherings': typeof ApiAdminBootstrapGatheringsRoute
   '/evidence/levers/$leverSlug': typeof EvidenceLeversLeverSlugRoute
   '/levers/$leverSlug/$practiceSlug': typeof LeversLeverSlugPracticeSlugRoute
   '/levers/$leverSlug/complete': typeof LeversLeverSlugCompleteRoute
@@ -521,13 +484,10 @@ export interface FileRouteTypes {
     | '/work-with-me'
     | '/writing'
     | '/admin/blog'
-    | '/admin/gatherings'
     | '/admin/writing'
     | '/api/community-signup'
     | '/api/contributor-signup'
     | '/api/email-capture'
-    | '/api/gatherings-signup'
-    | '/api/sunday-session-signup'
     | '/blog/$slug'
     | '/essays/$slug'
     | '/evidence/$slug'
@@ -539,7 +499,6 @@ export interface FileRouteTypes {
     | '/timeless-solution/$slug'
     | '/writing/$slug'
     | '/problems/'
-    | '/api/admin/bootstrap-gatherings'
     | '/evidence/levers/$leverSlug'
     | '/levers/$leverSlug/$practiceSlug'
     | '/levers/$leverSlug/complete'
@@ -575,13 +534,10 @@ export interface FileRouteTypes {
     | '/work-with-me'
     | '/writing'
     | '/admin/blog'
-    | '/admin/gatherings'
     | '/admin/writing'
     | '/api/community-signup'
     | '/api/contributor-signup'
     | '/api/email-capture'
-    | '/api/gatherings-signup'
-    | '/api/sunday-session-signup'
     | '/blog/$slug'
     | '/essays/$slug'
     | '/evidence/$slug'
@@ -593,7 +549,6 @@ export interface FileRouteTypes {
     | '/timeless-solution/$slug'
     | '/writing/$slug'
     | '/problems'
-    | '/api/admin/bootstrap-gatherings'
     | '/evidence/levers/$leverSlug'
     | '/levers/$leverSlug/$practiceSlug'
     | '/levers/$leverSlug/complete'
@@ -629,13 +584,10 @@ export interface FileRouteTypes {
     | '/work-with-me'
     | '/writing'
     | '/admin/blog'
-    | '/admin/gatherings'
     | '/admin/writing'
     | '/api/community-signup'
     | '/api/contributor-signup'
     | '/api/email-capture'
-    | '/api/gatherings-signup'
-    | '/api/sunday-session-signup'
     | '/blog/$slug'
     | '/essays/$slug'
     | '/evidence/$slug'
@@ -647,7 +599,6 @@ export interface FileRouteTypes {
     | '/timeless-solution/$slug'
     | '/writing/$slug'
     | '/problems/'
-    | '/api/admin/bootstrap-gatherings'
     | '/evidence/levers/$leverSlug'
     | '/levers/$leverSlug/$practiceSlug'
     | '/levers/$leverSlug/complete'
@@ -684,16 +635,12 @@ export interface RootRouteChildren {
   WorkWithMeRoute: typeof WorkWithMeRoute
   WritingRoute: typeof WritingRouteWithChildren
   AdminBlogRoute: typeof AdminBlogRoute
-  AdminGatheringsRoute: typeof AdminGatheringsRoute
   AdminWritingRoute: typeof AdminWritingRoute
   ApiCommunitySignupRoute: typeof ApiCommunitySignupRoute
   ApiContributorSignupRoute: typeof ApiContributorSignupRoute
   ApiEmailCaptureRoute: typeof ApiEmailCaptureRoute
-  ApiGatheringsSignupRoute: typeof ApiGatheringsSignupRoute
-  ApiSundaySessionSignupRoute: typeof ApiSundaySessionSignupRoute
   ProblemsSlugRoute: typeof ProblemsSlugRoute
   ProblemsIndexRoute: typeof ProblemsIndexRoute
-  ApiAdminBootstrapGatheringsRoute: typeof ApiAdminBootstrapGatheringsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -894,13 +841,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminBlogRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/admin/gatherings': {
-      id: '/admin/gatherings'
-      path: '/admin/gatherings'
-      fullPath: '/admin/gatherings'
-      preLoaderRoute: typeof AdminGatheringsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/admin/writing': {
       id: '/admin/writing'
       path: '/admin/writing'
@@ -927,20 +867,6 @@ declare module '@tanstack/react-router' {
       path: '/api/email-capture'
       fullPath: '/api/email-capture'
       preLoaderRoute: typeof ApiEmailCaptureRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/gatherings-signup': {
-      id: '/api/gatherings-signup'
-      path: '/api/gatherings-signup'
-      fullPath: '/api/gatherings-signup'
-      preLoaderRoute: typeof ApiGatheringsSignupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/sunday-session-signup': {
-      id: '/api/sunday-session-signup'
-      path: '/api/sunday-session-signup'
-      fullPath: '/api/sunday-session-signup'
-      preLoaderRoute: typeof ApiSundaySessionSignupRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/$slug': {
@@ -1019,13 +945,6 @@ declare module '@tanstack/react-router' {
       fullPath: '/writing/$slug'
       preLoaderRoute: typeof WritingSlugRouteImport
       parentRoute: typeof WritingRoute
-    }
-    '/api/admin/bootstrap-gatherings': {
-      id: '/api/admin/bootstrap-gatherings'
-      path: '/api/admin/bootstrap-gatherings'
-      fullPath: '/api/admin/bootstrap-gatherings'
-      preLoaderRoute: typeof ApiAdminBootstrapGatheringsRouteImport
-      parentRoute: typeof rootRouteImport
     }
     '/evidence/levers/$leverSlug': {
       id: '/evidence/levers/$leverSlug'
@@ -1215,16 +1134,12 @@ const rootRouteChildren: RootRouteChildren = {
   WorkWithMeRoute: WorkWithMeRoute,
   WritingRoute: WritingRouteWithChildren,
   AdminBlogRoute: AdminBlogRoute,
-  AdminGatheringsRoute: AdminGatheringsRoute,
   AdminWritingRoute: AdminWritingRoute,
   ApiCommunitySignupRoute: ApiCommunitySignupRoute,
   ApiContributorSignupRoute: ApiContributorSignupRoute,
   ApiEmailCaptureRoute: ApiEmailCaptureRoute,
-  ApiGatheringsSignupRoute: ApiGatheringsSignupRoute,
-  ApiSundaySessionSignupRoute: ApiSundaySessionSignupRoute,
   ProblemsSlugRoute: ProblemsSlugRoute,
   ProblemsIndexRoute: ProblemsIndexRoute,
-  ApiAdminBootstrapGatheringsRoute: ApiAdminBootstrapGatheringsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
